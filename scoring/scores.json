@@ -5,8 +5,8 @@
         "smooth_tolerance_baseline": {
           "false_sat_count": 1.0,
           "false_sat_rate": 16.666666666666664,
-          "mean_runtime_s": 0.033465997490566224,
-          "median_runtime_s": 0.02071632060687989,
+          "mean_runtime_s": 0.028429319732822478,
+          "median_runtime_s": 0.01669903309084475,
           "reported_sat_count": 6.0,
           "sat_recall": 83.33333333333334,
           "timeout_count": 0.0,
@@ -17,14 +17,25 @@
         "stagesat": {
           "false_sat_count": 0.0,
           "false_sat_rate": 0.0,
-          "mean_runtime_s": 0.0764675076934509,
-          "median_runtime_s": 0.060345851932652295,
+          "mean_runtime_s": 0.06435448423144408,
+          "median_runtime_s": 0.0517151280073449,
           "reported_sat_count": 6.0,
           "sat_recall": 100.0,
           "timeout_count": 0.0,
           "timeout_rate": 0.0,
           "unsat_guess_count": 2.0,
           "valid_sat_count": 6.0
+        }
+      }
+    },
+    "stagesat_components": {
+      "results": {
+        "stagesat": {
+          "naive_mdp_violation_detected": 1.0,
+          "projection_mdp_pass": 1.0,
+          "projection_objective_drop": 0.9999999999999998,
+          "s3_objective_reduction": 2.0,
+          "s3_snap_pass": 1.0
         }
       }
     }
