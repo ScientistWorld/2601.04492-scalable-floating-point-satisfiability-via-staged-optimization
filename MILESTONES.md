@@ -4,6 +4,18 @@
 
 ## Progress Log
 
+### [2026-06-02 18:55] - secondary_claims
+- Aligned the reusable evaluator with the full scored metric surface by adding
+  prediction coverage and duplicate-prediction metrics to `scoring/scores.json`.
+- Generalized the main evaluator to discover future method prediction artifacts
+  and added a joint-offset S3 diagnostic for higher-dimensional ULP refinement.
+- Replaced the previous high-dimensional S3 axis-only fallback with bounded
+  joint ULP-offset beam search.
+- Local `./scripts/evaluate.sh` and `python validate.py --compare` pass after
+  the evaluator update.
+- Submitting a CPU test job to rerun the full packaged reproduction and split
+  evaluation inside the container.
+
 ### [2026-06-02 18:35] - secondary_claims
 - Post-audit CPU container job `ff7256ef-c0c` completed
   `scripts/reproduce.sh` successfully.

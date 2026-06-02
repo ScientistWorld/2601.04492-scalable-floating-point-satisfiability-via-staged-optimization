@@ -16,4 +16,5 @@ This experiment checks whether the reproduced system exhibits the paper's
 component-level behavior on focused diagnostic cases. It verifies that the
 solver's reported progress aligns with movement toward a simple feasible set
 and that a near-miss floating-point assignment can be refined into an exact
-valid model.
+valid model. It also includes a higher-dimensional near-miss case where an
+exact model requires changing multiple coordinates by ULP offsets together.

@@ -46,6 +46,21 @@ def s3_toy_formula() -> dict:
     }
 
 
+def s3_joint_formula(dim: int = 12) -> dict:
+    return {
+        "id": "s3_joint_component_toy",
+        "expected": "sat",
+        "variables": [
+            {"name": f"x{i}", "sort": "float64", "bounds": [0.0, 2.0]}
+            for i in range(dim)
+        ],
+        "clauses": [
+            [{"left": f"x{i}", "op": "==", "right": 1.0}]
+            for i in range(dim)
+        ],
+    }
+
+
 def naive_projection_toy_objective(point: tuple[float, float]) -> float:
     x, y = point
     return (x - 1.0) ** 2 + (y - x) ** 2
@@ -76,6 +91,12 @@ def run_diagnostics() -> dict:
     refined, s3_after = s3_refine(s3_toy, near, radius=3)
     assignment = as_env(s3_toy, refined.tolist())
 
+    s3_joint = s3_joint_formula()
+    joint_near = np.array([finite_nulp(1.0, 1) for _ in s3_joint["variables"]], dtype=float)
+    joint_before = s2_objective(s3_joint, joint_near.tolist())
+    joint_refined, joint_after = s3_refine(s3_joint, joint_near, radius=1, beam_width=16)
+    joint_assignment = as_env(s3_joint, joint_refined.tolist())
+
     return {
         "projection_toy": {
             "naive_before": naive_before,
@@ -92,6 +113,12 @@ def run_diagnostics() -> dict:
             "s3_after": float(s3_after),
             "validated_after_refine": bool(formula_holds(s3_toy, assignment)),
             "assignment": assignment,
+        },
+        "s3_joint_near_miss": {
+            "s2_before": float(joint_before),
+            "s3_after": float(joint_after),
+            "validated_after_refine": bool(formula_holds(s3_joint, joint_assignment)),
+            "dimension": float(len(s3_joint["variables"])),
         },
     }
 

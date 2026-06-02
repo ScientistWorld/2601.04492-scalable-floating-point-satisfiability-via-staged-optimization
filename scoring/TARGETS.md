@@ -25,5 +25,8 @@ Validate the component-level behavior behind the paper's secondary claims:
   where the naive squared residual objective fails.
 - The final lattice refinement should convert a one-ULP near miss into an exact
   satisfying assignment.
+- The lattice refinement should handle a higher-dimensional near miss that
+  requires joint ULP-offset changes, not only one-coordinate-at-a-time edits.
 
-Optimize `projection_mdp_pass` and `s3_snap_pass`; both should remain 1.0.
+Optimize `projection_mdp_pass`, `s3_snap_pass`, and `s3_joint_snap_pass`; all
+should remain 1.0.

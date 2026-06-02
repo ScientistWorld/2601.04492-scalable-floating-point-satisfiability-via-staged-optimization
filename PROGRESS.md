@@ -47,6 +47,17 @@
   StageSAT `sat_recall` 100.0%, `false_sat_rate` 0.0%; smooth baseline
   `sat_recall` 83.33%, `false_sat_rate` 16.67%; component checks
   `projection_mdp_pass` 1.0 and `s3_snap_pass` 1.0.
+- The reusable evaluator now emits the same coverage and duplicate-prediction
+  metrics listed in `scoring/reference.json`. Local `./scripts/evaluate.sh`
+  and `python validate.py --compare` pass after this scoring alignment.
+- The main evaluator now discovers arbitrary `outputs/*_predictions.jsonl`
+  artifacts, so future scientist methods are scored without editing
+  `scripts/evaluate.sh`.
+- S3 refinement now uses bounded joint ULP-offset beam search for dimensions
+  where exhaustive enumeration is too large, replacing the previous
+  one-coordinate shortcut. A 12-dimensional joint near-miss diagnostic has been
+  added to the component scores and will be regenerated in the next container
+  job.
 
 ## Remaining
 
@@ -67,6 +78,10 @@
 - Continuation audit on 2026-06-02 found the implementation and evaluator
   structurally sound, and job `ff7256ef-c0c` confirmed the latest
   independent-baseline cleanup in the packaged environment.
+- README.md and manifest.json appear as busy device placeholders in this
+  mounted worktree; they could not be restored locally, but the committed
+  versions remain regular files in git. Generated `jobs/` and `trajectory/`
+  artifacts were removed from git tracking.
 
 ## Deviations from Paper
 
@@ -81,3 +96,8 @@
   are retained for context but have zero score coefficient; the scored paper
   comparison uses rates so the eight-formula suite is not directly compared to
   the paper's 49-instance MathSAT-Large counts.
+- Solver scale: the implementation targets the tracked float64 JSON formula
+  language rather than full SMT-LIB QF_FP parsing with mixed FP32/FP64 sorts.
+  The optimizer uses multistart derivative-free local minimization plus bounded
+  S3 lattice search, preserving the paper's three-stage computation at a
+  compact scale.

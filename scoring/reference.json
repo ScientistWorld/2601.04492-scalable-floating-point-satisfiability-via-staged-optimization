@@ -63,7 +63,9 @@
         "naive_mdp_violation_detected": {"higher_is_better": true, "coefficient": 0.4, "description": "Checks that the diagnostic distinguishes the staged projection behavior from the naive objective."},
         "projection_objective_drop": {"higher_is_better": true, "coefficient": 0.2, "description": "Measures the objective reduction achieved by the projection diagnostic."},
         "s3_snap_pass": {"higher_is_better": true, "coefficient": 1.0, "description": "Checks whether the n-ULP refinement diagnostic reaches an exactly valid assignment."},
-        "s3_objective_reduction": {"higher_is_better": true, "coefficient": 0.2, "description": "Measures reduction from the near-miss objective to the refined exact assignment."}
+        "s3_objective_reduction": {"higher_is_better": true, "coefficient": 0.2, "description": "Measures reduction from the near-miss objective to the refined exact assignment."},
+        "s3_joint_snap_pass": {"higher_is_better": true, "coefficient": 0.8, "description": "Checks whether S3 can refine a higher-dimensional near miss requiring joint ULP offset changes."},
+        "s3_joint_objective_reduction": {"higher_is_better": true, "coefficient": 0.1, "description": "Measures S3 objective reduction on the higher-dimensional joint-offset diagnostic."}
       },
       "results": {
         "stagesat": {
@@ -72,7 +74,9 @@
           "naive_mdp_violation_detected": 1.0,
           "projection_objective_drop": 1.0,
           "s3_snap_pass": 1.0,
-        "s3_objective_reduction": 5.0
+          "s3_objective_reduction": 5.0,
+          "s3_joint_snap_pass": 1.0,
+          "s3_joint_objective_reduction": 12.0
         }
       }
     }

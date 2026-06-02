@@ -276,13 +276,30 @@ def optimize_objective(
     return best_x, float(best_v)
 
 
-def s3_refine(formula: dict[str, Any], x: np.ndarray, radius: int) -> tuple[np.ndarray, float]:
+def s3_refine(formula: dict[str, Any], x: np.ndarray, radius: int, beam_width: int = 256) -> tuple[np.ndarray, float]:
     best_x = x.copy()
     best_v = s2_objective(formula, best_x.tolist())
-    if len(x) > 8:
-        offsets = itertools.chain([tuple([0] * len(x))], ((0,) * i + (s,) + (0,) * (len(x) - i - 1) for i in range(len(x)) for s in range(-radius, radius + 1)))
-    else:
+    if (2 * radius + 1) ** len(x) <= beam_width:
         offsets = itertools.product(range(-radius, radius + 1), repeat=len(x))
+    else:
+        # The paper's S3 is a local minimization over an integer ULP-offset
+        # vector.  For dimensions where exhaustive enumeration is not viable,
+        # keep the best joint offset vectors after expanding each coordinate.
+        beam: list[tuple[tuple[int, ...], float]] = [(tuple([0] * len(x)), best_v)]
+        for dim in range(len(x)):
+            expanded: list[tuple[tuple[int, ...], float]] = []
+            for offsets_so_far, _ in beam:
+                for step in range(-radius, radius + 1):
+                    off = list(offsets_so_far)
+                    off[dim] = step
+                    candidate = np.array([finite_nulp(v, n) for v, n in zip(x, off, strict=True)], dtype=float)
+                    v = s2_objective(formula, candidate.tolist())
+                    expanded.append((tuple(off), v))
+                    if v == 0:
+                        return candidate, 0.0
+            expanded.sort(key=lambda item: item[1])
+            beam = expanded[:beam_width]
+        offsets = (off for off, _ in beam)
     for off in offsets:
         candidate = np.array([finite_nulp(v, n) for v, n in zip(x, off, strict=True)], dtype=float)
         v = s2_objective(formula, candidate.tolist())
@@ -293,7 +310,7 @@ def s3_refine(formula: dict[str, Any], x: np.ndarray, radius: int) -> tuple[np.n
     return best_x, float(best_v)
 
 
-def solve_formula(formula: dict[str, Any], seed: int, maxiter: int, s3_radius: int) -> dict[str, Any]:
+def solve_formula(formula: dict[str, Any], seed: int, maxiter: int, s3_radius: int, s3_beam_width: int) -> dict[str, Any]:
     started = time.perf_counter()
     bounds = [(float(v.get("bounds", [-10.0, 10.0])[0]), float(v.get("bounds", [-10.0, 10.0])[1])) for v in formula["variables"]]
     starts = initial_points(formula, seed)
@@ -308,7 +325,7 @@ def solve_formula(formula: dict[str, Any], seed: int, maxiter: int, s3_radius: i
         verdict = "sat"
         x_final, v3 = x2, 0.0
     else:
-        x3, v3 = s3_refine(formula, x2, s3_radius)
+        x3, v3 = s3_refine(formula, x2, s3_radius, beam_width=s3_beam_width)
         if formula_holds(formula, as_env(formula, x3.tolist())):
             verdict = "sat"
             x_final = x3
@@ -330,7 +347,15 @@ def solve_formula(formula: dict[str, Any], seed: int, maxiter: int, s3_radius: i
 def run_suite(args: argparse.Namespace) -> None:
     rows = []
     for i, formula in enumerate(load_suite(args.suite)):
-        rows.append(solve_formula(formula, seed=args.seed + i, maxiter=args.maxiter, s3_radius=args.s3_radius))
+        rows.append(
+            solve_formula(
+                formula,
+                seed=args.seed + i,
+                maxiter=args.maxiter,
+                s3_radius=args.s3_radius,
+                s3_beam_width=args.s3_beam_width,
+            )
+        )
     write_jsonl(args.output, rows)
 
 
@@ -341,6 +366,7 @@ def main() -> None:
     parser.add_argument("--seed", type=int, default=7)
     parser.add_argument("--maxiter", type=int, default=300)
     parser.add_argument("--s3-radius", type=int, default=3)
+    parser.add_argument("--s3-beam-width", type=int, default=256)
     run_suite(parser.parse_args())
 
 

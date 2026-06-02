@@ -118,12 +118,15 @@ def summarize_component_diagnostics(path: str | Path) -> dict[str, float]:
         data = json.load(handle)
     projection = data["projection_toy"]
     s3 = data["s3_near_miss"]
+    joint_s3 = data.get("s3_joint_near_miss", {})
     return {
         "projection_mdp_pass": float(bool(projection["projection_preserves_monotone_descent"])),
         "naive_mdp_violation_detected": float(bool(projection["naive_violates_monotone_descent"])),
         "projection_objective_drop": float(projection["projection_before"] - projection["projection_after"]),
         "s3_snap_pass": float(bool(s3["validated_after_refine"] and s3["s3_after"] == 0.0)),
         "s3_objective_reduction": float(s3["s2_before"] - s3["s3_after"]),
+        "s3_joint_snap_pass": float(bool(joint_s3.get("validated_after_refine") and joint_s3.get("s3_after") == 0.0)),
+        "s3_joint_objective_reduction": float(joint_s3.get("s2_before", 0.0) - joint_s3.get("s3_after", 0.0)),
     }
 
 
@@ -157,6 +160,12 @@ def main() -> None:
         for method, path in discover_prediction_files(args).items()
     }
     experiments: dict[str, Any] = {"staged_solver_core": {"results": results}}
+    component_results = {
+        method: summarize_component_diagnostics(path)
+        for method, path in discover_component_files(args).items()
+    }
+    if component_results:
+        experiments["stagesat_components"] = {"results": component_results}
     out = {"slice": "train", "experiments": experiments}
     scores_path = Path(args.scores)
     scores_path.parent.mkdir(parents=True, exist_ok=True)

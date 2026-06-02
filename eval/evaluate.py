@@ -14,11 +14,47 @@ if str(WORKSPACE) not in sys.path:
 from data.formula_io import formula_holds, load_suite, read_jsonl
 
 
+LEGACY_METHOD_ALIASES = {
+    "baseline": "smooth_tolerance_baseline",
+}
+
+
+def method_name_from_prediction_path(path: Path) -> str:
+    suffix = "_predictions"
+    stem = path.stem
+    method = stem[: -len(suffix)] if stem.endswith(suffix) else stem
+    return LEGACY_METHOD_ALIASES.get(method, method)
+
+
+def discover_prediction_files(args: argparse.Namespace) -> dict[str, Path]:
+    files: dict[str, Path] = {}
+    legacy_paths = {
+        "stagesat": Path(args.stagesat),
+        "smooth_tolerance_baseline": Path(args.baseline),
+    }
+    for method, path in legacy_paths.items():
+        if path.exists():
+            files[method] = path
+    predictions_dir = Path(args.predictions_dir)
+    if predictions_dir.exists():
+        for path in sorted(predictions_dir.glob("*_predictions.jsonl")):
+            files[method_name_from_prediction_path(path)] = path
+    return files
+
+
 def summarize(suite: list[dict[str, Any]], predictions: list[dict[str, Any]], timeout_cap_s: float) -> dict[str, float]:
-    by_id = {row["id"]: row for row in predictions}
+    seen_ids: set[str] = set()
+    duplicate_predictions = 0
+    by_id = {}
+    for row in predictions:
+        row_id = row["id"]
+        if row_id in seen_ids:
+            duplicate_predictions += 1
+        seen_ids.add(row_id)
+        by_id[row_id] = row
     expected = {f["id"]: f["expected"] for f in suite}
     sat_ids = [k for k, v in expected.items() if v == "sat"]
-    unsat_ids = [k for k, v in expected.items() if v == "unsat"]
+    covered_ids = set(expected) & seen_ids
     reported_sat = 0
     valid_sat = 0
     false_sat = 0
@@ -46,6 +82,9 @@ def summarize(suite: list[dict[str, Any]], predictions: list[dict[str, Any]], ti
     sat_recall = valid_sat / len(sat_ids) if sat_ids else 0.0
     false_sat_rate = false_sat / max(1, reported_sat)
     return {
+        "prediction_coverage_rate": 100.0 * (len(covered_ids) / len(suite)),
+        "prediction_coverage_count": float(len(covered_ids)),
+        "duplicate_prediction_count": float(duplicate_predictions),
         "sat_recall": 100.0 * sat_recall,
         "valid_sat_count": float(valid_sat),
         "reported_sat_count": float(reported_sat),
@@ -64,13 +103,29 @@ def summarize_component_diagnostics(path: str | Path) -> dict[str, float]:
         data = json.load(f)
     projection = data["projection_toy"]
     s3 = data["s3_near_miss"]
+    joint_s3 = data.get("s3_joint_near_miss", {})
     return {
         "projection_mdp_pass": float(bool(projection["projection_preserves_monotone_descent"])),
         "naive_mdp_violation_detected": float(bool(projection["naive_violates_monotone_descent"])),
         "projection_objective_drop": float(projection["projection_before"] - projection["projection_after"]),
         "s3_snap_pass": float(bool(s3["validated_after_refine"] and s3["s3_after"] == 0.0)),
         "s3_objective_reduction": float(s3["s2_before"] - s3["s3_after"]),
+        "s3_joint_snap_pass": float(bool(joint_s3.get("validated_after_refine") and joint_s3.get("s3_after") == 0.0)),
+        "s3_joint_objective_reduction": float(joint_s3.get("s2_before", 0.0) - joint_s3.get("s3_after", 0.0)),
     }
+
+
+def discover_component_files(args: argparse.Namespace) -> dict[str, Path]:
+    files: dict[str, Path] = {}
+    legacy_path = Path(args.components)
+    if legacy_path.exists():
+        files["stagesat"] = legacy_path
+    predictions_dir = Path(args.predictions_dir)
+    if predictions_dir.exists():
+        for path in sorted(predictions_dir.glob("*_component_diagnostics.json")):
+            method = path.stem.removesuffix("_component_diagnostics")
+            files[LEGACY_METHOD_ALIASES.get(method, method)] = path
+    return files
 
 
 def main() -> None:
@@ -79,19 +134,23 @@ def main() -> None:
     parser.add_argument("--stagesat", default=str(WORKSPACE / "outputs" / "stagesat_predictions.jsonl"))
     parser.add_argument("--baseline", default=str(WORKSPACE / "outputs" / "baseline_predictions.jsonl"))
     parser.add_argument("--components", default=str(WORKSPACE / "outputs" / "component_diagnostics.json"))
+    parser.add_argument("--predictions-dir", default=str(WORKSPACE / "outputs"))
     parser.add_argument("--scores", default=str(WORKSPACE / "scoring" / "scores.json"))
     parser.add_argument("--timeout-cap-s", type=float, default=1200.0)
     args = parser.parse_args()
 
     suite = load_suite(args.suite)
-    results: dict[str, dict[str, float]] = {}
-    if Path(args.stagesat).exists():
-        results["stagesat"] = summarize(suite, read_jsonl(args.stagesat), args.timeout_cap_s)
-    if Path(args.baseline).exists():
-        results["smooth_tolerance_baseline"] = summarize(suite, read_jsonl(args.baseline), args.timeout_cap_s)
+    results = {
+        method: summarize(suite, read_jsonl(path), args.timeout_cap_s)
+        for method, path in discover_prediction_files(args).items()
+    }
     experiments: dict[str, Any] = {"staged_solver_core": {"results": results}}
-    if Path(args.components).exists():
-        experiments["stagesat_components"] = {"results": {"stagesat": summarize_component_diagnostics(args.components)}}
+    component_results = {
+        method: summarize_component_diagnostics(path)
+        for method, path in discover_component_files(args).items()
+    }
+    if component_results:
+        experiments["stagesat_components"] = {"results": component_results}
     out = {"experiments": experiments}
     scores_path = Path(args.scores)
     scores_path.parent.mkdir(parents=True, exist_ok=True)

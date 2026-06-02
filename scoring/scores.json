@@ -3,10 +3,13 @@
     "staged_solver_core": {
       "results": {
         "smooth_tolerance_baseline": {
+          "duplicate_prediction_count": 0.0,
           "false_sat_count": 1.0,
           "false_sat_rate": 16.666666666666664,
           "mean_runtime_s": 0.09939235495403409,
           "median_runtime_s": 0.10722366441041231,
+          "prediction_coverage_count": 8.0,
+          "prediction_coverage_rate": 100.0,
           "reported_sat_count": 6.0,
           "sat_recall": 83.33333333333334,
           "timeout_count": 0.0,
@@ -15,10 +18,13 @@
           "valid_sat_count": 5.0
         },
         "stagesat": {
+          "duplicate_prediction_count": 0.0,
           "false_sat_count": 0.0,
           "false_sat_rate": 0.0,
           "mean_runtime_s": 0.06690872483886778,
           "median_runtime_s": 0.053367331507615745,
+          "prediction_coverage_count": 8.0,
+          "prediction_coverage_rate": 100.0,
           "reported_sat_count": 6.0,
           "sat_recall": 100.0,
           "timeout_count": 0.0,
