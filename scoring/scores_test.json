@@ -1,0 +1,50 @@
+{
+  "experiments": {
+    "staged_solver_core": {
+      "results": {
+        "smooth_tolerance_baseline": {
+          "duplicate_prediction_count": 0.0,
+          "false_sat_count": 1.0,
+          "false_sat_rate": 33.33333333333333,
+          "mean_runtime_s": 0.1059185954509303,
+          "median_runtime_s": 0.10722366441041231,
+          "prediction_coverage_count": 4.0,
+          "prediction_coverage_rate": 100.0,
+          "reported_sat_count": 3.0,
+          "sat_recall": 66.66666666666666,
+          "timeout_count": 0.0,
+          "timeout_rate": 0.0,
+          "unsat_guess_count": 1.0,
+          "valid_sat_count": 2.0
+        },
+        "stagesat": {
+          "duplicate_prediction_count": 0.0,
+          "false_sat_count": 0.0,
+          "false_sat_rate": 0.0,
+          "mean_runtime_s": 0.06557364971376956,
+          "median_runtime_s": 0.05307391542010009,
+          "prediction_coverage_count": 4.0,
+          "prediction_coverage_rate": 100.0,
+          "reported_sat_count": 3.0,
+          "sat_recall": 100.0,
+          "timeout_count": 0.0,
+          "timeout_rate": 0.0,
+          "unsat_guess_count": 1.0,
+          "valid_sat_count": 3.0
+        }
+      }
+    },
+    "stagesat_components": {
+      "results": {
+        "stagesat": {
+          "naive_mdp_violation_detected": 1.0,
+          "projection_mdp_pass": 1.0,
+          "projection_objective_drop": 0.9999999999999998,
+          "s3_objective_reduction": 5.0,
+          "s3_snap_pass": 1.0
+        }
+      }
+    }
+  },
+  "slice": "test"
+}
