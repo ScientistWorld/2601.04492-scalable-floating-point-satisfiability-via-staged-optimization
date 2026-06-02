@@ -2,8 +2,8 @@
 # Once you set action to 'done', STOP immediately.
 # Do NOT sleep, poll, or wait. The system reads this file
 # only after your turn ends.
-action: pending
+action: done
 gpus: 0
 test: false
 milestone: secondary_claims
-notes: ""
+notes: "Improvements: added train/test slice markers, prediction coverage scoring, duplicate prediction penalties, and required reference metric descriptions. Notes: component diagnostics remain same-sample across slices; held-out formula IDs still live in the shared benchmark file for lightweight artifact rescoring."

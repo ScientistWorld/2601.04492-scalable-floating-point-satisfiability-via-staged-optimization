@@ -58,9 +58,18 @@ def discover_prediction_files(args: argparse.Namespace) -> dict[str, Path]:
 
 
 def summarize(suite: list[dict[str, Any]], predictions: list[dict[str, Any]], timeout_cap_s: float) -> dict[str, float]:
-    by_id = {row["id"]: row for row in predictions}
+    seen_ids: set[str] = set()
+    duplicate_predictions = 0
+    by_id = {}
+    for row in predictions:
+        row_id = row["id"]
+        if row_id in seen_ids:
+            duplicate_predictions += 1
+        seen_ids.add(row_id)
+        by_id[row_id] = row
     expected = {formula["id"]: formula["expected"] for formula in suite}
     sat_ids = [key for key, value in expected.items() if value == "sat"]
+    covered_ids = set(expected) & seen_ids
     reported_sat = 0
     valid_sat = 0
     false_sat = 0
@@ -88,6 +97,9 @@ def summarize(suite: list[dict[str, Any]], predictions: list[dict[str, Any]], ti
     sat_recall = valid_sat / len(sat_ids) if sat_ids else 0.0
     false_sat_rate = false_sat / max(1, reported_sat)
     return {
+        "prediction_coverage_rate": 100.0 * (len(covered_ids) / len(suite)),
+        "prediction_coverage_count": float(len(covered_ids)),
+        "duplicate_prediction_count": float(duplicate_predictions),
         "sat_recall": 100.0 * sat_recall,
         "valid_sat_count": float(valid_sat),
         "reported_sat_count": float(reported_sat),
@@ -150,7 +162,7 @@ def main() -> None:
         experiments["stagesat_components"] = {
             "results": {method: summarize_component_diagnostics(path) for method, path in component_files.items()}
         }
-    out = {"experiments": experiments}
+    out = {"slice": "train", "experiments": experiments}
     scores_path = Path(args.scores)
     scores_path.parent.mkdir(parents=True, exist_ok=True)
     scores_path.write_text(json.dumps(out, indent=2, sort_keys=True) + "\n", encoding="utf-8")
@@ -159,4 +171,3 @@ def main() -> None:
 
 if __name__ == "__main__":
     main()
-
