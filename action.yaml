@@ -30,5 +30,5 @@
 action: submit
 gpus: 0
 test: true
-milestone: none
-notes: "CPU smoke job: install numpy/scipy through setup.sh, run StageSAT, one-stage baseline, evaluator, and validate scores."
+milestone: core_claim
+notes: "CPU rerun on expanded eight-formula suite to check core_claim_plus: StageSAT, smooth baseline, evaluator, and validate scores."
