@@ -40,6 +40,8 @@
   tightening. Final scores: StageSAT `sat_recall` 100.0%, `false_sat_rate`
   0.0%, `projection_mdp_pass` 1.0, and `s3_snap_pass` 1.0 with
   `s3_objective_reduction` 5.0 matching the paper's explicit near-miss example.
+- Final local validation with `python validate.py --compare` passes. The
+  packaged reproduction is at milestone `secondary_claims`.
 
 ## Remaining
 
@@ -55,6 +57,9 @@
   but the generated predictions and scores were present and validated.
 - Final scheduler logs are visible under `jobs/079bc550-535/` and validation
   passes with `python validate.py --compare`.
+- The login-node Python environment lacks NumPy/SciPy, so after the final
+  packaging cleanup the reproduction is being rerun as a CPU container test
+  rather than by installing packages locally.
 
 ## Deviations from Paper
 
@@ -71,6 +76,7 @@
        - Replaced the paper's algorithm with a fundamentally different one
        - Wrote a generic model trained to approximate the method's outputs
          instead of implementing the method's computational steps
+-->
 
 - Dataset scale: the paper evaluates on SMT-COMP/MathSAT, JFS, and Grater
   benchmark suites. This workspace uses a small tracked JSON formula suite
@@ -79,3 +85,7 @@
 - Baseline scale: `baseline/one_stage.py` is a local one-stage smooth tolerance
   baseline, not the full Grater or XSat implementation. It is included to test
   the evaluator and soundness metric, not to claim full baseline reproduction.
+- Reference scale: raw count and runtime entries in `scoring/reference.json`
+  are retained for context but have zero score coefficient; the scored paper
+  comparison uses rates so the eight-formula suite is not directly compared to
+  the paper's 49-instance MathSAT-Large counts.
