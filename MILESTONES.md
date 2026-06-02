@@ -1,6 +1,6 @@
 # Reproduction Milestones
 
-**Current: core_claim**
+**Current: core_claim_plus**
 
 <!-- Milestone levels (update "Current" above as you progress):
   none             — just started, no meaningful progress yet
@@ -25,5 +25,10 @@
 - StageSAT solved all 4 SAT formulas in the initial scaled suite with 0 false SAT on the UNSAT formula.
 - The smooth one-stage tolerance baseline produced one false SAT on the tiny strict interval, demonstrating the soundness constraint that StageSAT preserves.
 
+### [2026-06-02 00:00] - core_claim_plus
+- Compute job `5682ae86-c34` reran the pipeline on an expanded eight-formula suite.
+- StageSAT solved all 6 SAT formulas, returned unsat-guess on both UNSAT formulas, and had 0 false SAT reports.
+- The smooth one-stage tolerance baseline solved 5 of 6 SAT cases and still produced one invalid SAT assignment, preserving a non-trivial comparison surface.
+
 ## Stop Justification
-- Not stopped; prepared for first compute submission.
+- Stopped at `core_claim_plus`: the actual StageSAT algorithm runs end-to-end and supports the central benefit-plus-soundness claim on multiple scaled settings. Full paper-scale reproduction would require the unavailable anonymous artifact and substantially larger SMT-LIB benchmark campaign.

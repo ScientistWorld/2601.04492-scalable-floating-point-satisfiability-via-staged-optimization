@@ -15,23 +15,30 @@
   suite.
 - StageSAT: `sat_recall` 100.0%, `false_sat_rate` 0.0%, `timeout_rate` 0.0%,
   valid SAT count 4, unsat-guess count 1.
-- Smooth tolerance baseline: `sat_recall` 75.0%, `false_sat_rate` 100.0% on the
-  one UNSAT formula group denominator used by the evaluator, and one invalid
-  SAT report on `tiny_positive_window`.
+- Smooth tolerance baseline: `sat_recall` 75.0%, one invalid SAT report on
+  `tiny_positive_window`; under the final invalid-SAT-over-reported-SAT metric
+  this corresponds to a 25.0% false SAT rate for that initial run.
+- Compute job `5682ae86-c34` completed successfully on the expanded eight-formula
+  suite.
+- Expanded-suite StageSAT: `sat_recall` 100.0%, valid SAT count 6,
+  `false_sat_rate` 0.0%, timeout count 0, unsat-guess count 2.
+- Expanded-suite smooth baseline: `sat_recall` 83.33%, valid SAT count 5,
+  `false_sat_rate` 16.67%, and one invalid SAT report.
 - Paper reference for the main MathSAT-Large result: StageSAT SAT coverage
   92.3%, timeout rate 8.2%, false SAT count 0.
 
 ## Remaining
 
 - Run `scripts/reproduce.sh` on a compute node.
-- Rerun `scripts/reproduce.sh` on the expanded eight-formula suite.
-- Inspect the new `scoring/scores.json`; if StageSAT fails to beat the smooth
-  baseline or reports false SAT, fix the implementation and resubmit.
+- Higher milestones would require importing and running a much larger SMT-LIB
+  benchmark campaign and implementing more prior solvers or ablations.
 
 ## Issues
 
 - The anonymous StageSAT artifact and full benchmark bundle are not present in
   the workspace, so this reproduction uses a compact tracked formula suite.
+- The job log paths reported by the scheduler were not visible from this mount,
+  but the generated predictions and scores were present and validated.
 
 ## Deviations from Paper
 

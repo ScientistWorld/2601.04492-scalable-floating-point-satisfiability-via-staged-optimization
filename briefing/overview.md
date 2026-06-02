@@ -21,6 +21,6 @@ while avoiding spurious SAT reports.
 
 The packaged reproduction uses a compact JSON formula suite to exercise the
 paper's core mechanisms and scores both benefit (`sat_recall`) and soundness
-constraints (`false_sat_rate`). A first compute job reproduced the core pattern:
-StageSAT found all initial SAT models with zero false SAT while the one-stage
-tolerance baseline accepted an invalid near-zero assignment.
+constraints (`false_sat_rate`). Two compute jobs reproduced the core pattern:
+StageSAT found all SAT models in the expanded suite with zero false SAT, while
+the one-stage tolerance baseline accepted an invalid near-zero assignment.

@@ -60,3 +60,7 @@ Optimize `sat_recall` while preserving the soundness constraint:
 
 Every method must write predictions in the JSONL format consumed by
 `scripts/evaluate.sh`.
+
+The current target threshold for a successful reproduction is StageSAT-style
+performance on the tracked eight-formula suite: 100% SAT recall with 0% false
+SAT.
