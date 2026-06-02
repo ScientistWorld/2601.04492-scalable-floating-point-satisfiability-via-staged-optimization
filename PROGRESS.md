@@ -42,6 +42,11 @@
   `s3_objective_reduction` 5.0 matching the paper's explicit near-miss example.
 - Final local validation with `python validate.py --compare` passes. The
   packaged reproduction is at milestone `secondary_claims`.
+- Post-audit CPU container job `ff7256ef-c0c` completed `scripts/reproduce.sh`
+  successfully after the independent baseline cleanup. Regenerated scores:
+  StageSAT `sat_recall` 100.0%, `false_sat_rate` 0.0%; smooth baseline
+  `sat_recall` 83.33%, `false_sat_rate` 16.67%; component checks
+  `projection_mdp_pass` 1.0 and `s3_snap_pass` 1.0.
 
 ## Remaining
 
@@ -55,14 +60,13 @@
   the workspace, so this reproduction uses a compact tracked formula suite.
 - The job log paths reported by the scheduler were not visible from this mount,
   but the generated predictions and scores were present and validated.
-- Final scheduler logs are visible under `jobs/079bc550-535/` and validation
-  passes with `python validate.py --compare`.
-- The login-node Python environment lacks NumPy/SciPy, so after the final
-  packaging cleanup the reproduction is being rerun as a CPU container test
-  rather than by installing packages locally.
+- Final scheduler logs are visible under `jobs/079bc550-535/` and
+  `jobs/ff7256ef-c0c/`; validation passes with `python validate.py --compare`.
+- The login-node Python environment lacks NumPy/SciPy, so final execution was
+  verified through the CPU container rather than by installing packages locally.
 - Continuation audit on 2026-06-02 found the implementation and evaluator
-  structurally sound, but the latest independent-baseline cleanup still needs a
-  container rerun before restoring `secondary_claims`.
+  structurally sound, and job `ff7256ef-c0c` confirmed the latest
+  independent-baseline cleanup in the packaged environment.
 
 ## Deviations from Paper
 

@@ -1,8 +1,16 @@
 # Reproduction Milestones
 
-**Current: core_claim_plus**
+**Current: secondary_claims**
 
 ## Progress Log
+
+### [2026-06-02 18:35] - secondary_claims
+- Post-audit CPU container job `ff7256ef-c0c` completed
+  `scripts/reproduce.sh` successfully.
+- Regenerated method, baseline, and evaluation artifacts after the independent
+  baseline cleanup.
+- `python validate.py --compare` passed with StageSAT `sat_recall` 100.0%,
+  `false_sat_rate` 0.0%, `projection_mdp_pass` 1.0, and `s3_snap_pass` 1.0.
 
 ### [2026-06-02 18:33] - core_claim_plus
 - Continuation audit found the solver implementation follows the paper's staged
@@ -24,7 +32,6 @@
   `python validate.py --compare` successfully.
 
 ## Stop Justification
-- Pending post-audit CPU container rerun. If it passes, the reproduction can
-  restore `secondary_claims`; higher milestones would require importing the full
-  SMT-COMP/MathSAT/JFS/Grater benchmark campaign and additional solver/ablation
-  implementations beyond the compact reusable gym.
+- Completed at milestone `secondary_claims`. Higher milestones would require
+  importing the full SMT-COMP/MathSAT/JFS/Grater benchmark campaign and
+  additional solver/ablation implementations beyond the compact reusable gym.
