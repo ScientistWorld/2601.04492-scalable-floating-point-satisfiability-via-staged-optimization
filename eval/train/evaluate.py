@@ -157,11 +157,6 @@ def main() -> None:
         for method, path in discover_prediction_files(args).items()
     }
     experiments: dict[str, Any] = {"staged_solver_core": {"results": results}}
-    component_files = discover_component_files(args)
-    if component_files:
-        experiments["stagesat_components"] = {
-            "results": {method: summarize_component_diagnostics(path) for method, path in component_files.items()}
-        }
     out = {"slice": "train", "experiments": experiments}
     scores_path = Path(args.scores)
     scores_path.parent.mkdir(parents=True, exist_ok=True)

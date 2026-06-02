@@ -3,4 +3,4 @@ action: done
 gpus: 0
 test: false
 milestone: secondary_claims
-notes: "Disjoint 4-formula train/test artifact-rescoring split; 18 train metrics and 18 test metrics. StageSAT core is 100% SAT recall / 0% false SAT on both slices; baseline is 66.7% / 33.3% on train and saturated at 100% / 0% on test. Caveat: held-out core metrics remain limited because the fixed eight-formula artifact suite has only one baseline-separating formula."
+notes: "Disjoint 4-formula staged_solver_core train/test artifact-rescoring split; 13 train metric keys and 13 test metric keys per method. StageSAT core is 100% SAT recall / 0% false SAT on both slices; baseline is 66.7% / 33.3% on train and saturated at 100% / 0% on test. Component diagnostics are excluded from split scores because they use one shared diagnostic artifact. Caveat: held-out core metrics remain limited because the fixed eight-formula artifact suite has only one baseline-separating formula."

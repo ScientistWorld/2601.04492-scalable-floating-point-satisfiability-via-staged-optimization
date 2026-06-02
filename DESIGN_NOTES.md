@@ -31,3 +31,8 @@ Runner pass after job 537b2ddb-ee0:
 - Final train core scores are nontrivial for the baseline: smooth_tolerance_baseline has 66.7% SAT recall and 33.3% false SAT rate, while StageSAT has 100.0% SAT recall and 0.0% false SAT rate.
 - Final test core scores are saturated for both methods on SAT recall and false SAT rate. This is a documented limitation of the fixed artifact suite, not a job failure: no remaining held-out formula in data/benchmark_formulas.json separates the existing baseline from StageSAT after tiny_positive_window is assigned to train.
 - Final validation checks passed for method-set parity, experiment coverage, missing/null metrics, and nonzero paper-agreement metric names.
+
+Validation fix:
+- Removed stagesat_components from split-mode score emission because it used the same single diagnostic artifact in train and test, making its primary metric identical across slices.
+- The component diagnostics remain in reference.json and scores.json as reproduction context, while scores_train.json and scores_test.json now split only staged_solver_core, the experiment with formula-level train/test variation.
+- python validate.py passes after this change.
