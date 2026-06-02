@@ -25,3 +25,9 @@ Runner pass after job 2f58ca09-466:
 - The original train core split was saturated: StageSAT and the smooth-tolerance baseline both achieved 100% SAT recall and 0% false SAT on train. Test was nontrivial only because it contained tiny_positive_window, the one formula in the current eight-formula artifact suite where the baseline reports a false SAT.
 - To make the visible train slice useful for improve-mode agents, tiny_positive_window was moved into eval/train and affine_projection_3d was moved into eval/test. This keeps both slices disjoint and balanced at three SAT formulas plus one UNSAT guard.
 - Caveat: with only one baseline-separating formula in the existing prediction artifacts, this improves train-side nontriviality but leaves the held-out split limited. A stronger design would need method execution on hidden formulas rather than post-hoc rescoring of the fixed eight-formula artifact suite.
+
+Runner pass after job 537b2ddb-ee0:
+- The recalibrated split job completed successfully and reproduced the local score files exactly.
+- Final train core scores are nontrivial for the baseline: smooth_tolerance_baseline has 66.7% SAT recall and 33.3% false SAT rate, while StageSAT has 100.0% SAT recall and 0.0% false SAT rate.
+- Final test core scores are saturated for both methods on SAT recall and false SAT rate. This is a documented limitation of the fixed artifact suite, not a job failure: no remaining held-out formula in data/benchmark_formulas.json separates the existing baseline from StageSAT after tiny_positive_window is assigned to train.
+- Final validation checks passed for method-set parity, experiment coverage, missing/null metrics, and nonzero paper-agreement metric names.

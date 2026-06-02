@@ -1,6 +1,6 @@
 # The system reads this file after the turn ends.
-action: submit
+action: done
 gpus: 0
 test: false
 milestone: secondary_claims
-notes: "Rerun train/test scoring after recalibrating split to remove train saturation; produce updated scores_train.json and scores_test.json."
+notes: "Disjoint 4-formula train/test artifact-rescoring split; 18 train metrics and 18 test metrics. StageSAT core is 100% SAT recall / 0% false SAT on both slices; baseline is 66.7% / 33.3% on train and saturated at 100% / 0% on test. Caveat: held-out core metrics remain limited because the fixed eight-formula artifact suite has only one baseline-separating formula."
