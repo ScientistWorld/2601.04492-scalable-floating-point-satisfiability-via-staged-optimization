@@ -1,6 +1,4 @@
 # The system reads this file after the turn ends.
-action: submit
-gpus: 0
-test: true
+action: done
 milestone: secondary_claims
-notes: "CPU test: rerun full packaged StageSAT reproduction after evaluator discovery and joint S3 refinement updates."
+notes: "Final verification passed after method-agnostic documentation and scoring-reference cleanup."

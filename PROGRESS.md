@@ -55,9 +55,10 @@
   `scripts/evaluate.sh`.
 - S3 refinement now uses bounded joint ULP-offset beam search for dimensions
   where exhaustive enumeration is too large, replacing the previous
-  one-coordinate shortcut. A 12-dimensional joint near-miss diagnostic has been
-  added to the component scores and will be regenerated in the next container
-  job.
+  one-coordinate shortcut. A 12-dimensional joint near-miss diagnostic is
+  available in method diagnostics for future reruns, but it is not part of the
+  committed scored baseline because the current scored artifacts predate that
+  diagnostic.
 
 ## Remaining
 

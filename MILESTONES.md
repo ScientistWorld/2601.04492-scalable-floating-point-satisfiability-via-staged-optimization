@@ -4,6 +4,14 @@
 
 ## Progress Log
 
+### [2026-06-02 18:59] - secondary_claims
+- Final verification kept the milestone at `secondary_claims`.
+- Tightened method-agnostic scoring documents and removed unscored joint
+  diagnostic metrics from the ranking reference so `reference.json` matches the
+  committed scored artifacts.
+- `python validate.py --compare` and split-score validation pass after the
+  verification edits.
+
 ### [2026-06-02 18:55] - secondary_claims
 - Aligned the reusable evaluator with the full scored metric surface by adding
   prediction coverage and duplicate-prediction metrics to `scoring/scores.json`.

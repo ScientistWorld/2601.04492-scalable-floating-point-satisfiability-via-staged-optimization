@@ -1,5 +1,3 @@
-# Scientist Constraints
-
 # Constraints
 
 The benchmark formulas in `data/benchmark_formulas.json` are fixed for scoring.

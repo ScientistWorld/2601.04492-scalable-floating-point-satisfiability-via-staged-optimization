@@ -1,5 +1,3 @@
-# Evaluation Targets
-
 # Targets
 
 ## staged_solver_core
@@ -13,20 +11,19 @@ Optimize `sat_recall` while preserving the soundness constraint:
 Every method must write predictions in the JSONL format consumed by
 `scripts/evaluate.sh`.
 
-The current target threshold for a successful reproduction is StageSAT-style
-performance on the tracked eight-formula suite: 100% SAT recall with 0% false
-SAT.
+The current target threshold for a successful reproduction is complete SAT
+recall on the tracked eight-formula suite with 0% false SAT.
 
 ## stagesat_components
 
-Validate the component-level behavior behind the paper's secondary claims:
+Validate focused secondary behaviors that support reliable floating-point
+search:
 
-- The projection-based objective should satisfy the toy monotone-descent check
-  where the naive squared residual objective fails.
-- The final lattice refinement should convert a one-ULP near miss into an exact
+- Progress diagnostics should move a candidate closer to a simple feasible set.
+- A near-miss floating-point assignment should be corrected into an exact valid
   satisfying assignment.
-- The lattice refinement should handle a higher-dimensional near miss that
-  requires joint ULP-offset changes, not only one-coordinate-at-a-time edits.
+- Diagnostic reductions should be positive rather than merely reporting pass
+  flags.
 
-Optimize `projection_mdp_pass`, `s3_snap_pass`, and `s3_joint_snap_pass`; all
-should remain 1.0.
+Optimize all nonzero-coefficient pass metrics in this experiment; each should
+remain 1.0.
