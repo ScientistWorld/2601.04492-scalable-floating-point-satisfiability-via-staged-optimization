@@ -16,8 +16,8 @@ from data.formula_io import formula_holds, load_suite, read_jsonl
 
 SPLIT_IDS = {
     "projection_toy",
+    "tiny_positive_window",
     "anchored_chain",
-    "affine_projection_3d",
     "unsat_equalities",
 }
 

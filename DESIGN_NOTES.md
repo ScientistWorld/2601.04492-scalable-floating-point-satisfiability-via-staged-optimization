@@ -19,3 +19,9 @@ Runtime/design concerns for the next runner iteration:
 - jq is not installed in this environment, so I inspected reference.json directly rather than validating it with jq.
 - The held-out test formula IDs are still drawn from data/benchmark_formulas.json, which is visible outside eval/test. This keeps test evaluation lightweight because it can rescore existing prediction artifacts, but it means the test data itself is not perfectly hidden from a future agent. A stronger future design would need a way for final methods to produce predictions for hidden formulas without exposing those formulas during train-side development.
 - The component diagnostic experiment is the same in train and test. It is useful as a constraint check but weak as an anti-shortcut split; the core formula split now carries most of the train/test shortcut-detection burden.
+
+Runner pass after job 2f58ca09-466:
+- The first real train/test scoring job completed successfully and produced both score files.
+- The original train core split was saturated: StageSAT and the smooth-tolerance baseline both achieved 100% SAT recall and 0% false SAT on train. Test was nontrivial only because it contained tiny_positive_window, the one formula in the current eight-formula artifact suite where the baseline reports a false SAT.
+- To make the visible train slice useful for improve-mode agents, tiny_positive_window was moved into eval/train and affine_projection_3d was moved into eval/test. This keeps both slices disjoint and balanced at three SAT formulas plus one UNSAT guard.
+- Caveat: with only one baseline-separating formula in the existing prediction artifacts, this improves train-side nontriviality but leaves the held-out split limited. A stronger design would need method execution on hidden formulas rather than post-hoc rescoring of the fixed eight-formula artifact suite.

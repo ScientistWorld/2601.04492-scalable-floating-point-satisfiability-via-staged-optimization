@@ -15,8 +15,8 @@ from data.formula_io import formula_holds, load_suite, read_jsonl
 
 
 SPLIT_IDS = {
-    "tiny_positive_window",
     "disjunctive_clause",
+    "affine_projection_3d",
     "or_guarded_affine",
     "contradictory_bounds",
 }

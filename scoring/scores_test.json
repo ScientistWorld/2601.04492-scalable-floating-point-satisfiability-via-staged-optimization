@@ -4,25 +4,25 @@
       "results": {
         "smooth_tolerance_baseline": {
           "duplicate_prediction_count": 0.0,
-          "false_sat_count": 1.0,
-          "false_sat_rate": 33.33333333333333,
-          "mean_runtime_s": 0.1059185954509303,
-          "median_runtime_s": 0.10722366441041231,
+          "false_sat_count": 0.0,
+          "false_sat_rate": 0.0,
+          "mean_runtime_s": 0.11617228545947,
+          "median_runtime_s": 0.11980558652430773,
           "prediction_coverage_count": 4.0,
           "prediction_coverage_rate": 100.0,
           "reported_sat_count": 3.0,
-          "sat_recall": 66.66666666666666,
+          "sat_recall": 100.0,
           "timeout_count": 0.0,
           "timeout_rate": 0.0,
           "unsat_guess_count": 1.0,
-          "valid_sat_count": 2.0
+          "valid_sat_count": 3.0
         },
         "stagesat": {
           "duplicate_prediction_count": 0.0,
           "false_sat_count": 0.0,
           "false_sat_rate": 0.0,
-          "mean_runtime_s": 0.06557364971376956,
-          "median_runtime_s": 0.05307391542010009,
+          "mean_runtime_s": 0.05374880268936977,
+          "median_runtime_s": 0.02942422137130052,
           "prediction_coverage_count": 4.0,
           "prediction_coverage_rate": 100.0,
           "reported_sat_count": 3.0,
