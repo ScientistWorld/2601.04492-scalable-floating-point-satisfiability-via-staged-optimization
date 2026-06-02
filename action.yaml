@@ -2,8 +2,8 @@
 # Once you set action to 'done', STOP immediately.
 # Do NOT sleep, poll, or wait. The system reads this file
 # only after your turn ends.
-action: done
+action: pending
 gpus: 0
 test: false
 milestone: secondary_claims
-notes: "Fixed stratified 4/4 formula split with matched SAT/UNSAT balance; core and component metrics mirrored on train/test; scripts written, scores produced later."
+notes: ""
