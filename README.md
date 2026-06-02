@@ -1,18 +1,8 @@
 # Overview
 
-- **Paper ID:** <!-- e.g. 1706.03762 -->
-- **Title:** <!-- e.g. Attention Is All You Need -->
-- **Domain:** <!-- e.g. Computer Vision / Object Detection -->
-- **TL;DR:** <!-- One sentence: what this paper does and why it matters -->
-
-## Short Summary
-
-<!-- 3-5 sentences covering the problem, approach, and main findings -->
-
-## Key Results
-
-<!-- 2-3 bullet points: main findings or numbers in bullet points -->
-# Overview
+**Paper ID:** 2601.04492
+**Title:** Scalable Floating-Point Satisfiability via Staged Optimization
+**Domain:** Floating-point SMT solving
 
 StageSAT reframes floating-point satisfiability as staged optimization: smooth
 projection-aided descent, squared ULP optimization, and bounded ULP lattice
@@ -27,23 +17,6 @@ the one-stage tolerance baseline accepted an invalid near-zero assignment.
 
 ---
 
-# Problem Definition
-
-What problem does this paper address? Write this so that someone with no knowledge of the paper can understand what needs to be solved and how success is measured.
-
-Do NOT describe the paper's method or solution here — only the problem itself. Think about if a future scientist agent try to solve this problem from scratch without knowing what approach the paper took. If you leak the solution, you compromise the benchmark.
-
-## Research Question
-
-<!-- What problem or challenge does this paper tackle? What gap in existing work does it address? -->
-
-## Why It Matters
-
-<!-- Why is this problem important? What would a good solution enable? Make it short -->
-
-## Success Criteria
-
-<!-- What would a successful solution look like? What properties should it have? This is about the goal, not the paper's specific approach. Make it short -->
 # Problem
 
 Solve quantifier-free floating-point satisfiability instances. Each instance is
@@ -65,21 +38,6 @@ anonymous artifact and benchmark bundle are not present in the workspace.
 
 ---
 
-# Paper's Method
-
-How the paper approaches the problem, i.e. the paper's core contributions.
-
-## Key Contribution
-
-<!-- What is the paper's main contribution? -->
-
-## Approach
-
-<!-- How does the paper solve the problem? Key ideas, architecture, algorithm. -->
-
-## Main Claims
-
-<!-- What are the paper's central claims? Which are primary vs. secondary? -->
 # Method
 
 The paper proposes StageSAT, a three-stage optimization solver for QF_FP
@@ -104,21 +62,6 @@ only when the assignment validates under independent IEEE-754 predicate checks.
 
 ---
 
-# Evaluation
-
-How success is measured. Describe only the metrics, targets, and evaluation procedure — do NOT describe the paper's method or how they achieved these results. Think of this as a general evaluation protocal for other scientists trying to solve the same problem, where they should not see this paper's solution.
-
-## Metrics
-
-<!-- What metrics are used? How are they computed? What does higher/lower mean? -->
-
-## Baselines and Targets
-
-<!-- What performance levels exist as reference points? Include the paper's reported numbers as targets, and any standard baselines. A scientist agent should know what "good" looks like. -->
-
-## Evaluation Protocol
-
-<!-- How should evaluation be run? What data split, what conditions? Any important details about how to compare fairly (e.g., fixed seeds, specific test sets, averaging over runs). -->
 # Evaluation
 
 Evaluation is method-agnostic. A method writes JSONL predictions containing a
@@ -209,12 +152,49 @@ varies between jobs.
 
 </details>
 
+### Iteration 3: gpt-5.5
+- **Milestone**: `secondary_claims` | **Status**: done
+- **Working time**: 8m | **GPU**: 0.0h
+- **Jobs**: 5 total (5 completed, 0 failed)
+
+<details>
+<summary>Progress Log</summary>
+
+### [2026-06-02 18:35] - secondary_claims
+- Post-audit CPU container job `ff7256ef-c0c` completed
+  `scripts/reproduce.sh` successfully.
+- Regenerated method, baseline, and evaluation artifacts after the independent
+  baseline cleanup.
+- `python validate.py --compare` passed with StageSAT `sat_recall` 100.0%,
+  `false_sat_rate` 0.0%, `projection_mdp_pass` 1.0, and `s3_snap_pass` 1.0.
+
+### [2026-06-02 18:33] - core_claim_plus
+- Continuation audit found the solver implementation follows the paper's staged
+  optimization computation and the evaluator is independent from `method/`.
+- Held the milestone at `core_claim_plus` because the latest independent
+  baseline cleanup has not yet been rerun in the packaged CPU container.
+- Submitting a CPU test job to regenerate method, baseline, and evaluation
+  artifacts before restoring `secondary_claims`.
+
+### [2026-06-02 14:25] - secondary_claims
+- Implemented and ran a scaled StageSAT reproduction with projection-based S1,
+  squared ULP S2, and bounded n-ULP S3 refinement.
+- Reproduced the core claim on an eight-formula QF_FP-style suite: StageSAT
+  found all six SAT models with 0 false SAT reports, while the one-stage
+  tolerance baseline produced one invalid SAT.
+- Reproduced secondary component checks for the paper's projection monotone
+  descent toy example and the S3 near-miss snap example.
+- Final compute job `079bc550-535` completed `scripts/reproduce.sh` and
+  `python validate.py --compare` successfully.
+
+</details>
+
 
 ---
 
 # Reproduction Milestones
 
-**Current: core_claim_plus**
+**Current: secondary_claims**
 
 ## Stop Justification
-- Completed at milestone `core_claim_plus`.
+- Completed at milestone `secondary_claims`.

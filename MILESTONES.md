@@ -32,6 +32,4 @@
   `python validate.py --compare` successfully.
 
 ## Stop Justification
-- Completed at milestone `secondary_claims`. Higher milestones would require
-  importing the full SMT-COMP/MathSAT/JFS/Grater benchmark campaign and
-  additional solver/ablation implementations beyond the compact reusable gym.
+- Completed at milestone `secondary_claims`.
