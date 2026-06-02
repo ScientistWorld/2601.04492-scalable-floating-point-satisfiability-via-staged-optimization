@@ -1,6 +1,6 @@
 # The system reads this file after the turn ends.
-action: done
+action: submit
 gpus: 0
-test: false
+test: true
 milestone: secondary_claims
-notes: "Packaging audit complete: scripts now resolve the repository root from their own location; no external downloads or shared paths are required."
+notes: "CPU test: rerun full packaged StageSAT reproduction after evaluator discovery and joint S3 refinement updates."
