@@ -62,6 +62,52 @@
     ]
   },
   {
+    "id": "affine_projection_3d",
+    "group": "staged_solver_plus",
+    "expected": "sat",
+    "description": "A three-variable affine manifold with an inequality guard.",
+    "variables": [
+      {"name": "x", "sort": "float64", "bounds": [-5.0, 5.0]},
+      {"name": "y", "sort": "float64", "bounds": [-5.0, 5.0]},
+      {"name": "z", "sort": "float64", "bounds": [-5.0, 5.0]}
+    ],
+    "clauses": [
+      [{"left": {"op": "add", "args": ["x", "y"]}, "op": "==", "right": 3.0}],
+      [{"left": "z", "op": "==", "right": "x"}],
+      [{"left": "z", "op": "<=", "right": 2.0}]
+    ]
+  },
+  {
+    "id": "or_guarded_affine",
+    "group": "staged_solver_plus",
+    "expected": "sat",
+    "description": "A guarded affine equality where satisfying either disjunct should zero the first clause.",
+    "variables": [
+      {"name": "x", "sort": "float64", "bounds": [-4.0, 4.0]},
+      {"name": "y", "sort": "float64", "bounds": [-4.0, 4.0]}
+    ],
+    "clauses": [
+      [
+        {"left": {"op": "add", "args": ["x", "y"]}, "op": "==", "right": 0.0},
+        {"left": "x", "op": ">=", "right": 2.0}
+      ],
+      [{"left": "y", "op": "==", "right": -2.0}]
+    ]
+  },
+  {
+    "id": "unsat_equalities",
+    "group": "staged_solver_plus",
+    "expected": "unsat",
+    "description": "Contradictory exact equalities used as an additional no-false-SAT check.",
+    "variables": [
+      {"name": "x", "sort": "float64", "bounds": [-2.0, 2.0]}
+    ],
+    "clauses": [
+      [{"left": "x", "op": "==", "right": 1.0}],
+      [{"left": "x", "op": "==", "right": -1.0}]
+    ]
+  },
+  {
     "id": "contradictory_bounds",
     "group": "staged_solver_core",
     "expected": "unsat",

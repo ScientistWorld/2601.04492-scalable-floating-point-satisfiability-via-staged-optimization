@@ -35,7 +35,7 @@
           "sat_recall": 57.7,
           "valid_sat_count": 16,
           "reported_sat_count": 16,
-          "false_sat_rate": 4.35,
+          "false_sat_rate": 6.25,
           "false_sat_count": 1,
           "timeout_rate": 51.0,
           "timeout_count": 25,

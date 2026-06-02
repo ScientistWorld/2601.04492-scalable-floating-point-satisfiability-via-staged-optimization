@@ -44,7 +44,7 @@ def summarize(suite: list[dict[str, Any]], predictions: list[dict[str, Any]], ti
             if formula["expected"] == "unsat" or not valid_model:
                 false_sat += 1
     sat_recall = valid_sat / len(sat_ids) if sat_ids else 0.0
-    false_sat_rate = false_sat / max(1, len(unsat_ids))
+    false_sat_rate = false_sat / max(1, reported_sat)
     return {
         "sat_recall": 100.0 * sat_recall,
         "valid_sat_count": float(valid_sat),

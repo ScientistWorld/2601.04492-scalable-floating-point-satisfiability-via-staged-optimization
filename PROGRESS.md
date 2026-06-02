@@ -11,14 +11,22 @@
 
 ## Results
 
-- Pending compute-node smoke run. Paper reference for the main MathSAT-Large
-  result: StageSAT SAT coverage 92.3%, timeout rate 8.2%, false SAT count 0.
+- Compute job `dbd19c6a-25f` completed successfully on the initial five-formula
+  suite.
+- StageSAT: `sat_recall` 100.0%, `false_sat_rate` 0.0%, `timeout_rate` 0.0%,
+  valid SAT count 4, unsat-guess count 1.
+- Smooth tolerance baseline: `sat_recall` 75.0%, `false_sat_rate` 100.0% on the
+  one UNSAT formula group denominator used by the evaluator, and one invalid
+  SAT report on `tiny_positive_window`.
+- Paper reference for the main MathSAT-Large result: StageSAT SAT coverage
+  92.3%, timeout rate 8.2%, false SAT count 0.
 
 ## Remaining
 
 - Run `scripts/reproduce.sh` on a compute node.
-- Inspect `scoring/scores.json`; if StageSAT fails to beat the smooth baseline
-  or reports false SAT, fix the implementation and resubmit.
+- Rerun `scripts/reproduce.sh` on the expanded eight-formula suite.
+- Inspect the new `scoring/scores.json`; if StageSAT fails to beat the smooth
+  baseline or reports false SAT, fix the implementation and resubmit.
 
 ## Issues
 

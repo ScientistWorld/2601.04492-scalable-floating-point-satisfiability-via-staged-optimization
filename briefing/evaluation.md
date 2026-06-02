@@ -28,7 +28,8 @@ Primary benefit metric:
 Constraint metrics:
 
 - `false_sat_rate` and `false_sat_count`: reported SAT assignments that are not
-  valid models, especially on ground-truth UNSAT formulas.
+  valid models. The rate is invalid reported SAT assignments divided by all
+  reported SAT assignments.
 - `timeout_rate` and `timeout_count`: formulas with no returned outcome.
 - `unsat_guess_count`: non-proof UNSAT guesses are tracked separately from SAT
   models and are not counted as proved UNSAT.
