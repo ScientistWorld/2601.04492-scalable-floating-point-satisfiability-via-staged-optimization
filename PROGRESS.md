@@ -4,8 +4,9 @@
 
 - Implemented a scaled StageSAT solver with projection-based S1, squared ULP S2,
   and bounded n-ULP S3 refinement.
-- Added component diagnostics for the projection monotone-descent example and
-  the final n-ULP near-miss refinement behavior.
+- Added component diagnostics for the paper's projection monotone-descent
+  example and the paper's S3 near-miss example where the pre-refinement ULP
+  objective is 5.
 - Added a tracked QF_FP-style JSON formula suite and a method-agnostic evaluator
   that validates SAT assignments without importing `method/`.
 - Added a one-stage smooth tolerance baseline to expose the kind of tolerance
@@ -31,6 +32,10 @@
 - Latest audit found the implementation is a real scaled implementation of the
   paper's three-stage computation, not a surrogate, and the existing container
   job regenerated scores from method outputs.
+- Compute job `e077ed2e-186` completed the two-experiment reproduction
+  successfully. The component experiment passed both checks, but the S3
+  diagnostic has been aligned more tightly to the paper's explicit ULP=5
+  example and is being rerun.
 
 ## Remaining
 

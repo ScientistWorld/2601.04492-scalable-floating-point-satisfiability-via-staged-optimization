@@ -31,19 +31,17 @@ def projection_toy_formula() -> dict:
     }
 
 
-def chain_formula() -> dict:
+def s3_toy_formula() -> dict:
     return {
-        "id": "s3_component_chain",
+        "id": "s3_component_toy",
         "expected": "sat",
         "variables": [
-            {"name": "x1", "sort": "float64", "bounds": [-1e-120, 1e-120]},
-            {"name": "x2", "sort": "float64", "bounds": [-1e-120, 1e-120]},
-            {"name": "x3", "sort": "float64", "bounds": [-1e-120, 1e-120]},
+            {"name": "x", "sort": "float64", "bounds": [0.0, 2.0]},
+            {"name": "y", "sort": "float64", "bounds": [0.0, 2.0]},
         ],
         "clauses": [
-            [{"left": "x1", "op": "==", "right": 1e-130}],
-            [{"left": "x2", "op": "==", "right": "x1"}],
-            [{"left": "x3", "op": "==", "right": "x2"}],
+            [{"left": "x", "op": "==", "right": 1.0}],
+            [{"left": "y", "op": "==", "right": "x"}],
         ],
     }
 
@@ -70,12 +68,13 @@ def run_diagnostics() -> dict:
     distance_before = distance_to_model(p0)
     distance_after = distance_to_model(p1)
 
-    chain = chain_formula()
-    exact = 1e-130
-    near = np.array([finite_nulp(exact, 1), exact, exact], dtype=float)
-    s2_before = s2_objective(chain, near.tolist())
-    refined, s3_after = s3_refine(chain, near, radius=1)
-    assignment = as_env(chain, refined.tolist())
+    s3_toy = s3_toy_formula()
+    x_near = finite_nulp(1.0, 1)
+    y_near = finite_nulp(x_near, 2)
+    near = np.array([x_near, y_near], dtype=float)
+    s2_before = s2_objective(s3_toy, near.tolist())
+    refined, s3_after = s3_refine(s3_toy, near, radius=3)
+    assignment = as_env(s3_toy, refined.tolist())
 
     return {
         "projection_toy": {
@@ -91,7 +90,7 @@ def run_diagnostics() -> dict:
         "s3_near_miss": {
             "s2_before": float(s2_before),
             "s3_after": float(s3_after),
-            "validated_after_refine": bool(formula_holds(chain, assignment)),
+            "validated_after_refine": bool(formula_holds(s3_toy, assignment)),
             "assignment": assignment,
         },
     }

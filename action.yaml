@@ -4,5 +4,5 @@
 action: submit
 gpus: 0
 test: true
-milestone: core_claim
-notes: "Run expanded scripts/reproduce.sh after adding component diagnostics and a second scoring experiment for StageSAT projection/S3 secondary claims."
+milestone: secondary_claims
+notes: "Refresh scores after tightening the S3 component diagnostic to match the paper's explicit one-ULP/two-ULP near-miss example."

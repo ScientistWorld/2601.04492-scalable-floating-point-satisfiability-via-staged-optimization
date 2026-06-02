@@ -1,6 +1,6 @@
 # Reproduction Milestones
 
-**Current: core_claim**
+**Current: secondary_claims**
 
 ## Progress Log
 
@@ -23,6 +23,13 @@
   projection and n-ULP refinement claims; a fresh job is being submitted before
   raising the current milestone above `core_claim`.
 
+### [2026-06-02 18:40] - secondary_claims
+- Job `e077ed2e-186` completed the expanded two-experiment reproduction with
+  100% SAT recall, 0% false SAT, successful projection monotonicity diagnostics,
+  and successful n-ULP refinement diagnostics.
+- Tightened the S3 diagnostic to match the paper's explicit one-ULP/two-ULP
+  near-miss example before finalizing the secondary-claims milestone.
+
 ## Stop Justification
-- Not stopped. A fresh container job is being submitted to rerun the expanded
-  `scripts/reproduce.sh` end to end.
+- Not stopped. A final CPU job is being submitted to rerun the tightened
+  S3 diagnostic and refresh `scoring/scores.json`.
