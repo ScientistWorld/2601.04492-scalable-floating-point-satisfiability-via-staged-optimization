@@ -1,8 +1,8 @@
 # IMPORTANT: Once you set action to 'submit' or 'done', STOP immediately.
 # Do NOT sleep, poll, or wait for jobs. The system reads this file
 # only after your turn ends. Sleeping blocks the entire pipeline.
-action: submit
+action: done
 gpus: 0
 test: true
 milestone: secondary_claims
-notes: "Refresh scores after tightening the S3 component diagnostic to match the paper's explicit one-ULP/two-ULP near-miss example."
+notes: "Final validation passed after the tightened S3 diagnostic. Core SAT/no-false-SAT claim and secondary projection/S3 component claims are reproduced in the scaled environment."

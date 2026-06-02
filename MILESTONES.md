@@ -31,5 +31,7 @@
   near-miss example before finalizing the secondary-claims milestone.
 
 ## Stop Justification
-- Not stopped. A final CPU job is being submitted to rerun the tightened
-  S3 diagnostic and refresh `scoring/scores.json`.
+- Completed at milestone `secondary_claims`. Reaching higher milestones would
+  require a much larger SMT-LIB benchmark import and additional prior-solver or
+  ablation implementations, which is beyond the useful scope of the current
+  scaled environment.

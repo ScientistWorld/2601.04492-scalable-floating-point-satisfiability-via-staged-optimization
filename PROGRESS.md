@@ -36,10 +36,13 @@
   successfully. The component experiment passed both checks, but the S3
   diagnostic has been aligned more tightly to the paper's explicit ULP=5
   example and is being rerun.
+- Compute job `079bc550-535` completed successfully after the S3 diagnostic
+  tightening. Final scores: StageSAT `sat_recall` 100.0%, `false_sat_rate`
+  0.0%, `projection_mdp_pass` 1.0, and `s3_snap_pass` 1.0 with
+  `s3_objective_reduction` 5.0 matching the paper's explicit near-miss example.
 
 ## Remaining
 
-- Run the expanded `scripts/reproduce.sh` after adding component diagnostics.
 - Higher milestones beyond secondary claims would require importing and running
   a much larger SMT-LIB benchmark campaign and implementing more prior solvers
   or ablations.
@@ -50,6 +53,8 @@
   the workspace, so this reproduction uses a compact tracked formula suite.
 - The job log paths reported by the scheduler were not visible from this mount,
   but the generated predictions and scores were present and validated.
+- Final scheduler logs are visible under `jobs/079bc550-535/` and validation
+  passes with `python validate.py --compare`.
 
 ## Deviations from Paper
 
