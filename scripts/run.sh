@@ -1,6 +1,8 @@
 #!/bin/bash
 set -euo pipefail
 
-cd /home/user
+SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+REPO_ROOT="$(cd "${SCRIPT_DIR}/.." && pwd)"
+cd "${REPO_ROOT}"
 ./scripts/evaluate_train.sh
 ./scripts/evaluate_test.sh
