@@ -57,3 +57,11 @@ Delete this comment block and fill in your actual experiments below.
 <!-- This is high-level only. Explain WHAT the experiment is trying to show, NOT HOW the method works. -->
 
 <!-- The experiment headings here should EXACTLY match the experiment-name keys in your scores.json. -->
+# Experiments
+
+## staged_solver_core
+
+This experiment checks whether a solver can find valid models on satisfiable
+floating-point CNF formulas while avoiding spurious SAT on an unsatisfiable
+case. It also records how often the solver falls back to non-proof
+`unsat-guess` and whether any formulas time out.

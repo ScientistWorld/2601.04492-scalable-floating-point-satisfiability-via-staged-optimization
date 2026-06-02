@@ -48,3 +48,15 @@ Delete this comment block and fill in your actual targets below.
 <!-- This is high-level. IT IS ABOUT CONCEPT, NOT NUMBERS. DO NOT INCLUDE ANY ACTUAL VALUES FROM THE PAPER OR YOUR EXPERIMENTS HERE. -->
 
 <!-- This should EXACTLY corresponds to the structure in your scores.json. -->
+# Targets
+
+## staged_solver_core
+
+Optimize `sat_recall` while preserving the soundness constraint:
+
+- Report SAT only with assignments that satisfy the formula under IEEE-754.
+- Keep `false_sat_rate` at 0%.
+- Minimize timeouts and unnecessary `unsat-guess` outcomes.
+
+Every method must write predictions in the JSONL format consumed by
+`scripts/evaluate.sh`.

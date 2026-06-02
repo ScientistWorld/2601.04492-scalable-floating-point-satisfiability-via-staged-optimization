@@ -12,3 +12,13 @@
 ## Key Results
 
 <!-- 2-3 bullet points: main findings or numbers in bullet points -->
+# Overview
+
+StageSAT reframes floating-point satisfiability as staged optimization: smooth
+projection-aided descent, squared ULP optimization, and bounded ULP lattice
+refinement. The central claim is that this finds many satisfiable QF_FP models
+while avoiding spurious SAT reports.
+
+The packaged reproduction uses a compact JSON formula suite to exercise the
+paper's core mechanisms and scores both benefit (`sat_recall`) and soundness
+constraints (`false_sat_rate`).

@@ -1,14 +1,9 @@
 #!/bin/bash
-# Run the paper's proposed method.
-#
-# This script trains/runs the paper's method using code in method/.
-#
-# Usage:
-#   bash scripts/method.sh
-
-set -e
+set -euo pipefail
 
 cd /home/user
-
-# TODO: run the paper's method
-# TODO: call scripts/evaluate.sh to score
+python -m method.stagesat \
+  --suite data/benchmark_formulas.json \
+  --output outputs/stagesat_predictions.jsonl \
+  --maxiter "${MAXITER:-300}" \
+  --s3-radius "${S3_RADIUS:-3}"

@@ -2,19 +2,28 @@
 
 ## What Works
 
-<!-- What has been successfully reproduced so far. -->
+- Implemented a scaled StageSAT solver with projection-based S1, squared ULP S2,
+  and bounded n-ULP S3 refinement.
+- Added a tracked QF_FP-style JSON formula suite and a method-agnostic evaluator
+  that validates SAT assignments without importing `method/`.
+- Added a one-stage smooth tolerance baseline to expose the kind of tolerance
+  soundness issue discussed in the paper.
 
 ## Results
 
-<!-- Reproduced numbers compared to the paper's reported numbers. -->
+- Pending compute-node smoke run. Paper reference for the main MathSAT-Large
+  result: StageSAT SAT coverage 92.3%, timeout rate 8.2%, false SAT count 0.
 
 ## Remaining
 
-<!-- What still needs to be done to reach higher milestones. -->
+- Run `scripts/reproduce.sh` on a compute node.
+- Inspect `scoring/scores.json`; if StageSAT fails to beat the smooth baseline
+  or reports false SAT, fix the implementation and resubmit.
 
 ## Issues
 
-<!-- Blockers, bugs, or difficulties encountered. -->
+- The anonymous StageSAT artifact and full benchmark bundle are not present in
+  the workspace, so this reproduction uses a compact tracked formula suite.
 
 ## Deviations from Paper
 
@@ -32,6 +41,10 @@
        - Wrote a generic model trained to approximate the method's outputs
          instead of implementing the method's computational steps
 
-     The test: could someone reading your code identify which algorithm from
-     the paper you implemented? If not, you replaced the method. -->
-
+- Dataset scale: the paper evaluates on SMT-COMP/MathSAT, JFS, and Grater
+  benchmark suites. This workspace uses a small tracked JSON formula suite
+  because the paper's anonymous artifact is unavailable here and downloading
+  the full SMT-LIB release is unnecessary for the first core smoke test.
+- Baseline scale: `baseline/one_stage.py` is a local one-stage smooth tolerance
+  baseline, not the full Grater or XSat implementation. It is included to test
+  the evaluator and soundness metric, not to claim full baseline reproduction.

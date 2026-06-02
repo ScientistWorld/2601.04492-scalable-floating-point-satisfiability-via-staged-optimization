@@ -15,7 +15,10 @@
 
 ## Progress Log
 
-<!-- Write your progress here -->
+### [2026-06-02 00:00] - none
+- Read the paper's method and evaluation protocol.
+- Implemented the StageSAT solver and reusable evaluation package.
+- Next step is a compute-node smoke run before claiming `method_runs`.
 
 ## Stop Justification
-- Completed at milestone `none`.
+- Not stopped; prepared for first compute submission.
