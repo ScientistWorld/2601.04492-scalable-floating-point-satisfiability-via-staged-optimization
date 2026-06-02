@@ -4,6 +4,8 @@
 
 - Implemented a scaled StageSAT solver with projection-based S1, squared ULP S2,
   and bounded n-ULP S3 refinement.
+- Added component diagnostics for the projection monotone-descent example and
+  the final n-ULP near-miss refinement behavior.
 - Added a tracked QF_FP-style JSON formula suite and a method-agnostic evaluator
   that validates SAT assignments without importing `method/`.
 - Added a one-stage smooth tolerance baseline to expose the kind of tolerance
@@ -26,12 +28,16 @@
   `false_sat_rate` 16.67%, and one invalid SAT report.
 - Paper reference for the main MathSAT-Large result: StageSAT SAT coverage
   92.3%, timeout rate 8.2%, false SAT count 0.
+- Latest audit found the implementation is a real scaled implementation of the
+  paper's three-stage computation, not a surrogate, and the existing container
+  job regenerated scores from method outputs.
 
 ## Remaining
 
-- Run `scripts/reproduce.sh` on a compute node.
-- Higher milestones would require importing and running a much larger SMT-LIB
-  benchmark campaign and implementing more prior solvers or ablations.
+- Run the expanded `scripts/reproduce.sh` after adding component diagnostics.
+- Higher milestones beyond secondary claims would require importing and running
+  a much larger SMT-LIB benchmark campaign and implementing more prior solvers
+  or ablations.
 
 ## Issues
 

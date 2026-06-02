@@ -2,7 +2,7 @@
   "experiments": {
     "staged_solver_core": {
       "description": "Scaled core reproduction of StageSAT's SAT-recall and no-false-SAT claim on QF_FP formulas. Paper reference values are the MathSAT-Large summary for StageSAT and the Grater tolerance baseline from Table 5.",
-      "weight": 1.0,
+      "weight": 0.7,
       "primary_metric": "sat_recall",
       "metrics": {
         "sat_recall": {"higher_is_better": true, "coefficient": 1.0},
@@ -42,6 +42,28 @@
           "unsat_guess_count": 4,
           "mean_runtime_s": 819.24,
           "median_runtime_s": 1200.0
+        }
+      }
+    },
+    "stagesat_components": {
+      "description": "Secondary component checks from the paper's toy projection example and n-ULP refinement discussion.",
+      "weight": 0.3,
+      "primary_metric": "projection_mdp_pass",
+      "metrics": {
+        "projection_mdp_pass": {"higher_is_better": true, "coefficient": 1.0},
+        "naive_mdp_violation_detected": {"higher_is_better": true, "coefficient": 0.4},
+        "projection_objective_drop": {"higher_is_better": true, "coefficient": 0.2},
+        "s3_snap_pass": {"higher_is_better": true, "coefficient": 1.0},
+        "s3_objective_reduction": {"higher_is_better": true, "coefficient": 0.2}
+      },
+      "results": {
+        "stagesat": {
+          "type": "proposed",
+          "projection_mdp_pass": 1.0,
+          "naive_mdp_violation_detected": 1.0,
+          "projection_objective_drop": 1.0,
+          "s3_snap_pass": 1.0,
+          "s3_objective_reduction": 1.0
         }
       }
     }

@@ -59,11 +59,26 @@ def summarize(suite: list[dict[str, Any]], predictions: list[dict[str, Any]], ti
     }
 
 
+def summarize_component_diagnostics(path: str | Path) -> dict[str, float]:
+    with Path(path).open("r", encoding="utf-8") as f:
+        data = json.load(f)
+    projection = data["projection_toy"]
+    s3 = data["s3_near_miss"]
+    return {
+        "projection_mdp_pass": float(bool(projection["projection_preserves_monotone_descent"])),
+        "naive_mdp_violation_detected": float(bool(projection["naive_violates_monotone_descent"])),
+        "projection_objective_drop": float(projection["projection_before"] - projection["projection_after"]),
+        "s3_snap_pass": float(bool(s3["validated_after_refine"] and s3["s3_after"] == 0.0)),
+        "s3_objective_reduction": float(s3["s2_before"] - s3["s3_after"]),
+    }
+
+
 def main() -> None:
     parser = argparse.ArgumentParser()
     parser.add_argument("--suite", default=str(WORKSPACE / "data" / "benchmark_formulas.json"))
     parser.add_argument("--stagesat", default=str(WORKSPACE / "outputs" / "stagesat_predictions.jsonl"))
     parser.add_argument("--baseline", default=str(WORKSPACE / "outputs" / "baseline_predictions.jsonl"))
+    parser.add_argument("--components", default=str(WORKSPACE / "outputs" / "component_diagnostics.json"))
     parser.add_argument("--scores", default=str(WORKSPACE / "scoring" / "scores.json"))
     parser.add_argument("--timeout-cap-s", type=float, default=1200.0)
     args = parser.parse_args()
@@ -74,7 +89,10 @@ def main() -> None:
         results["stagesat"] = summarize(suite, read_jsonl(args.stagesat), args.timeout_cap_s)
     if Path(args.baseline).exists():
         results["smooth_tolerance_baseline"] = summarize(suite, read_jsonl(args.baseline), args.timeout_cap_s)
-    out = {"experiments": {"staged_solver_core": {"results": results}}}
+    experiments: dict[str, Any] = {"staged_solver_core": {"results": results}}
+    if Path(args.components).exists():
+        experiments["stagesat_components"] = {"results": {"stagesat": summarize_component_diagnostics(args.components)}}
+    out = {"experiments": experiments}
     scores_path = Path(args.scores)
     scores_path.parent.mkdir(parents=True, exist_ok=True)
     scores_path.write_text(json.dumps(out, indent=2, sort_keys=True) + "\n", encoding="utf-8")

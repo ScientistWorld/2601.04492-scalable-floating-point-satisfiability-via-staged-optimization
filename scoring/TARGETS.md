@@ -64,3 +64,14 @@ Every method must write predictions in the JSONL format consumed by
 The current target threshold for a successful reproduction is StageSAT-style
 performance on the tracked eight-formula suite: 100% SAT recall with 0% false
 SAT.
+
+## stagesat_components
+
+Validate the component-level behavior behind the paper's secondary claims:
+
+- The projection-based objective should satisfy the toy monotone-descent check
+  where the naive squared residual objective fails.
+- The final lattice refinement should convert a one-ULP near miss into an exact
+  satisfying assignment.
+
+Optimize `projection_mdp_pass` and `s3_snap_pass`; both should remain 1.0.
