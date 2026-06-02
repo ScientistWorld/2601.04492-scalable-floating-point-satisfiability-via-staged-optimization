@@ -60,23 +60,11 @@
 - The login-node Python environment lacks NumPy/SciPy, so after the final
   packaging cleanup the reproduction is being rerun as a CPU container test
   rather than by installing packages locally.
+- Continuation audit on 2026-06-02 found the implementation and evaluator
+  structurally sound, but the latest independent-baseline cleanup still needs a
+  container rerun before restoring `secondary_claims`.
 
 ## Deviations from Paper
-
-<!-- Do not edit this section unless you deviated from the paper's original setup.
-     For each deviation, document: what the paper used, what you substituted, and why.
-
-     ACCEPTABLE deviations (data/resource/scale substitutions — milestones still valid):
-       - Replaced a proprietary dataset with a public one
-       - Used a smaller model of the same architecture
-       - Scaled down training (fewer epochs, smaller batch)
-       - Used a different library for the same algorithm
-
-     UNACCEPTABLE deviations (algorithm substitutions — milestones above 'none' are void):
-       - Replaced the paper's algorithm with a fundamentally different one
-       - Wrote a generic model trained to approximate the method's outputs
-         instead of implementing the method's computational steps
--->
 
 - Dataset scale: the paper evaluates on SMT-COMP/MathSAT, JFS, and Grater
   benchmark suites. This workspace uses a small tracked JSON formula suite

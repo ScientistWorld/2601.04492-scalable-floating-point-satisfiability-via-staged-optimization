@@ -4,5 +4,5 @@
 action: submit
 gpus: 0
 test: true
-milestone: secondary_claims
-notes: "CPU container smoke test after final packaging cleanup: rerun scripts/reproduce.sh to regenerate scores with the independent baseline and validate the runtime/count scoring metadata changes."
+milestone: core_claim_plus
+notes: "CPU container smoke test after continuation audit: rerun scripts/reproduce.sh to regenerate scores with the independent baseline and validate the packaged StageSAT reproduction."
