@@ -27,8 +27,8 @@
 #   milestone: core_claim
 #   notes: "Reproduced the core claim. Environment packaged."
 
-action: submit
+action: done
 gpus: 0
 test: true
-milestone: core_claim
-notes: "CPU rerun on expanded eight-formula suite to check core_claim_plus: StageSAT, smooth baseline, evaluator, and validate scores."
+milestone: core_claim_plus
+notes: "Expanded StageSAT reproduction complete: actual staged algorithm runs on eight formulas with 100% SAT recall, 0% false SAT, packaged evaluator and scores."

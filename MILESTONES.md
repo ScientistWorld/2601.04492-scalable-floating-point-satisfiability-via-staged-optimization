@@ -31,4 +31,4 @@
 - The smooth one-stage tolerance baseline solved 5 of 6 SAT cases and still produced one invalid SAT assignment, preserving a non-trivial comparison surface.
 
 ## Stop Justification
-- Stopped at `core_claim_plus`: the actual StageSAT algorithm runs end-to-end and supports the central benefit-plus-soundness claim on multiple scaled settings. Full paper-scale reproduction would require the unavailable anonymous artifact and substantially larger SMT-LIB benchmark campaign.
+- Completed at milestone `core_claim_plus`.

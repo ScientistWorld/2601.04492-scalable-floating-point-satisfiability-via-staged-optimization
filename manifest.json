@@ -1,0 +1,141 @@
+{
+  "paper": {
+    "arxiv_id": "2601.04492",
+    "title": "Scalable Floating-Point Satisfiability via Staged Optimization",
+    "date": "",
+    "topics": [
+      "paper-type-metric-method",
+      "domain-systems",
+      "area-optimization",
+      "category-solving",
+      "method-staged-optimization",
+      "secondary-domain-theory",
+      "secondary-area-scientific-computing",
+      "secondary-category-formal-methods",
+      "secondary-method-smt-solving",
+      "selection-category-others"
+    ]
+  },
+  "reproduction": {
+    "milestone": "core_claim_plus",
+    "status": "done",
+    "error": null,
+    "scaffold": "codex",
+    "model": "gpt-5.5",
+    "profile": "gpt-5.5-medium",
+    "effort": "medium",
+    "gpu_hours_used": 0.0,
+    "current_iteration_gpu_budget": 30,
+    "current_iteration_gpu_hours_used": 0.0,
+    "total_gpu_hours_used": 0.0,
+    "current_iteration_cpu_hours_used": 0.023,
+    "total_cpu_hours_used": 0.023,
+    "gpu_budget": 30,
+    "duration_sec": 766.3,
+    "cost_usd": null,
+    "input_tokens": 2854282,
+    "output_tokens": 24424,
+    "cached_input_tokens": 2682880,
+    "cache_creation_tokens": null,
+    "reasoning_tokens": 0,
+    "total_input_tokens": 2854282,
+    "num_turns": 53,
+    "duration_api_ms": null,
+    "num_runs": 1,
+    "iteration_count": 0,
+    "workflow": "standard",
+    "workflow_step": 0,
+    "total_gpu_jobs": 2,
+    "time_breakdown": {
+      "working": 594.4708821773529,
+      "building": 0.08637499809265137,
+      "installing": 0.9349970817565918,
+      "waiting": 89.76189923286438
+    }
+  },
+  "agents": [
+    {
+      "scaffold": "codex",
+      "model": "gpt-5.5",
+      "profile": "gpt-5.5-medium",
+      "effort": "medium",
+      "role": "reproducer",
+      "is_iteration": false,
+      "iteration": 1,
+      "workflow": "standard",
+      "workflow_step": 0,
+      "started_at": 1780423672.6178267,
+      "finished_at": 1780424438.962801,
+      "duration_sec": 766.3,
+      "blocked_sec": 0.0,
+      "status": "done",
+      "error": null,
+      "milestone": "core_claim_plus",
+      "gpu_budget": 30,
+      "gpu_hours_used": 0.0,
+      "total_gpu_hours_used": 0.0,
+      "cpu_hours_used": 0.023,
+      "time_breakdown": {
+        "working": 594.4708821773529,
+        "building": 0.08637499809265137,
+        "installing": 0.9349970817565918,
+        "waiting": 89.76189923286438
+      },
+      "cost_usd": null,
+      "input_tokens": 2854282,
+      "output_tokens": 24424,
+      "cached_input_tokens": 2682880,
+      "cache_creation_tokens": null,
+      "reasoning_tokens": 0,
+      "total_input_tokens": 2854282,
+      "num_turns": 53,
+      "duration_api_ms": null,
+      "tool_uses": {
+        "shell": 39,
+        "file_edit": 14
+      },
+      "gpu_jobs": [
+        {
+          "run_id": "5682ae86-c34",
+          "command": "bash /home/user/scripts/run.sh",
+          "num_gpus": 0,
+          "num_cpus": 1,
+          "resource": "gpu-cpu",
+          "hive_job_id": "f4b19eb6",
+          "status": "completed",
+          "returncode": 0,
+          "duration_sec": 42.4,
+          "submitted_at": 1780424317.4640424,
+          "started_at": 1780424319.5558379,
+          "completed_at": 1780424361.9342124
+        },
+        {
+          "run_id": "dbd19c6a-25f",
+          "command": "bash /home/user/scripts/run.sh",
+          "num_gpus": 0,
+          "num_cpus": 1,
+          "resource": "gpu-cpu",
+          "hive_job_id": "c8b91010",
+          "status": "completed",
+          "returncode": 0,
+          "duration_sec": 39.2,
+          "submitted_at": 1780424138.9432614,
+          "started_at": 1780424140.4776683,
+          "completed_at": 1780424179.6331668
+        }
+      ],
+      "progress_log": "### [2026-06-02 00:00] - none\n- Read the paper's method and evaluation protocol.\n- Implemented the StageSAT solver and reusable evaluation package.\n- Next step is a compute-node smoke run before claiming `method_runs`.\n\n### [2026-06-02 00:00] - core_claim\n- Compute job `dbd19c6a-25f` ran the full reproduction script successfully.\n- StageSAT solved all 4 SAT formulas in the initial scaled suite with 0 false SAT on the UNSAT formula.\n- The smooth one-stage tolerance baseline produced one false SAT on the tiny strict interval, demonstrating the soundness constraint that StageSAT preserves.\n\n### [2026-06-02 00:00] - core_claim_plus\n- Compute job `5682ae86-c34` reran the pipeline on an expanded eight-formula suite.\n- StageSAT solved all 6 SAT formulas, returned unsat-guess on both UNSAT formulas, and had 0 false SAT reports.\n- The smooth one-stage tolerance baseline solved 5 of 6 SAT cases and still produced one invalid SAT assignment, preserving a non-trivial comparison surface."
+    }
+  ],
+  "components": {
+    "has_container": true,
+    "has_method_code": true,
+    "has_evaluation": true,
+    "has_download_script": true,
+    "has_reproduce_script": true,
+    "has_method_script": true,
+    "has_baseline": true,
+    "has_reference": true,
+    "has_data": true
+  }
+}
