@@ -59,6 +59,9 @@
   available in method diagnostics for future reruns, but it is not part of the
   committed scored baseline because the current scored artifacts predate that
   diagnostic.
+- Final scoring audit removed stale joint-S3 fields from the evaluator output
+  and kept train/test split scores focused on `staged_solver_core`; full,
+  split, and post-reproducer validation all pass after the cleanup.
 
 ## Remaining
 
@@ -83,6 +86,9 @@
   mounted worktree; they could not be restored locally, but the committed
   versions remain regular files in git. Generated `jobs/` and `trajectory/`
   artifacts were removed from git tracking.
+- An audit found stale joint-S3 diagnostic fields in evaluator output. They
+  were removed from scored artifacts because they are not listed in the
+  reference target set.
 
 ## Deviations from Paper
 

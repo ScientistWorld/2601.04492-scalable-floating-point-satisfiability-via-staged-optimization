@@ -6,7 +6,8 @@ Optimize `sat_recall` while preserving the soundness constraint:
 
 - Report SAT only with assignments that satisfy the formula under IEEE-754.
 - Keep `false_sat_rate` at 0%.
-- Minimize timeouts and unnecessary `unsat-guess` outcomes.
+- Minimize timeouts. `unsat-guess` outcomes are recorded as diagnostic context
+  because they are non-proof verdicts rather than scored SAT claims.
 
 Every method must write predictions in the JSONL format consumed by
 `scripts/evaluate.sh`.

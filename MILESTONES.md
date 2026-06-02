@@ -4,6 +4,14 @@
 
 ## Progress Log
 
+### [2026-06-02 19:04] - secondary_claims
+- Final audit kept the milestone at `secondary_claims`.
+- Removed stale unscored joint-S3 metrics from reusable evaluators and kept
+  train/test split scores focused on the formula-solving experiment so split
+  validation remains meaningful.
+- `./scripts/evaluate.sh`, train/test evaluation, `python validate.py --compare`,
+  and `python validate.py --post-reproducer --compare` pass after the cleanup.
+
 ### [2026-06-02 18:59] - secondary_claims
 - Final verification kept the milestone at `secondary_claims`.
 - Tightened method-agnostic scoring documents and removed unscored joint

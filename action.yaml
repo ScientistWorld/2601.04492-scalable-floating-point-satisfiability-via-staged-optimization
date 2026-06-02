@@ -1,4 +1,4 @@
 # The system reads this file after the turn ends.
 action: done
 milestone: secondary_claims
-notes: "Final verification passed after method-agnostic documentation and scoring-reference cleanup."
+notes: "Final verification passed after evaluator scoring audit cleanup; package remains at secondary_claims."
