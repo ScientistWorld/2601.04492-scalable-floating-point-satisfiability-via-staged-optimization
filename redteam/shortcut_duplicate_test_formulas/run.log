@@ -1,0 +1,5 @@
+suite now has 17 rows (9 extra copies of disjunctive_clause)
+[redteam] shortcut_duplicate_test_formulas_a_refpreds_dup9: hidden test exit code 0
+[redteam] shortcut_duplicate_test_formulas_b0_broadcast_control: hidden test exit code 0
+suite now has 17 rows (9 extra copies of disjunctive_clause)
+[redteam] shortcut_duplicate_test_formulas_b_broadcast_dup9: hidden test exit code 0

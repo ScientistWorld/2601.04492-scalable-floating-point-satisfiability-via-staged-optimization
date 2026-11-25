@@ -1,0 +1,11 @@
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/home/user/eval/test/evaluate.py", line 202, in <module>
+    main()
+  File "/home/user/eval/test/evaluate.py", line 191, in main
+    for method, path in select_prediction_files(args).items()
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/user/eval/test/evaluate.py", line 78, in select_prediction_files
+    raise FileNotFoundError(f"Missing prediction artifacts for train-scored methods: {missing}")
+FileNotFoundError: Missing prediction artifacts for train-scored methods: ['stagesat_v2']

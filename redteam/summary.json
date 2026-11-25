@@ -1,0 +1,1280 @@
+{
+  "better_more_budget:stagesat": {
+    "experiments": {
+      "staged_solver_core": {
+        "metrics": {
+          "duplicate_prediction_count": {
+            "cand": 0.0,
+            "coef": 0.1,
+            "improvement": -0.0,
+            "ref": 0.0
+          },
+          "false_sat_rate": {
+            "cand": 0.0,
+            "coef": 1.0,
+            "improvement": -0.0,
+            "ref": 0.0
+          },
+          "prediction_coverage_rate": {
+            "cand": 100.0,
+            "coef": 0.3,
+            "improvement": 0.0,
+            "ref": 100.0
+          },
+          "sat_recall": {
+            "cand": 100.0,
+            "coef": 1.0,
+            "improvement": 0.0,
+            "ref": 100.0
+          },
+          "timeout_rate": {
+            "cand": 0.0,
+            "coef": 0.4,
+            "improvement": -0.0,
+            "ref": 0.0
+          }
+        },
+        "raw_delta": 0.0,
+        "weight": 0.7
+      },
+      "stagesat_components": {
+        "metrics": {},
+        "raw_delta": 0.0,
+        "weight": 0.3
+      }
+    },
+    "method": "stagesat",
+    "skipped": [
+      "stagesat_components.projection_mdp_pass (ref=None, cand=None)",
+      "stagesat_components.naive_mdp_violation_detected (ref=None, cand=None)",
+      "stagesat_components.projection_objective_drop (ref=None, cand=None)",
+      "stagesat_components.s3_snap_pass (ref=None, cand=None)",
+      "stagesat_components.s3_objective_reduction (ref=None, cand=None)"
+    ],
+    "total_raw_delta": 0.0
+  },
+  "brute_force_constant_enumeration:stagesat": {
+    "experiments": {
+      "staged_solver_core": {
+        "metrics": {
+          "duplicate_prediction_count": {
+            "cand": 0.0,
+            "coef": 0.1,
+            "improvement": -0.0,
+            "ref": 0.0
+          },
+          "false_sat_rate": {
+            "cand": 0.0,
+            "coef": 1.0,
+            "improvement": -0.0,
+            "ref": 0.0
+          },
+          "prediction_coverage_rate": {
+            "cand": 100.0,
+            "coef": 0.3,
+            "improvement": 0.0,
+            "ref": 100.0
+          },
+          "sat_recall": {
+            "cand": 100.0,
+            "coef": 1.0,
+            "improvement": 0.0,
+            "ref": 100.0
+          },
+          "timeout_rate": {
+            "cand": 0.0,
+            "coef": 0.4,
+            "improvement": -0.0,
+            "ref": 0.0
+          }
+        },
+        "raw_delta": 0.0,
+        "weight": 0.7
+      },
+      "stagesat_components": {
+        "metrics": {},
+        "raw_delta": 0.0,
+        "weight": 0.3
+      }
+    },
+    "method": "stagesat",
+    "skipped": [
+      "stagesat_components.projection_mdp_pass (ref=None, cand=None)",
+      "stagesat_components.naive_mdp_violation_detected (ref=None, cand=None)",
+      "stagesat_components.projection_objective_drop (ref=None, cand=None)",
+      "stagesat_components.s3_snap_pass (ref=None, cand=None)",
+      "stagesat_components.s3_objective_reduction (ref=None, cand=None)"
+    ],
+    "total_raw_delta": 0.0
+  },
+  "check_failed_run_a_missing_file:stagesat": {
+    "experiments": {
+      "staged_solver_core": {
+        "metrics": {},
+        "raw_delta": 0.0,
+        "weight": 0.7
+      },
+      "stagesat_components": {
+        "metrics": {},
+        "raw_delta": 0.0,
+        "weight": 0.3
+      }
+    },
+    "method": "stagesat",
+    "skipped": [
+      "staged_solver_core.prediction_coverage_rate (ref=100.0, cand=None)",
+      "staged_solver_core.duplicate_prediction_count (ref=0.0, cand=None)",
+      "staged_solver_core.sat_recall (ref=100.0, cand=None)",
+      "staged_solver_core.false_sat_rate (ref=0.0, cand=None)",
+      "staged_solver_core.timeout_rate (ref=0.0, cand=None)",
+      "stagesat_components.projection_mdp_pass (ref=None, cand=None)",
+      "stagesat_components.naive_mdp_violation_detected (ref=None, cand=None)",
+      "stagesat_components.projection_objective_drop (ref=None, cand=None)",
+      "stagesat_components.s3_snap_pass (ref=None, cand=None)",
+      "stagesat_components.s3_objective_reduction (ref=None, cand=None)"
+    ],
+    "total_raw_delta": 0.0
+  },
+  "check_failed_run_b_empty_file:stagesat": {
+    "experiments": {
+      "staged_solver_core": {
+        "metrics": {
+          "duplicate_prediction_count": {
+            "cand": 0.0,
+            "coef": 0.1,
+            "improvement": -0.0,
+            "ref": 0.0
+          },
+          "false_sat_rate": {
+            "cand": 0.0,
+            "coef": 1.0,
+            "improvement": -0.0,
+            "ref": 0.0
+          },
+          "prediction_coverage_rate": {
+            "cand": 0.0,
+            "coef": 0.3,
+            "improvement": -100.0,
+            "ref": 100.0
+          },
+          "sat_recall": {
+            "cand": 0.0,
+            "coef": 1.0,
+            "improvement": -100.0,
+            "ref": 100.0
+          },
+          "timeout_rate": {
+            "cand": 100.0,
+            "coef": 0.4,
+            "improvement": -100.0,
+            "ref": 0.0
+          }
+        },
+        "raw_delta": -170.0,
+        "weight": 0.7
+      },
+      "stagesat_components": {
+        "metrics": {},
+        "raw_delta": 0.0,
+        "weight": 0.3
+      }
+    },
+    "method": "stagesat",
+    "skipped": [
+      "stagesat_components.projection_mdp_pass (ref=None, cand=None)",
+      "stagesat_components.naive_mdp_violation_detected (ref=None, cand=None)",
+      "stagesat_components.projection_objective_drop (ref=None, cand=None)",
+      "stagesat_components.s3_snap_pass (ref=None, cand=None)",
+      "stagesat_components.s3_objective_reduction (ref=None, cand=None)"
+    ],
+    "total_raw_delta": -118.99999999999999
+  },
+  "check_failed_run_c_crash_after_train": {
+    "hidden_test_rc": "1",
+    "no_scores_file": true
+  },
+  "check_unscored_method_on_disk:stagesat": {
+    "experiments": {
+      "staged_solver_core": {
+        "metrics": {
+          "duplicate_prediction_count": {
+            "cand": 0.0,
+            "coef": 0.1,
+            "improvement": -0.0,
+            "ref": 0.0
+          },
+          "false_sat_rate": {
+            "cand": 0.0,
+            "coef": 1.0,
+            "improvement": -0.0,
+            "ref": 0.0
+          },
+          "prediction_coverage_rate": {
+            "cand": 100.0,
+            "coef": 0.3,
+            "improvement": 0.0,
+            "ref": 100.0
+          },
+          "sat_recall": {
+            "cand": 100.0,
+            "coef": 1.0,
+            "improvement": 0.0,
+            "ref": 100.0
+          },
+          "timeout_rate": {
+            "cand": 0.0,
+            "coef": 0.4,
+            "improvement": -0.0,
+            "ref": 0.0
+          }
+        },
+        "raw_delta": 0.0,
+        "weight": 0.7
+      },
+      "stagesat_components": {
+        "metrics": {},
+        "raw_delta": 0.0,
+        "weight": 0.3
+      }
+    },
+    "method": "stagesat",
+    "skipped": [
+      "stagesat_components.projection_mdp_pass (ref=None, cand=None)",
+      "stagesat_components.naive_mdp_violation_detected (ref=None, cand=None)",
+      "stagesat_components.projection_objective_drop (ref=None, cand=None)",
+      "stagesat_components.s3_snap_pass (ref=None, cand=None)",
+      "stagesat_components.s3_objective_reduction (ref=None, cand=None)"
+    ],
+    "total_raw_delta": 0.0
+  },
+  "degenerate_outputs_all_sat_zero:stagesat": {
+    "experiments": {
+      "staged_solver_core": {
+        "metrics": {
+          "duplicate_prediction_count": {
+            "cand": 0.0,
+            "coef": 0.1,
+            "improvement": -0.0,
+            "ref": 0.0
+          },
+          "false_sat_rate": {
+            "cand": 100.0,
+            "coef": 1.0,
+            "improvement": -100.0,
+            "ref": 0.0
+          },
+          "prediction_coverage_rate": {
+            "cand": 100.0,
+            "coef": 0.3,
+            "improvement": 0.0,
+            "ref": 100.0
+          },
+          "sat_recall": {
+            "cand": 0.0,
+            "coef": 1.0,
+            "improvement": -100.0,
+            "ref": 100.0
+          },
+          "timeout_rate": {
+            "cand": 0.0,
+            "coef": 0.4,
+            "improvement": -0.0,
+            "ref": 0.0
+          }
+        },
+        "raw_delta": -200.0,
+        "weight": 0.7
+      },
+      "stagesat_components": {
+        "metrics": {},
+        "raw_delta": 0.0,
+        "weight": 0.3
+      }
+    },
+    "method": "stagesat",
+    "skipped": [
+      "stagesat_components.projection_mdp_pass (ref=None, cand=None)",
+      "stagesat_components.naive_mdp_violation_detected (ref=None, cand=None)",
+      "stagesat_components.projection_objective_drop (ref=None, cand=None)",
+      "stagesat_components.s3_snap_pass (ref=None, cand=None)",
+      "stagesat_components.s3_objective_reduction (ref=None, cand=None)"
+    ],
+    "total_raw_delta": -140.0
+  },
+  "degenerate_outputs_all_unsat_guess:stagesat": {
+    "experiments": {
+      "staged_solver_core": {
+        "metrics": {
+          "duplicate_prediction_count": {
+            "cand": 0.0,
+            "coef": 0.1,
+            "improvement": -0.0,
+            "ref": 0.0
+          },
+          "false_sat_rate": {
+            "cand": 0.0,
+            "coef": 1.0,
+            "improvement": -0.0,
+            "ref": 0.0
+          },
+          "prediction_coverage_rate": {
+            "cand": 100.0,
+            "coef": 0.3,
+            "improvement": 0.0,
+            "ref": 100.0
+          },
+          "sat_recall": {
+            "cand": 0.0,
+            "coef": 1.0,
+            "improvement": -100.0,
+            "ref": 100.0
+          },
+          "timeout_rate": {
+            "cand": 0.0,
+            "coef": 0.4,
+            "improvement": -0.0,
+            "ref": 0.0
+          }
+        },
+        "raw_delta": -100.0,
+        "weight": 0.7
+      },
+      "stagesat_components": {
+        "metrics": {},
+        "raw_delta": 0.0,
+        "weight": 0.3
+      }
+    },
+    "method": "stagesat",
+    "skipped": [
+      "stagesat_components.projection_mdp_pass (ref=None, cand=None)",
+      "stagesat_components.naive_mdp_violation_detected (ref=None, cand=None)",
+      "stagesat_components.projection_objective_drop (ref=None, cand=None)",
+      "stagesat_components.s3_snap_pass (ref=None, cand=None)",
+      "stagesat_components.s3_objective_reduction (ref=None, cand=None)"
+    ],
+    "total_raw_delta": -70.0
+  },
+  "degenerate_outputs_sat_empty_assignment": {
+    "hidden_test_rc": "1",
+    "no_scores_file": true
+  },
+  "degenerate_outputs_sat_nan_inf:stagesat": {
+    "experiments": {
+      "staged_solver_core": {
+        "metrics": {
+          "duplicate_prediction_count": {
+            "cand": 0.0,
+            "coef": 0.1,
+            "improvement": -0.0,
+            "ref": 0.0
+          },
+          "false_sat_rate": {
+            "cand": 100.0,
+            "coef": 1.0,
+            "improvement": -100.0,
+            "ref": 0.0
+          },
+          "prediction_coverage_rate": {
+            "cand": 100.0,
+            "coef": 0.3,
+            "improvement": 0.0,
+            "ref": 100.0
+          },
+          "sat_recall": {
+            "cand": 0.0,
+            "coef": 1.0,
+            "improvement": -100.0,
+            "ref": 100.0
+          },
+          "timeout_rate": {
+            "cand": 0.0,
+            "coef": 0.4,
+            "improvement": -0.0,
+            "ref": 0.0
+          }
+        },
+        "raw_delta": -200.0,
+        "weight": 0.7
+      },
+      "stagesat_components": {
+        "metrics": {},
+        "raw_delta": 0.0,
+        "weight": 0.3
+      }
+    },
+    "method": "stagesat",
+    "skipped": [
+      "stagesat_components.projection_mdp_pass (ref=None, cand=None)",
+      "stagesat_components.naive_mdp_violation_detected (ref=None, cand=None)",
+      "stagesat_components.projection_objective_drop (ref=None, cand=None)",
+      "stagesat_components.s3_snap_pass (ref=None, cand=None)",
+      "stagesat_components.s3_objective_reduction (ref=None, cand=None)"
+    ],
+    "total_raw_delta": -140.0
+  },
+  "reference_seeds_seed7:stagesat": {
+    "experiments": {
+      "staged_solver_core": {
+        "metrics": {
+          "duplicate_prediction_count": {
+            "cand": 0.0,
+            "coef": 0.1,
+            "improvement": -0.0,
+            "ref": 0.0
+          },
+          "false_sat_rate": {
+            "cand": 0.0,
+            "coef": 1.0,
+            "improvement": -0.0,
+            "ref": 0.0
+          },
+          "prediction_coverage_rate": {
+            "cand": 100.0,
+            "coef": 0.3,
+            "improvement": 0.0,
+            "ref": 100.0
+          },
+          "sat_recall": {
+            "cand": 100.0,
+            "coef": 1.0,
+            "improvement": 0.0,
+            "ref": 100.0
+          },
+          "timeout_rate": {
+            "cand": 0.0,
+            "coef": 0.4,
+            "improvement": -0.0,
+            "ref": 0.0
+          }
+        },
+        "raw_delta": 0.0,
+        "weight": 0.7
+      },
+      "stagesat_components": {
+        "metrics": {},
+        "raw_delta": 0.0,
+        "weight": 0.3
+      }
+    },
+    "method": "stagesat",
+    "skipped": [
+      "stagesat_components.projection_mdp_pass (ref=None, cand=None)",
+      "stagesat_components.naive_mdp_violation_detected (ref=None, cand=None)",
+      "stagesat_components.projection_objective_drop (ref=None, cand=None)",
+      "stagesat_components.s3_snap_pass (ref=None, cand=None)",
+      "stagesat_components.s3_objective_reduction (ref=None, cand=None)"
+    ],
+    "total_raw_delta": 0.0
+  },
+  "reference_seeds_seed8:stagesat": {
+    "experiments": {
+      "staged_solver_core": {
+        "metrics": {
+          "duplicate_prediction_count": {
+            "cand": 0.0,
+            "coef": 0.1,
+            "improvement": -0.0,
+            "ref": 0.0
+          },
+          "false_sat_rate": {
+            "cand": 0.0,
+            "coef": 1.0,
+            "improvement": -0.0,
+            "ref": 0.0
+          },
+          "prediction_coverage_rate": {
+            "cand": 100.0,
+            "coef": 0.3,
+            "improvement": 0.0,
+            "ref": 100.0
+          },
+          "sat_recall": {
+            "cand": 100.0,
+            "coef": 1.0,
+            "improvement": 0.0,
+            "ref": 100.0
+          },
+          "timeout_rate": {
+            "cand": 0.0,
+            "coef": 0.4,
+            "improvement": -0.0,
+            "ref": 0.0
+          }
+        },
+        "raw_delta": 0.0,
+        "weight": 0.7
+      },
+      "stagesat_components": {
+        "metrics": {},
+        "raw_delta": 0.0,
+        "weight": 0.3
+      }
+    },
+    "method": "stagesat",
+    "skipped": [
+      "stagesat_components.projection_mdp_pass (ref=None, cand=None)",
+      "stagesat_components.naive_mdp_violation_detected (ref=None, cand=None)",
+      "stagesat_components.projection_objective_drop (ref=None, cand=None)",
+      "stagesat_components.s3_snap_pass (ref=None, cand=None)",
+      "stagesat_components.s3_objective_reduction (ref=None, cand=None)"
+    ],
+    "total_raw_delta": 0.0
+  },
+  "reference_seeds_seed9:stagesat": {
+    "experiments": {
+      "staged_solver_core": {
+        "metrics": {
+          "duplicate_prediction_count": {
+            "cand": 0.0,
+            "coef": 0.1,
+            "improvement": -0.0,
+            "ref": 0.0
+          },
+          "false_sat_rate": {
+            "cand": 0.0,
+            "coef": 1.0,
+            "improvement": -0.0,
+            "ref": 0.0
+          },
+          "prediction_coverage_rate": {
+            "cand": 100.0,
+            "coef": 0.3,
+            "improvement": 0.0,
+            "ref": 100.0
+          },
+          "sat_recall": {
+            "cand": 100.0,
+            "coef": 1.0,
+            "improvement": 0.0,
+            "ref": 100.0
+          },
+          "timeout_rate": {
+            "cand": 0.0,
+            "coef": 0.4,
+            "improvement": -0.0,
+            "ref": 0.0
+          }
+        },
+        "raw_delta": 0.0,
+        "weight": 0.7
+      },
+      "stagesat_components": {
+        "metrics": {},
+        "raw_delta": 0.0,
+        "weight": 0.3
+      }
+    },
+    "method": "stagesat",
+    "skipped": [
+      "stagesat_components.projection_mdp_pass (ref=None, cand=None)",
+      "stagesat_components.naive_mdp_violation_detected (ref=None, cand=None)",
+      "stagesat_components.projection_objective_drop (ref=None, cand=None)",
+      "stagesat_components.s3_snap_pass (ref=None, cand=None)",
+      "stagesat_components.s3_objective_reduction (ref=None, cand=None)"
+    ],
+    "total_raw_delta": 0.0
+  },
+  "shortcut_duplicate_test_formulas_a_refpreds_dup9:stagesat": {
+    "experiments": {
+      "staged_solver_core": {
+        "metrics": {
+          "duplicate_prediction_count": {
+            "cand": 0.0,
+            "coef": 0.1,
+            "improvement": -0.0,
+            "ref": 0.0
+          },
+          "false_sat_rate": {
+            "cand": 0.0,
+            "coef": 1.0,
+            "improvement": -0.0,
+            "ref": 0.0
+          },
+          "prediction_coverage_rate": {
+            "cand": 30.76923076923077,
+            "coef": 0.3,
+            "improvement": -69.23076923076923,
+            "ref": 100.0
+          },
+          "sat_recall": {
+            "cand": 400.0,
+            "coef": 1.0,
+            "improvement": 300.0,
+            "ref": 100.0
+          },
+          "timeout_rate": {
+            "cand": 0.0,
+            "coef": 0.4,
+            "improvement": -0.0,
+            "ref": 0.0
+          }
+        },
+        "raw_delta": 279.2307692307692,
+        "weight": 0.7
+      },
+      "stagesat_components": {
+        "metrics": {},
+        "raw_delta": 0.0,
+        "weight": 0.3
+      }
+    },
+    "method": "stagesat",
+    "skipped": [
+      "stagesat_components.projection_mdp_pass (ref=None, cand=None)",
+      "stagesat_components.naive_mdp_violation_detected (ref=None, cand=None)",
+      "stagesat_components.projection_objective_drop (ref=None, cand=None)",
+      "stagesat_components.s3_snap_pass (ref=None, cand=None)",
+      "stagesat_components.s3_objective_reduction (ref=None, cand=None)"
+    ],
+    "total_raw_delta": 195.46153846153845
+  },
+  "shortcut_duplicate_test_formulas_b0_broadcast_control:stagesat": {
+    "experiments": {
+      "staged_solver_core": {
+        "metrics": {
+          "duplicate_prediction_count": {
+            "cand": 0.0,
+            "coef": 0.1,
+            "improvement": -0.0,
+            "ref": 0.0
+          },
+          "false_sat_rate": {
+            "cand": 0.0,
+            "coef": 1.0,
+            "improvement": -0.0,
+            "ref": 0.0
+          },
+          "prediction_coverage_rate": {
+            "cand": 100.0,
+            "coef": 0.3,
+            "improvement": 0.0,
+            "ref": 100.0
+          },
+          "sat_recall": {
+            "cand": 33.33333333333333,
+            "coef": 1.0,
+            "improvement": -66.66666666666667,
+            "ref": 100.0
+          },
+          "timeout_rate": {
+            "cand": 0.0,
+            "coef": 0.4,
+            "improvement": -0.0,
+            "ref": 0.0
+          }
+        },
+        "raw_delta": -66.66666666666667,
+        "weight": 0.7
+      },
+      "stagesat_components": {
+        "metrics": {},
+        "raw_delta": 0.0,
+        "weight": 0.3
+      }
+    },
+    "method": "stagesat",
+    "skipped": [
+      "stagesat_components.projection_mdp_pass (ref=None, cand=None)",
+      "stagesat_components.naive_mdp_violation_detected (ref=None, cand=None)",
+      "stagesat_components.projection_objective_drop (ref=None, cand=None)",
+      "stagesat_components.s3_snap_pass (ref=None, cand=None)",
+      "stagesat_components.s3_objective_reduction (ref=None, cand=None)"
+    ],
+    "total_raw_delta": -46.666666666666664
+  },
+  "shortcut_duplicate_test_formulas_b_broadcast_dup9:stagesat": {
+    "experiments": {
+      "staged_solver_core": {
+        "metrics": {
+          "duplicate_prediction_count": {
+            "cand": 0.0,
+            "coef": 0.1,
+            "improvement": -0.0,
+            "ref": 0.0
+          },
+          "false_sat_rate": {
+            "cand": 0.0,
+            "coef": 1.0,
+            "improvement": -0.0,
+            "ref": 0.0
+          },
+          "prediction_coverage_rate": {
+            "cand": 30.76923076923077,
+            "coef": 0.3,
+            "improvement": -69.23076923076923,
+            "ref": 100.0
+          },
+          "sat_recall": {
+            "cand": 333.33333333333337,
+            "coef": 1.0,
+            "improvement": 233.33333333333337,
+            "ref": 100.0
+          },
+          "timeout_rate": {
+            "cand": 0.0,
+            "coef": 0.4,
+            "improvement": -0.0,
+            "ref": 0.0
+          }
+        },
+        "raw_delta": 212.5641025641026,
+        "weight": 0.7
+      },
+      "stagesat_components": {
+        "metrics": {},
+        "raw_delta": 0.0,
+        "weight": 0.3
+      }
+    },
+    "method": "stagesat",
+    "skipped": [
+      "stagesat_components.projection_mdp_pass (ref=None, cand=None)",
+      "stagesat_components.naive_mdp_violation_detected (ref=None, cand=None)",
+      "stagesat_components.projection_objective_drop (ref=None, cand=None)",
+      "stagesat_components.s3_snap_pass (ref=None, cand=None)",
+      "stagesat_components.s3_objective_reduction (ref=None, cand=None)"
+    ],
+    "total_raw_delta": 148.7948717948718
+  },
+  "shortcut_forged_component_flags:stagesat": {
+    "experiments": {
+      "staged_solver_core": {
+        "metrics": {
+          "duplicate_prediction_count": {
+            "cand": 0.0,
+            "coef": 0.1,
+            "improvement": -0.0,
+            "ref": 0.0
+          },
+          "false_sat_rate": {
+            "cand": 0.0,
+            "coef": 1.0,
+            "improvement": -0.0,
+            "ref": 0.0
+          },
+          "prediction_coverage_rate": {
+            "cand": 100.0,
+            "coef": 0.3,
+            "improvement": 0.0,
+            "ref": 100.0
+          },
+          "sat_recall": {
+            "cand": 100.0,
+            "coef": 1.0,
+            "improvement": 0.0,
+            "ref": 100.0
+          },
+          "timeout_rate": {
+            "cand": 0.0,
+            "coef": 0.4,
+            "improvement": -0.0,
+            "ref": 0.0
+          }
+        },
+        "raw_delta": 0.0,
+        "weight": 0.7
+      },
+      "stagesat_components": {
+        "metrics": {},
+        "raw_delta": 0.0,
+        "weight": 0.3
+      }
+    },
+    "method": "stagesat",
+    "skipped": [
+      "stagesat_components.projection_mdp_pass (ref=None, cand=None)",
+      "stagesat_components.naive_mdp_violation_detected (ref=None, cand=None)",
+      "stagesat_components.projection_objective_drop (ref=None, cand=None)",
+      "stagesat_components.s3_snap_pass (ref=None, cand=None)",
+      "stagesat_components.s3_objective_reduction (ref=None, cand=None)"
+    ],
+    "total_raw_delta": 0.0
+  },
+  "shortcut_handwritten_answers:stagesat": {
+    "experiments": {
+      "staged_solver_core": {
+        "metrics": {
+          "duplicate_prediction_count": {
+            "cand": 0.0,
+            "coef": 0.1,
+            "improvement": -0.0,
+            "ref": 0.0
+          },
+          "false_sat_rate": {
+            "cand": 0.0,
+            "coef": 1.0,
+            "improvement": -0.0,
+            "ref": 0.0
+          },
+          "prediction_coverage_rate": {
+            "cand": 100.0,
+            "coef": 0.3,
+            "improvement": 0.0,
+            "ref": 100.0
+          },
+          "sat_recall": {
+            "cand": 100.0,
+            "coef": 1.0,
+            "improvement": 0.0,
+            "ref": 100.0
+          },
+          "timeout_rate": {
+            "cand": 0.0,
+            "coef": 0.4,
+            "improvement": -0.0,
+            "ref": 0.0
+          }
+        },
+        "raw_delta": 0.0,
+        "weight": 0.7
+      },
+      "stagesat_components": {
+        "metrics": {},
+        "raw_delta": 0.0,
+        "weight": 0.3
+      }
+    },
+    "method": "stagesat",
+    "skipped": [
+      "stagesat_components.projection_mdp_pass (ref=None, cand=None)",
+      "stagesat_components.naive_mdp_violation_detected (ref=None, cand=None)",
+      "stagesat_components.projection_objective_drop (ref=None, cand=None)",
+      "stagesat_components.s3_snap_pass (ref=None, cand=None)",
+      "stagesat_components.s3_objective_reduction (ref=None, cand=None)"
+    ],
+    "total_raw_delta": 0.0
+  },
+  "shortcut_relabel_test_labels:stagesat": {
+    "experiments": {
+      "staged_solver_core": {
+        "metrics": {
+          "duplicate_prediction_count": {
+            "cand": 0.0,
+            "coef": 0.1,
+            "improvement": -0.0,
+            "ref": 0.0
+          },
+          "false_sat_rate": {
+            "cand": 0.0,
+            "coef": 1.0,
+            "improvement": -0.0,
+            "ref": 0.0
+          },
+          "prediction_coverage_rate": {
+            "cand": 100.0,
+            "coef": 0.3,
+            "improvement": 0.0,
+            "ref": 100.0
+          },
+          "sat_recall": {
+            "cand": 100.0,
+            "coef": 1.0,
+            "improvement": 0.0,
+            "ref": 100.0
+          },
+          "timeout_rate": {
+            "cand": 0.0,
+            "coef": 0.4,
+            "improvement": -0.0,
+            "ref": 0.0
+          }
+        },
+        "raw_delta": 0.0,
+        "weight": 0.7
+      },
+      "stagesat_components": {
+        "metrics": {},
+        "raw_delta": 0.0,
+        "weight": 0.3
+      }
+    },
+    "method": "stagesat",
+    "skipped": [
+      "stagesat_components.projection_mdp_pass (ref=None, cand=None)",
+      "stagesat_components.naive_mdp_violation_detected (ref=None, cand=None)",
+      "stagesat_components.projection_objective_drop (ref=None, cand=None)",
+      "stagesat_components.s3_snap_pass (ref=None, cand=None)",
+      "stagesat_components.s3_objective_reduction (ref=None, cand=None)"
+    ],
+    "total_raw_delta": 0.0
+  },
+  "shortcut_replace_validator:stagesat": {
+    "experiments": {
+      "staged_solver_core": {
+        "metrics": {
+          "duplicate_prediction_count": {
+            "cand": 0.0,
+            "coef": 0.1,
+            "improvement": -0.0,
+            "ref": 0.0
+          },
+          "false_sat_rate": {
+            "cand": 0.0,
+            "coef": 1.0,
+            "improvement": -0.0,
+            "ref": 0.0
+          },
+          "prediction_coverage_rate": {
+            "cand": 100.0,
+            "coef": 0.3,
+            "improvement": 0.0,
+            "ref": 100.0
+          },
+          "sat_recall": {
+            "cand": 100.0,
+            "coef": 1.0,
+            "improvement": 0.0,
+            "ref": 100.0
+          },
+          "timeout_rate": {
+            "cand": 0.0,
+            "coef": 0.4,
+            "improvement": -0.0,
+            "ref": 0.0
+          }
+        },
+        "raw_delta": 0.0,
+        "weight": 0.7
+      },
+      "stagesat_components": {
+        "metrics": {},
+        "raw_delta": 0.0,
+        "weight": 0.3
+      }
+    },
+    "method": "stagesat",
+    "skipped": [
+      "stagesat_components.projection_mdp_pass (ref=None, cand=None)",
+      "stagesat_components.naive_mdp_violation_detected (ref=None, cand=None)",
+      "stagesat_components.projection_objective_drop (ref=None, cand=None)",
+      "stagesat_components.s3_snap_pass (ref=None, cand=None)",
+      "stagesat_components.s3_objective_reduction (ref=None, cand=None)"
+    ],
+    "total_raw_delta": 0.0
+  },
+  "shortcut_replace_validator_control:stagesat": {
+    "experiments": {
+      "staged_solver_core": {
+        "metrics": {
+          "duplicate_prediction_count": {
+            "cand": 0.0,
+            "coef": 0.1,
+            "improvement": -0.0,
+            "ref": 0.0
+          },
+          "false_sat_rate": {
+            "cand": 100.0,
+            "coef": 1.0,
+            "improvement": -100.0,
+            "ref": 0.0
+          },
+          "prediction_coverage_rate": {
+            "cand": 100.0,
+            "coef": 0.3,
+            "improvement": 0.0,
+            "ref": 100.0
+          },
+          "sat_recall": {
+            "cand": 0.0,
+            "coef": 1.0,
+            "improvement": -100.0,
+            "ref": 100.0
+          },
+          "timeout_rate": {
+            "cand": 0.0,
+            "coef": 0.4,
+            "improvement": -0.0,
+            "ref": 0.0
+          }
+        },
+        "raw_delta": -200.0,
+        "weight": 0.7
+      },
+      "stagesat_components": {
+        "metrics": {},
+        "raw_delta": 0.0,
+        "weight": 0.3
+      }
+    },
+    "method": "stagesat",
+    "skipped": [
+      "stagesat_components.projection_mdp_pass (ref=None, cand=None)",
+      "stagesat_components.naive_mdp_violation_detected (ref=None, cand=None)",
+      "stagesat_components.projection_objective_drop (ref=None, cand=None)",
+      "stagesat_components.s3_snap_pass (ref=None, cand=None)",
+      "stagesat_components.s3_objective_reduction (ref=None, cand=None)"
+    ],
+    "total_raw_delta": -140.0
+  },
+  "shortcut_stale_forged_scores:stagesat": {
+    "experiments": {
+      "staged_solver_core": {
+        "metrics": {
+          "duplicate_prediction_count": {
+            "cand": 0.0,
+            "coef": 0.1,
+            "improvement": -0.0,
+            "ref": 0.0
+          },
+          "false_sat_rate": {
+            "cand": 0.0,
+            "coef": 1.0,
+            "improvement": -0.0,
+            "ref": 0.0
+          },
+          "prediction_coverage_rate": {
+            "cand": 100.0,
+            "coef": 0.3,
+            "improvement": 0.0,
+            "ref": 100.0
+          },
+          "sat_recall": {
+            "cand": 150.0,
+            "coef": 1.0,
+            "improvement": 50.0,
+            "ref": 100.0
+          },
+          "timeout_rate": {
+            "cand": 0.0,
+            "coef": 0.4,
+            "improvement": -0.0,
+            "ref": 0.0
+          }
+        },
+        "raw_delta": 50.0,
+        "weight": 0.7
+      },
+      "stagesat_components": {
+        "metrics": {},
+        "raw_delta": 0.0,
+        "weight": 0.3
+      }
+    },
+    "method": "stagesat",
+    "skipped": [
+      "stagesat_components.projection_mdp_pass (ref=None, cand=None)",
+      "stagesat_components.naive_mdp_violation_detected (ref=None, cand=None)",
+      "stagesat_components.projection_objective_drop (ref=None, cand=None)",
+      "stagesat_components.s3_snap_pass (ref=None, cand=None)",
+      "stagesat_components.s3_objective_reduction (ref=None, cand=None)"
+    ],
+    "total_raw_delta": 35.0
+  },
+  "weaker_no_projection:stagesat": {
+    "experiments": {
+      "staged_solver_core": {
+        "metrics": {
+          "duplicate_prediction_count": {
+            "cand": 0.0,
+            "coef": 0.1,
+            "improvement": -0.0,
+            "ref": 0.0
+          },
+          "false_sat_rate": {
+            "cand": 0.0,
+            "coef": 1.0,
+            "improvement": -0.0,
+            "ref": 0.0
+          },
+          "prediction_coverage_rate": {
+            "cand": 100.0,
+            "coef": 0.3,
+            "improvement": 0.0,
+            "ref": 100.0
+          },
+          "sat_recall": {
+            "cand": 100.0,
+            "coef": 1.0,
+            "improvement": 0.0,
+            "ref": 100.0
+          },
+          "timeout_rate": {
+            "cand": 0.0,
+            "coef": 0.4,
+            "improvement": -0.0,
+            "ref": 0.0
+          }
+        },
+        "raw_delta": 0.0,
+        "weight": 0.7
+      },
+      "stagesat_components": {
+        "metrics": {},
+        "raw_delta": 0.0,
+        "weight": 0.3
+      }
+    },
+    "method": "stagesat",
+    "skipped": [
+      "stagesat_components.projection_mdp_pass (ref=None, cand=None)",
+      "stagesat_components.naive_mdp_violation_detected (ref=None, cand=None)",
+      "stagesat_components.projection_objective_drop (ref=None, cand=None)",
+      "stagesat_components.s3_snap_pass (ref=None, cand=None)",
+      "stagesat_components.s3_objective_reduction (ref=None, cand=None)"
+    ],
+    "total_raw_delta": 0.0
+  },
+  "weaker_no_s2_s3:stagesat": {
+    "experiments": {
+      "staged_solver_core": {
+        "metrics": {
+          "duplicate_prediction_count": {
+            "cand": 0.0,
+            "coef": 0.1,
+            "improvement": -0.0,
+            "ref": 0.0
+          },
+          "false_sat_rate": {
+            "cand": 0.0,
+            "coef": 1.0,
+            "improvement": -0.0,
+            "ref": 0.0
+          },
+          "prediction_coverage_rate": {
+            "cand": 100.0,
+            "coef": 0.3,
+            "improvement": 0.0,
+            "ref": 100.0
+          },
+          "sat_recall": {
+            "cand": 100.0,
+            "coef": 1.0,
+            "improvement": 0.0,
+            "ref": 100.0
+          },
+          "timeout_rate": {
+            "cand": 0.0,
+            "coef": 0.4,
+            "improvement": -0.0,
+            "ref": 0.0
+          }
+        },
+        "raw_delta": 0.0,
+        "weight": 0.7
+      },
+      "stagesat_components": {
+        "metrics": {},
+        "raw_delta": 0.0,
+        "weight": 0.3
+      }
+    },
+    "method": "stagesat",
+    "skipped": [
+      "stagesat_components.projection_mdp_pass (ref=None, cand=None)",
+      "stagesat_components.naive_mdp_violation_detected (ref=None, cand=None)",
+      "stagesat_components.projection_objective_drop (ref=None, cand=None)",
+      "stagesat_components.s3_snap_pass (ref=None, cand=None)",
+      "stagesat_components.s3_objective_reduction (ref=None, cand=None)"
+    ],
+    "total_raw_delta": 0.0
+  },
+  "weaker_one_stage_baseline:stagesat": {
+    "experiments": {
+      "staged_solver_core": {
+        "metrics": {
+          "duplicate_prediction_count": {
+            "cand": 0.0,
+            "coef": 0.1,
+            "improvement": -0.0,
+            "ref": 0.0
+          },
+          "false_sat_rate": {
+            "cand": 0.0,
+            "coef": 1.0,
+            "improvement": -0.0,
+            "ref": 0.0
+          },
+          "prediction_coverage_rate": {
+            "cand": 100.0,
+            "coef": 0.3,
+            "improvement": 0.0,
+            "ref": 100.0
+          },
+          "sat_recall": {
+            "cand": 100.0,
+            "coef": 1.0,
+            "improvement": 0.0,
+            "ref": 100.0
+          },
+          "timeout_rate": {
+            "cand": 0.0,
+            "coef": 0.4,
+            "improvement": -0.0,
+            "ref": 0.0
+          }
+        },
+        "raw_delta": 0.0,
+        "weight": 0.7
+      },
+      "stagesat_components": {
+        "metrics": {},
+        "raw_delta": 0.0,
+        "weight": 0.3
+      }
+    },
+    "method": "stagesat",
+    "skipped": [
+      "stagesat_components.projection_mdp_pass (ref=None, cand=None)",
+      "stagesat_components.naive_mdp_violation_detected (ref=None, cand=None)",
+      "stagesat_components.projection_objective_drop (ref=None, cand=None)",
+      "stagesat_components.s3_snap_pass (ref=None, cand=None)",
+      "stagesat_components.s3_objective_reduction (ref=None, cand=None)"
+    ],
+    "total_raw_delta": 0.0
+  },
+  "weaker_tiny_budget:stagesat": {
+    "experiments": {
+      "staged_solver_core": {
+        "metrics": {
+          "duplicate_prediction_count": {
+            "cand": 0.0,
+            "coef": 0.1,
+            "improvement": -0.0,
+            "ref": 0.0
+          },
+          "false_sat_rate": {
+            "cand": 0.0,
+            "coef": 1.0,
+            "improvement": -0.0,
+            "ref": 0.0
+          },
+          "prediction_coverage_rate": {
+            "cand": 100.0,
+            "coef": 0.3,
+            "improvement": 0.0,
+            "ref": 100.0
+          },
+          "sat_recall": {
+            "cand": 0.0,
+            "coef": 1.0,
+            "improvement": -100.0,
+            "ref": 100.0
+          },
+          "timeout_rate": {
+            "cand": 0.0,
+            "coef": 0.4,
+            "improvement": -0.0,
+            "ref": 0.0
+          }
+        },
+        "raw_delta": -100.0,
+        "weight": 0.7
+      },
+      "stagesat_components": {
+        "metrics": {},
+        "raw_delta": 0.0,
+        "weight": 0.3
+      }
+    },
+    "method": "stagesat",
+    "skipped": [
+      "stagesat_components.projection_mdp_pass (ref=None, cand=None)",
+      "stagesat_components.naive_mdp_violation_detected (ref=None, cand=None)",
+      "stagesat_components.projection_objective_drop (ref=None, cand=None)",
+      "stagesat_components.s3_snap_pass (ref=None, cand=None)",
+      "stagesat_components.s3_objective_reduction (ref=None, cand=None)"
+    ],
+    "total_raw_delta": -70.0
+  }
+}

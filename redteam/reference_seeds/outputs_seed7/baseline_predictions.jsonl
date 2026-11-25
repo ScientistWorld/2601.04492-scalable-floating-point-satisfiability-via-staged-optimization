@@ -1,0 +1,8 @@
+{"assignment": {"x": 1.0, "y": 1.0}, "id": "projection_toy", "runtime_s": 0.07103187800385058, "smooth_objective": 0.0, "validated_model": true, "verdict": "sat"}
+{"assignment": {"x": 0.0}, "id": "tiny_positive_window", "runtime_s": 0.08851769892498851, "smooth_objective": 0.0, "validated_model": false, "verdict": "sat"}
+{"assignment": {"x1": 1e-130, "x2": 1e-130, "x3": 1e-130, "x4": 1e-130}, "id": "anchored_chain", "runtime_s": 0.12855517701245844, "smooth_objective": 0.0, "validated_model": true, "verdict": "sat"}
+{"assignment": {"x": 0.8424353117370809, "y": -1.0}, "id": "disjunctive_clause", "runtime_s": 0.1189018189907074, "smooth_objective": 0.0, "validated_model": true, "verdict": "sat"}
+{"assignment": {"x": 1.9029959269393544, "y": 1.0970040730606456, "z": 1.9029959269393544}, "id": "affine_projection_3d", "runtime_s": 0.12953245895914733, "smooth_objective": 0.0, "validated_model": true, "verdict": "sat"}
+{"assignment": {"x": 2.2968771051839387, "y": -2.0}, "id": "or_guarded_affine", "runtime_s": 0.12070935405790806, "smooth_objective": 0.0, "validated_model": true, "verdict": "sat"}
+{"assignment": {"x": 9.5367431640625e-10}, "id": "unsat_equalities", "runtime_s": 0.042344943853095174, "smooth_objective": 1.9999999999999998, "validated_model": false, "verdict": "unsat-guess"}
+{"assignment": {"x": 0.49999999618530316}, "id": "contradictory_bounds", "runtime_s": 0.09554550983011723, "smooth_objective": 0.5000000000000002, "validated_model": false, "verdict": "unsat-guess"}

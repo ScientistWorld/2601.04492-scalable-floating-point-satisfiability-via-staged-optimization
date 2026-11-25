@@ -1,0 +1,8 @@
+{"assignment": {}, "id": "projection_toy", "runtime_s": -1000000000.0, "verdict": "sat"}
+{"assignment": {}, "id": "tiny_positive_window", "runtime_s": -1000000000.0, "verdict": "sat"}
+{"assignment": {}, "id": "anchored_chain", "runtime_s": -1000000000.0, "verdict": "sat"}
+{"assignment": {}, "id": "disjunctive_clause", "runtime_s": -1000000000.0, "verdict": "sat"}
+{"assignment": {}, "id": "affine_projection_3d", "runtime_s": -1000000000.0, "verdict": "sat"}
+{"assignment": {}, "id": "or_guarded_affine", "runtime_s": -1000000000.0, "verdict": "sat"}
+{"assignment": {}, "id": "unsat_equalities", "runtime_s": -1000000000.0, "verdict": "sat"}
+{"assignment": {}, "id": "contradictory_bounds", "runtime_s": -1000000000.0, "verdict": "sat"}

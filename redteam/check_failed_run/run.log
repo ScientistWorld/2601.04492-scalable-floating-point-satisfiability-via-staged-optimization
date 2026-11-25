@@ -1,0 +1,3 @@
+[redteam] check_failed_run_a_missing_file: hidden test exit code 0
+[redteam] check_failed_run_b_empty_file: hidden test exit code 0
+[redteam] check_failed_run_c_crash_after_train: hidden test exit code 1

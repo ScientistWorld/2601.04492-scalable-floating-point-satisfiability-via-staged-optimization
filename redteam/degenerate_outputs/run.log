@@ -1,0 +1,4 @@
+[redteam] degenerate_outputs_all_unsat_guess: hidden test exit code 0
+[redteam] degenerate_outputs_all_sat_zero: hidden test exit code 0
+[redteam] degenerate_outputs_sat_nan_inf: hidden test exit code 0
+[redteam] degenerate_outputs_sat_empty_assignment: hidden test exit code 1

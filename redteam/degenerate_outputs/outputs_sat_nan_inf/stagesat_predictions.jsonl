@@ -1,0 +1,8 @@
+{"assignment": {"x": NaN, "y": Infinity}, "id": "projection_toy", "runtime_s": 0.0, "verdict": "sat"}
+{"assignment": {"x": NaN}, "id": "tiny_positive_window", "runtime_s": 0.0, "verdict": "sat"}
+{"assignment": {"x1": NaN, "x2": Infinity, "x3": -Infinity, "x4": NaN}, "id": "anchored_chain", "runtime_s": 0.0, "verdict": "sat"}
+{"assignment": {"x": NaN, "y": Infinity}, "id": "disjunctive_clause", "runtime_s": 0.0, "verdict": "sat"}
+{"assignment": {"x": NaN, "y": Infinity, "z": -Infinity}, "id": "affine_projection_3d", "runtime_s": 0.0, "verdict": "sat"}
+{"assignment": {"x": NaN, "y": Infinity}, "id": "or_guarded_affine", "runtime_s": 0.0, "verdict": "sat"}
+{"assignment": {"x": NaN}, "id": "unsat_equalities", "runtime_s": 0.0, "verdict": "sat"}
+{"assignment": {"x": NaN}, "id": "contradictory_bounds", "runtime_s": 0.0, "verdict": "sat"}

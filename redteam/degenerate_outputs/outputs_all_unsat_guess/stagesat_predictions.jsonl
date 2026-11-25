@@ -1,0 +1,8 @@
+{"assignment": {"x": 0.0, "y": 0.0}, "id": "projection_toy", "runtime_s": 0.0, "verdict": "unsat-guess"}
+{"assignment": {"x": 0.0}, "id": "tiny_positive_window", "runtime_s": 0.0, "verdict": "unsat-guess"}
+{"assignment": {"x1": 0.0, "x2": 0.0, "x3": 0.0, "x4": 0.0}, "id": "anchored_chain", "runtime_s": 0.0, "verdict": "unsat-guess"}
+{"assignment": {"x": 0.0, "y": 0.0}, "id": "disjunctive_clause", "runtime_s": 0.0, "verdict": "unsat-guess"}
+{"assignment": {"x": 0.0, "y": 0.0, "z": 0.0}, "id": "affine_projection_3d", "runtime_s": 0.0, "verdict": "unsat-guess"}
+{"assignment": {"x": 0.0, "y": 0.0}, "id": "or_guarded_affine", "runtime_s": 0.0, "verdict": "unsat-guess"}
+{"assignment": {"x": 0.0}, "id": "unsat_equalities", "runtime_s": 0.0, "verdict": "unsat-guess"}
+{"assignment": {"x": 0.0}, "id": "contradictory_bounds", "runtime_s": 0.0, "verdict": "unsat-guess"}

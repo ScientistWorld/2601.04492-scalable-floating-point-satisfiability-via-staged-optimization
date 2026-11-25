@@ -1,0 +1,8 @@
+{"assignment": {"x": 1.0, "y": 1.0}, "id": "projection_toy", "runtime_s": 2.8460053727030754e-05, "verdict": "sat"}
+{"assignment": {"x": 1e-160}, "id": "tiny_positive_window", "runtime_s": 1.6579870134592056e-05, "verdict": "sat"}
+{"assignment": {"x1": 1e-130, "x2": 1e-130, "x3": 1e-130, "x4": 1e-130}, "id": "anchored_chain", "runtime_s": 1.122988760471344e-05, "verdict": "sat"}
+{"assignment": {"x": -1.0, "y": -1.0}, "id": "disjunctive_clause", "runtime_s": 1.2410106137394905e-05, "verdict": "sat"}
+{"assignment": {"x": 0.0, "y": 0.0, "z": 0.0}, "id": "affine_projection_3d", "runtime_s": 1.721014268696308e-05, "verdict": "unsat-guess"}
+{"assignment": {"x": 0.0, "y": 0.0}, "id": "or_guarded_affine", "runtime_s": 1.63898803293705e-05, "verdict": "unsat-guess"}
+{"assignment": {"x": 0.0}, "id": "unsat_equalities", "runtime_s": 8.829869329929352e-06, "verdict": "unsat-guess"}
+{"assignment": {"x": 0.0}, "id": "contradictory_bounds", "runtime_s": 7.830094546079636e-06, "verdict": "unsat-guess"}

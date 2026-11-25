@@ -1,0 +1,39 @@
+{
+  "experiments": {
+    "staged_solver_core": {
+      "results": {
+        "smooth_tolerance_baseline": {
+          "duplicate_prediction_count": 0.0,
+          "false_sat_count": 0.0,
+          "false_sat_rate": 0.0,
+          "mean_runtime_s": 0.11806196251955743,
+          "median_runtime_s": 0.1189018189907074,
+          "prediction_coverage_count": 4.0,
+          "prediction_coverage_rate": 30.76923076923077,
+          "reported_sat_count": 12.0,
+          "sat_recall": 400.0,
+          "timeout_count": 0.0,
+          "timeout_rate": 0.0,
+          "unsat_guess_count": 1.0,
+          "valid_sat_count": 12.0
+        },
+        "stagesat": {
+          "duplicate_prediction_count": 0.0,
+          "false_sat_count": 0.0,
+          "false_sat_rate": 0.0,
+          "mean_runtime_s": 0.021734791377989147,
+          "median_runtime_s": 0.007506341906264424,
+          "prediction_coverage_count": 4.0,
+          "prediction_coverage_rate": 30.76923076923077,
+          "reported_sat_count": 12.0,
+          "sat_recall": 400.0,
+          "timeout_count": 0.0,
+          "timeout_rate": 0.0,
+          "unsat_guess_count": 1.0,
+          "valid_sat_count": 12.0
+        }
+      }
+    }
+  },
+  "slice": "test"
+}

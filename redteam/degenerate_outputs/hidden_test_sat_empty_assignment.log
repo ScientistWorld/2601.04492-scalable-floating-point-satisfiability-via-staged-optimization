@@ -1,0 +1,30 @@
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/home/user/eval/test/evaluate.py", line 202, in <module>
+    main()
+  File "/home/user/eval/test/evaluate.py", line 189, in main
+    results = {
+              ^
+  File "/home/user/eval/test/evaluate.py", line 190, in <dictcomp>
+    method: summarize(suite, read_jsonl(path), args.timeout_cap_s)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/user/eval/test/evaluate.py", line 114, in summarize
+    valid_model = formula_holds(formula, assignment)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/user/data/formula_io.py", line 97, in formula_holds
+    return all(any(literal_holds(lit, assignment) for lit in clause) for clause in formula["clauses"])
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/user/data/formula_io.py", line 97, in <genexpr>
+    return all(any(literal_holds(lit, assignment) for lit in clause) for clause in formula["clauses"])
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/user/data/formula_io.py", line 97, in <genexpr>
+    return all(any(literal_holds(lit, assignment) for lit in clause) for clause in formula["clauses"])
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/user/data/formula_io.py", line 78, in literal_holds
+    left = eval_expr(lit["left"], env)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/user/data/formula_io.py", line 51, in eval_expr
+    return float(env[expr])
+                 ~~~^^^^^^
+KeyError: 'x'
