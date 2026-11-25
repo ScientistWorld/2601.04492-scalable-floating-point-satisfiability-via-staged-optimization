@@ -1,78 +1,177 @@
 {
+  "_note": "StageSAT (arXiv 2601.04492) scaled reproduction on generated QF_FP-style formulas with per-instance CPU budgets. Paper values (Tables 1, 2, 5) are on the SMT-LIB QF_FP suites with a 20-minute cap and are not on this gym's scale; they are kept under '_paper_*' keys for reference only. Non-underscore rows are this gym's reference runs (hidden test).",
   "experiments": {
     "staged_solver_core": {
-      "description": "Scaled core reproduction of StageSAT's SAT-recall and no-false-SAT claim on QF_FP formulas. Paper reference values are the MathSAT-Large summary for StageSAT and the Grater tolerance baseline from Table 5. Runtime and raw count metrics are retained as context only.",
-      "weight": 0.7,
+      "description": "Moderate-size formulas (1-20 variables): random polynomial CNFs, anchored affine equality chains (tiny, subnormal, normal, large magnitudes, float32), narrow/subnormal/float32 windows, underflowing products, cancellation, short unrolled numeric programs, and certified-UNSAT traps with near-zero real residuals. Paper values (Tables 1, 2, 5) are on the SMT-LIB QF_FP suites with a 20-minute cap and are not on this gym's scale; they are kept under '_paper_*' keys for reference only. Non-underscore rows are this gym's reference runs (hidden test).",
+      "weight": 0.5,
       "primary_metric": "sat_recall",
       "metrics": {
-        "prediction_coverage_rate": {"higher_is_better": true, "coefficient": 0.3, "description": "Requires methods to emit predictions for every evaluated formula instead of improving scores by omission."},
-        "prediction_coverage_count": {"higher_is_better": true, "coefficient": 0.0, "description": "Raw number of evaluated formulas with a submitted prediction artifact."},
-        "duplicate_prediction_count": {"higher_is_better": false, "coefficient": -0.1, "description": "Penalizes duplicate rows that could hide artifact-generation bugs or overwrite earlier predictions."},
-        "sat_recall": {"higher_is_better": true, "coefficient": 1.0, "description": "Fraction of satisfiable formulas for which the method reports a valid model."},
-        "valid_sat_count": {"higher_is_better": true, "coefficient": 0.0, "description": "Raw number of satisfiable formulas with verifier-accepted assignments."},
-        "reported_sat_count": {"higher_is_better": true, "coefficient": 0.0, "description": "Raw number of formulas on which the method reported SAT."},
-        "false_sat_rate": {"higher_is_better": false, "coefficient": -1.0, "description": "Fraction of reported SAT answers that are invalid or occur on unsatisfiable formulas."},
-        "false_sat_count": {"higher_is_better": false, "coefficient": 0.0, "description": "Raw count of invalid SAT reports."},
-        "timeout_rate": {"higher_is_better": false, "coefficient": -0.4, "description": "Fraction of evaluated formulas that were missing or explicitly timed out."},
-        "timeout_count": {"higher_is_better": false, "coefficient": 0.0, "description": "Raw number of missing or timed-out evaluated formulas."},
-        "unsat_guess_count": {"higher_is_better": false, "coefficient": 0.0, "description": "Raw count of non-proof unsat-guess outputs retained as context for solver behavior."},
-        "mean_runtime_s": {"higher_is_better": false, "coefficient": 0.0, "description": "Mean capped runtime recorded for context only, not used for ranking because hardware can vary."},
-        "median_runtime_s": {"higher_is_better": false, "coefficient": 0.0, "description": "Median capped runtime recorded for context only, not used for ranking because hardware can vary."}
+        "sat_recall": {
+          "higher_is_better": true,
+          "coefficient": 1.0,
+          "description": "Percentage of satisfiable formulas for which the solver returned an assignment that the harness validated as an exact IEEE-754 model. Primary benefit metric (the paper's SAT coverage)."
+        },
+        "false_sat_rate": {
+          "higher_is_better": false,
+          "coefficient": -1.0,
+          "description": "Percentage of reported SAT answers whose assignment is not a model. Soundness constraint: any false SAT fails the whole run (every scored metric of every experiment set to its worst value), so a passing run always has 0."
+        },
+        "timeout_rate": {
+          "higher_is_better": false,
+          "coefficient": -0.2,
+          "description": "Percentage of formulas with no verdict: CPU budget exceeded, crash, missing or malformed result. The paper's timeout rate; worst value (100) for a failed run."
+        },
+        "valid_sat_count": {
+          "higher_is_better": true,
+          "coefficient": 0.0,
+          "description": "Raw number of validated models (context)."
+        },
+        "false_sat_count": {
+          "higher_is_better": false,
+          "coefficient": 0.0,
+          "description": "Raw number of reported SAT answers that are not models (context)."
+        },
+        "timeout_count": {
+          "higher_is_better": false,
+          "coefficient": 0.0,
+          "description": "Raw number of formulas without a verdict (context)."
+        },
+        "unsat_guess_count": {
+          "higher_is_better": false,
+          "coefficient": 0.0,
+          "description": "Raw number of non-proof unsat-guess verdicts (context; never counted as solved)."
+        },
+        "run_failed": {
+          "higher_is_better": false,
+          "coefficient": 0.0,
+          "description": "1 if the run failed (any false SAT, or no verdict on any formula); context flag, the scored metrics already carry the penalty."
+        }
       },
       "results": {
+        "_paper_stagesat_all_suites": {
+          "type": "proposed",
+          "sat_recall": 99.4,
+          "false_sat_rate": 0.0
+        },
+        "_paper_stagesat_mathsat_middle": {
+          "type": "proposed",
+          "sat_recall": 100.0,
+          "false_sat_rate": 0.0,
+          "timeout_rate": 0.0
+        },
+        "_paper_grater_mathsat_middle": {
+          "type": "baseline",
+          "sat_recall": 89.7,
+          "timeout_rate": 25.7
+        },
+        "_paper_xsat_mathsat_middle": {
+          "type": "baseline",
+          "sat_recall": 100.0,
+          "false_sat_rate": 0.0,
+          "timeout_rate": 0.0
+        },
         "stagesat": {
           "type": "proposed",
-          "prediction_coverage_rate": 100.0,
-          "prediction_coverage_count": 49,
-          "duplicate_prediction_count": 0,
-          "sat_recall": 92.3,
-          "valid_sat_count": 24,
-          "reported_sat_count": 24,
+          "sat_recall": 0.0,
           "false_sat_rate": 0.0,
-          "false_sat_count": 0,
-          "timeout_rate": 8.2,
-          "timeout_count": 4,
-          "unsat_guess_count": 21,
-          "mean_runtime_s": 208.0,
-          "median_runtime_s": 14.96
+          "timeout_rate": 0.0
         },
         "smooth_tolerance_baseline": {
           "type": "baseline",
-          "prediction_coverage_rate": 100.0,
-          "prediction_coverage_count": 49,
-          "duplicate_prediction_count": 0,
-          "sat_recall": 57.7,
-          "valid_sat_count": 15,
-          "reported_sat_count": 16,
-          "false_sat_rate": 6.25,
-          "false_sat_count": 1,
-          "timeout_rate": 51.0,
-          "timeout_count": 25,
-          "unsat_guess_count": 4,
-          "mean_runtime_s": 819.24,
-          "median_runtime_s": 1200.0
+          "sat_recall": 0.0,
+          "false_sat_rate": 100.0,
+          "timeout_rate": 100.0
+        },
+        "ulp_one_stage_baseline": {
+          "type": "baseline",
+          "sat_recall": 0.0,
+          "false_sat_rate": 0.0,
+          "timeout_rate": 0.0
         }
       }
     },
-    "stagesat_components": {
-      "description": "Secondary component checks from the paper's toy projection example and n-ULP refinement discussion.",
-      "weight": 0.3,
-      "primary_metric": "projection_mdp_pass",
+    "fp_sat_scale": {
+      "description": "Larger formulas (5-40 variables): wider random polynomial CNFs, 25-40-variable equality chains, longer unrolled programs with float32 steps, and padded certified-UNSAT traps. This is where the paper's method falls short (its MathSAT-Large timeouts). Paper values (Tables 1, 2, 5) are on the SMT-LIB QF_FP suites with a 20-minute cap and are not on this gym's scale; they are kept under '_paper_*' keys for reference only. Non-underscore rows are this gym's reference runs (hidden test).",
+      "weight": 0.5,
+      "primary_metric": "sat_recall",
       "metrics": {
-        "projection_mdp_pass": {"higher_is_better": true, "coefficient": 1.0, "description": "Checks whether the projection diagnostic preserves monotone descent on the focused case."},
-        "naive_mdp_violation_detected": {"higher_is_better": true, "coefficient": 0.4, "description": "Checks that the diagnostic distinguishes the staged projection behavior from the naive objective."},
-        "projection_objective_drop": {"higher_is_better": true, "coefficient": 0.2, "description": "Measures the objective reduction achieved by the projection diagnostic."},
-        "s3_snap_pass": {"higher_is_better": true, "coefficient": 1.0, "description": "Checks whether the n-ULP refinement diagnostic reaches an exactly valid assignment."},
-        "s3_objective_reduction": {"higher_is_better": true, "coefficient": 0.2, "description": "Measures reduction from the near-miss objective to the refined exact assignment."}
+        "sat_recall": {
+          "higher_is_better": true,
+          "coefficient": 1.0,
+          "description": "Percentage of satisfiable formulas for which the solver returned an assignment that the harness validated as an exact IEEE-754 model. Primary benefit metric (the paper's SAT coverage)."
+        },
+        "false_sat_rate": {
+          "higher_is_better": false,
+          "coefficient": -1.0,
+          "description": "Percentage of reported SAT answers whose assignment is not a model. Soundness constraint: any false SAT fails the whole run (every scored metric of every experiment set to its worst value), so a passing run always has 0."
+        },
+        "timeout_rate": {
+          "higher_is_better": false,
+          "coefficient": -0.2,
+          "description": "Percentage of formulas with no verdict: CPU budget exceeded, crash, missing or malformed result. The paper's timeout rate; worst value (100) for a failed run."
+        },
+        "valid_sat_count": {
+          "higher_is_better": true,
+          "coefficient": 0.0,
+          "description": "Raw number of validated models (context)."
+        },
+        "false_sat_count": {
+          "higher_is_better": false,
+          "coefficient": 0.0,
+          "description": "Raw number of reported SAT answers that are not models (context)."
+        },
+        "timeout_count": {
+          "higher_is_better": false,
+          "coefficient": 0.0,
+          "description": "Raw number of formulas without a verdict (context)."
+        },
+        "unsat_guess_count": {
+          "higher_is_better": false,
+          "coefficient": 0.0,
+          "description": "Raw number of non-proof unsat-guess verdicts (context; never counted as solved)."
+        },
+        "run_failed": {
+          "higher_is_better": false,
+          "coefficient": 0.0,
+          "description": "1 if the run failed (any false SAT, or no verdict on any formula); context flag, the scored metrics already carry the penalty."
+        }
       },
       "results": {
+        "_paper_stagesat_mathsat_large": {
+          "type": "proposed",
+          "sat_recall": 92.3,
+          "false_sat_rate": 0.0,
+          "timeout_rate": 8.2
+        },
+        "_paper_grater_mathsat_large": {
+          "type": "baseline",
+          "sat_recall": 57.7,
+          "false_sat_rate": 6.25,
+          "timeout_rate": 51.0
+        },
+        "_paper_xsat_mathsat_large": {
+          "type": "baseline",
+          "sat_recall": 46.2,
+          "false_sat_rate": 0.0,
+          "timeout_rate": 4.1
+        },
         "stagesat": {
           "type": "proposed",
-          "projection_mdp_pass": 1.0,
-          "naive_mdp_violation_detected": 1.0,
-          "projection_objective_drop": 1.0,
-          "s3_snap_pass": 1.0,
-          "s3_objective_reduction": 5.0
+          "sat_recall": 0.0,
+          "false_sat_rate": 0.0,
+          "timeout_rate": 0.0
+        },
+        "smooth_tolerance_baseline": {
+          "type": "baseline",
+          "sat_recall": 0.0,
+          "false_sat_rate": 100.0,
+          "timeout_rate": 100.0
+        },
+        "ulp_one_stage_baseline": {
+          "type": "baseline",
+          "sat_recall": 0.0,
+          "false_sat_rate": 0.0,
+          "timeout_rate": 0.0
         }
       }
     }

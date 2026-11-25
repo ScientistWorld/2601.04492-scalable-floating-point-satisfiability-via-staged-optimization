@@ -1,12 +1,7 @@
 #!/bin/bash
+# Reproduction scores on the visible suite: same harness as the train split,
+# written to scoring/scores.json.
 set -euo pipefail
-
-SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
-REPO_ROOT="$(cd "${SCRIPT_DIR}/.." && pwd)"
+REPO_ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 cd "${REPO_ROOT}"
-python -m eval.evaluate \
-  --suite data/benchmark_formulas.json \
-  --stagesat outputs/stagesat_predictions.jsonl \
-  --baseline outputs/baseline_predictions.jsonl \
-  --components outputs/component_diagnostics.json \
-  --scores scoring/scores.json
+exec python3 -I "${REPO_ROOT}/eval/train/evaluate.py" --scores "${REPO_ROOT}/scoring/scores.json" "$@"

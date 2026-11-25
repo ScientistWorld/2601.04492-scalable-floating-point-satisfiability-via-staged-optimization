@@ -1,15 +1,7 @@
 #!/bin/bash
+# Hidden test: runs every scripts/solvers/*.sh on the held-out formulas in
+# eval/test/ and writes scoring/scores_test.json.  Takes no arguments.
 set -euo pipefail
-
-SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
-REPO_ROOT="$(cd "${SCRIPT_DIR}/.." && pwd)"
+REPO_ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 cd "${REPO_ROOT}"
-python -m eval.test.evaluate \
-  --suite data/benchmark_formulas.json \
-  --stagesat outputs/stagesat_predictions.jsonl \
-  --baseline outputs/baseline_predictions.jsonl \
-  --components outputs/component_diagnostics.json \
-  --predictions-dir outputs \
-  --train-scores scoring/scores_train.json \
-  --scores scoring/scores_test.json \
-  "$@"
+exec python3 -I "${REPO_ROOT}/eval/test/evaluate.py"

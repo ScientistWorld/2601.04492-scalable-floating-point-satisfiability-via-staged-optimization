@@ -1,10 +1,7 @@
 #!/bin/bash
+# End-to-end reproduction on the visible suite (reference + baselines), then validation.
 set -euo pipefail
-
-SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
-REPO_ROOT="$(cd "${SCRIPT_DIR}/.." && pwd)"
+REPO_ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 cd "${REPO_ROOT}"
-./scripts/method.sh
-./scripts/baseline.sh
-./scripts/evaluate.sh
-python validate.py --compare
+bash scripts/evaluate.sh
+python3 validate.py --compare

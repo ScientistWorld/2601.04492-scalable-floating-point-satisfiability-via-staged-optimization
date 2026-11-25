@@ -1,14 +1,5 @@
 #!/bin/bash
+# Run the reference solver on one formula:  scripts/method.sh <formula.json> <result.json>
+# (scripts/evaluate_train.sh --solver stagesat runs it on the whole train split).
 set -euo pipefail
-
-SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
-REPO_ROOT="$(cd "${SCRIPT_DIR}/.." && pwd)"
-cd "${REPO_ROOT}"
-python -m method.stagesat \
-  --suite data/benchmark_formulas.json \
-  --output outputs/stagesat_predictions.jsonl \
-  --maxiter "${MAXITER:-300}" \
-  --s3-radius "${S3_RADIUS:-3}"
-
-python -m method.diagnostics \
-  --output outputs/component_diagnostics.json
+exec bash "$(dirname "${BASH_SOURCE[0]}")/solvers/stagesat.sh" "$@"
