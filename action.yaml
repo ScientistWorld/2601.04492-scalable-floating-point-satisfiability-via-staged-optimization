@@ -1,2 +1,8 @@
-action: done
-notes: "Redteam: hidden test saturated (reference, baseline, ablations, brute force all tie at 100/0); test scores agent-controlled files; duplicate-formula and forged-score shortcuts exceed reference; see REDTEAM.md"
+# Once you set action to 'submit' or 'done', STOP immediately.
+# Do NOT sleep, poll, or wait for jobs. The system reads this file
+# only after your turn ends.
+action: pending
+gpus: 0
+test: false
+milestone: secondary_claims
+notes: ""
