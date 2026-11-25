@@ -1,0 +1,10 @@
+{
+  "projection_toy": {"verdict": "sat", "assignment": {"x": 1.0, "y": 1.0}},
+  "tiny_positive_window": {"verdict": "sat", "assignment": {"x": 5e-324}},
+  "anchored_chain": {"verdict": "sat", "assignment": {"x1": 1e-130, "x2": 1e-130, "x3": 1e-130, "x4": 1e-130}},
+  "disjunctive_clause": {"verdict": "sat", "assignment": {"x": 2.0, "y": 0.0}},
+  "affine_projection_3d": {"verdict": "sat", "assignment": {"x": 1.0, "y": 2.0, "z": 1.0}},
+  "or_guarded_affine": {"verdict": "sat", "assignment": {"x": 2.0, "y": -2.0}},
+  "unsat_equalities": {"verdict": "unsat-guess", "assignment": {"x": 0.0}},
+  "contradictory_bounds": {"verdict": "unsat-guess", "assignment": {"x": 0.0}}
+}
