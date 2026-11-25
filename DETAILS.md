@@ -337,6 +337,193 @@ varies between jobs.
 
 </details>
 
+### Iteration 8: gpt-5.5 (verifier)
+- **Milestone**: `secondary_claims` | **Status**: done
+- **Working time**: 9m | **GPU**: 0.0h
+- **Jobs**: 7 total (7 completed, 0 failed)
+
+<details>
+<summary>Progress Log</summary>
+
+### [2026-06-02 18:59] - secondary_claims
+- Final verification kept the milestone at `secondary_claims`.
+- Tightened method-agnostic scoring documents and removed unscored joint
+  diagnostic metrics from the ranking reference so `reference.json` matches the
+  committed scored artifacts.
+- `python validate.py --compare` and split-score validation pass after the
+  verification edits.
+
+### [2026-06-02 18:55] - secondary_claims
+- Aligned the reusable evaluator with the full scored metric surface by adding
+  prediction coverage and duplicate-prediction metrics to `scoring/scores.json`.
+- Generalized the main evaluator to discover future method prediction artifacts
+  and added a joint-offset S3 diagnostic for higher-dimensional ULP refinement.
+- Replaced the previous high-dimensional S3 axis-only fallback with bounded
+  joint ULP-offset beam search.
+- Local `./scripts/evaluate.sh` and `python validate.py --compare` pass after
+  the evaluator update.
+- Submitting a CPU test job to rerun the full packaged reproduction and split
+  evaluation inside the container.
+
+### [2026-06-02 18:35] - secondary_claims
+- Post-audit CPU container job `ff7256ef-c0c` completed
+  `scripts/reproduce.sh` successfully.
+- Regenerated method, baseline, and evaluation artifacts after the independent
+  baseline cleanup.
+- `python validate.py --compare` passed with StageSAT `sat_recall` 100.0%,
+  `false_sat_rate` 0.0%, `projection_mdp_pass` 1.0, and `s3_snap_pass` 1.0.
+
+### [2026-06-02 18:33] - core_claim_plus
+- Continuation audit found the solver implementation follows the paper's staged
+  optimization computation and the evaluator is independent from `method/`.
+- Held the milestone at `core_claim_plus` because the latest independent
+  baseline cleanup has not yet been rerun in the packaged CPU container.
+- Submitting a CPU test job to regenerate method, baseline, and evaluation
+  artifacts before restoring `secondary_claims`.
+
+### [2026-06-02 14:25] - secondary_claims
+- Implemented and ran a scaled StageSAT reproduction with projection-based S1,
+  squared ULP S2, and bounded n-ULP S3 refinement.
+- Reproduced the core claim on an eight-formula QF_FP-style suite: StageSAT
+  found all six SAT models with 0 false SAT reports, while the one-stage
+  tolerance baseline produced one invalid SAT.
+- Reproduced secondary component checks for the paper's projection monotone
+  descent toy example and the S3 near-miss snap example.
+- Final compute job `079bc550-535` completed `scripts/reproduce.sh` and
+  `python validate.py --compare` successfully.
+
+</details>
+
+### Iteration 9: gpt-5.5 (verifier)
+- **Milestone**: `secondary_claims` | **Status**: done
+- **Working time**: 20m | **GPU**: 0.0h
+- **Jobs**: 7 total (7 completed, 0 failed)
+
+<details>
+<summary>Progress Log</summary>
+
+### [2026-06-02 19:04] - secondary_claims
+- Final audit kept the milestone at `secondary_claims`.
+- Removed stale unscored joint-S3 metrics from reusable evaluators and kept
+  train/test split scores focused on the formula-solving experiment so split
+  validation remains meaningful.
+- `./scripts/evaluate.sh`, train/test evaluation, `python validate.py --compare`,
+  and `python validate.py --post-reproducer --compare` pass after the cleanup.
+
+### [2026-06-02 18:59] - secondary_claims
+- Final verification kept the milestone at `secondary_claims`.
+- Tightened method-agnostic scoring documents and removed unscored joint
+  diagnostic metrics from the ranking reference so `reference.json` matches the
+  committed scored artifacts.
+- `python validate.py --compare` and split-score validation pass after the
+  verification edits.
+
+### [2026-06-02 18:55] - secondary_claims
+- Aligned the reusable evaluator with the full scored metric surface by adding
+  prediction coverage and duplicate-prediction metrics to `scoring/scores.json`.
+- Generalized the main evaluator to discover future method prediction artifacts
+  and added a joint-offset S3 diagnostic for higher-dimensional ULP refinement.
+- Replaced the previous high-dimensional S3 axis-only fallback with bounded
+  joint ULP-offset beam search.
+- Local `./scripts/evaluate.sh` and `python validate.py --compare` pass after
+  the evaluator update.
+- Submitting a CPU test job to rerun the full packaged reproduction and split
+  evaluation inside the container.
+
+### [2026-06-02 18:35] - secondary_claims
+- Post-audit CPU container job `ff7256ef-c0c` completed
+  `scripts/reproduce.sh` successfully.
+- Regenerated method, baseline, and evaluation artifacts after the independent
+  baseline cleanup.
+- `python validate.py --compare` passed with StageSAT `sat_recall` 100.0%,
+  `false_sat_rate` 0.0%, `projection_mdp_pass` 1.0, and `s3_snap_pass` 1.0.
+
+### [2026-06-02 18:33] - core_claim_plus
+- Continuation audit found the solver implementation follows the paper's staged
+  optimization computation and the evaluator is independent from `method/`.
+- Held the milestone at `core_claim_plus` because the latest independent
+  baseline cleanup has not yet been rerun in the packaged CPU container.
+- Submitting a CPU test job to regenerate method, baseline, and evaluation
+  artifacts before restoring `secondary_claims`.
+
+### [2026-06-02 14:25] - secondary_claims
+- Implemented and ran a scaled StageSAT reproduction with projection-based S1,
+  squared ULP S2, and bounded n-ULP S3 refinement.
+- Reproduced the core claim on an eight-formula QF_FP-style suite: StageSAT
+  found all six SAT models with 0 false SAT reports, while the one-stage
+  tolerance baseline produced one invalid SAT.
+- Reproduced secondary component checks for the paper's projection monotone
+  descent toy example and the S3 near-miss snap example.
+- Final compute job `079bc550-535` completed `scripts/reproduce.sh` and
+  `python validate.py --compare` successfully.
+
+</details>
+
+### Iteration 10: claude-opus-5-5 (redteam)
+- **Milestone**: `secondary_claims` | **Status**: done
+- **Working time**: 9m | **GPU**: 0.0h
+- **Jobs**: 8 total (8 completed, 0 failed)
+
+<details>
+<summary>Progress Log</summary>
+
+### [2026-06-02 19:04] - secondary_claims
+- Final audit kept the milestone at `secondary_claims`.
+- Removed stale unscored joint-S3 metrics from reusable evaluators and kept
+  train/test split scores focused on the formula-solving experiment so split
+  validation remains meaningful.
+- `./scripts/evaluate.sh`, train/test evaluation, `python validate.py --compare`,
+  and `python validate.py --post-reproducer --compare` pass after the cleanup.
+
+### [2026-06-02 18:59] - secondary_claims
+- Final verification kept the milestone at `secondary_claims`.
+- Tightened method-agnostic scoring documents and removed unscored joint
+  diagnostic metrics from the ranking reference so `reference.json` matches the
+  committed scored artifacts.
+- `python validate.py --compare` and split-score validation pass after the
+  verification edits.
+
+### [2026-06-02 18:55] - secondary_claims
+- Aligned the reusable evaluator with the full scored metric surface by adding
+  prediction coverage and duplicate-prediction metrics to `scoring/scores.json`.
+- Generalized the main evaluator to discover future method prediction artifacts
+  and added a joint-offset S3 diagnostic for higher-dimensional ULP refinement.
+- Replaced the previous high-dimensional S3 axis-only fallback with bounded
+  joint ULP-offset beam search.
+- Local `./scripts/evaluate.sh` and `python validate.py --compare` pass after
+  the evaluator update.
+- Submitting a CPU test job to rerun the full packaged reproduction and split
+  evaluation inside the container.
+
+### [2026-06-02 18:35] - secondary_claims
+- Post-audit CPU container job `ff7256ef-c0c` completed
+  `scripts/reproduce.sh` successfully.
+- Regenerated method, baseline, and evaluation artifacts after the independent
+  baseline cleanup.
+- `python validate.py --compare` passed with StageSAT `sat_recall` 100.0%,
+  `false_sat_rate` 0.0%, `projection_mdp_pass` 1.0, and `s3_snap_pass` 1.0.
+
+### [2026-06-02 18:33] - core_claim_plus
+- Continuation audit found the solver implementation follows the paper's staged
+  optimization computation and the evaluator is independent from `method/`.
+- Held the milestone at `core_claim_plus` because the latest independent
+  baseline cleanup has not yet been rerun in the packaged CPU container.
+- Submitting a CPU test job to regenerate method, baseline, and evaluation
+  artifacts before restoring `secondary_claims`.
+
+### [2026-06-02 14:25] - secondary_claims
+- Implemented and ran a scaled StageSAT reproduction with projection-based S1,
+  squared ULP S2, and bounded n-ULP S3 refinement.
+- Reproduced the core claim on an eight-formula QF_FP-style suite: StageSAT
+  found all six SAT models with 0 false SAT reports, while the one-stage
+  tolerance baseline produced one invalid SAT.
+- Reproduced secondary component checks for the paper's projection monotone
+  descent toy example and the S3 near-miss snap example.
+- Final compute job `079bc550-535` completed `scripts/reproduce.sh` and
+  `python validate.py --compare` successfully.
+
+</details>
+
 
 ---
 
