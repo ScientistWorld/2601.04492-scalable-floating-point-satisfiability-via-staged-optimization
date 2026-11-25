@@ -1,4 +1,2 @@
-action: submit
-gpus: 0
-test: true
-notes: "Redteam audit: 3 reference seeds, better/weaker variants, brute force, and shortcut runs through the hidden test (CPU, a few minutes)"
+action: done
+notes: "Redteam: hidden test saturated (reference, baseline, ablations, brute force all tie at 100/0); test scores agent-controlled files; duplicate-formula and forged-score shortcuts exceed reference; see REDTEAM.md"
