@@ -1,0 +1,29 @@
+[
+ {
+  "id": "staged_solver_core-poly-000",
+  "experiment": "staged_solver_core",
+  "family": "poly",
+  "expected": "sat",
+  "cap_s": 1.0,
+  "outcome": "crash",
+  "cpu_s": 0.020436999999999997
+ },
+ {
+  "id": "staged_solver_core-poly-001",
+  "experiment": "staged_solver_core",
+  "family": "poly",
+  "expected": "sat",
+  "cap_s": 1.0,
+  "outcome": "crash",
+  "cpu_s": 0.020145000000000003
+ },
+ {
+  "id": "staged_solver_core-window-039",
+  "experiment": "staged_solver_core",
+  "family": "window",
+  "expected": "sat",
+  "cap_s": 1.0,
+  "outcome": "crash",
+  "cpu_s": 0.020921000000000002
+ }
+]

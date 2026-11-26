@@ -1,12 +1,12 @@
 # Constraints
 
-The benchmark formulas in `data/benchmark_formulas.json` are fixed for scoring.
-Do not change labels, bounds, formula clauses, or evaluator validation logic to
-improve scores.
-
-Future methods may change solver internals, optimizers, starting-point policy,
-or refinement strategy, but must output the same prediction schema and must not
-hardcode formula ids to verdicts.
-
-`unsat-guess` is not a proof of unsatisfiability. It is tracked separately and
-must not be counted as a successful SAT model.
+- The formulas, their labels, the CPU budgets and the validation semantics are
+  fixed by the evaluator (`eval/`).  Do not edit `eval/`, the held-out suite,
+  or the budgets; editing `data/` never changes test scoring.
+- A method is a script in `scripts/solvers/` that reads one formula and writes
+  one result; it must produce concrete assignments for SAT answers and must
+  not depend on formula ids or on files outside its own code and the formula
+  it is given.
+- `unsat-guess` is not a proof and is never counted as solved.
+- All work done for a formula, including child processes, counts against that
+  formula's CPU budget.

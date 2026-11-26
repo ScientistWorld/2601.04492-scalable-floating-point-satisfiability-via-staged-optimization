@@ -1,0 +1,5 @@
+[test] 248 formulas, solvers: ['better_propagation_lattice', 'more_search_anytime', 'stagesat_seed8', 'stagesat_seed9'], speed benchmark 0.087s (cap factor 0.96)
+[test] better_propagation_lattice: {'staged_solver_core': (82.8, 0.0, 0.0), 'fp_sat_scale': (53.6, 0.0, 0.0)} (166s)
+[test] more_search_anytime: {'staged_solver_core': (44.8, 0.0, 0.0), 'fp_sat_scale': (1.2, 0.0, 0.0)} (493s)
+[test] stagesat_seed8: {'staged_solver_core': (43.1, 0.0, 0.0), 'fp_sat_scale': (2.4, 0.0, 0.0)} (391s)
+[test] stagesat_seed9: {'staged_solver_core': (44.0, 0.0, 0.0), 'fp_sat_scale': (2.4, 0.0, 0.0)} (396s)

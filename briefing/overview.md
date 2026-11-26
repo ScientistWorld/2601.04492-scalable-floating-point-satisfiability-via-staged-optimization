@@ -4,13 +4,15 @@
 **Title:** Scalable Floating-Point Satisfiability via Staged Optimization
 **Domain:** Floating-point SMT solving
 
-StageSAT reframes floating-point satisfiability as staged optimization: smooth
-projection-aided descent, squared ULP optimization, and bounded ULP lattice
-refinement. The central claim is that this finds many satisfiable QF_FP models
-while avoiding spurious SAT reports.
+StageSAT reframes floating-point satisfiability as staged optimisation:
+projection-aided smooth descent, a squared-ULP representing function, and a
+bounded ULP-lattice refinement.  The paper's claim is that this finds models
+for more satisfiable QF_FP formulas than prior optimisation-based solvers
+while never reporting a spurious model.
 
-The packaged reproduction uses a compact JSON formula suite to exercise the
-paper's core mechanisms and scores both benefit (`sat_recall`) and soundness
-constraints (`false_sat_rate`). Two compute jobs reproduced the core pattern:
-StageSAT found all SAT models in the expanded suite with zero false SAT, while
-the one-stage tolerance baseline accepted an invalid near-zero assignment.
+This gym measures exactly that on generated QF_FP-style formulas whose
+families mirror the paper's benchmark suites.  Methods are executables run by
+the evaluator on every formula under a per-instance CPU budget; SAT answers are
+validated bit-exactly, and a single spurious SAT fails the run.  Two
+experiments: moderate-size formulas and larger ones (where the paper's method
+falls short).  See `briefing/problem.md` and `briefing/evaluation.md`.

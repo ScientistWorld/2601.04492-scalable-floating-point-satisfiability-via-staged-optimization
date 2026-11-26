@@ -1,0 +1,73 @@
+{
+  "experiments": {
+    "fp_sat_scale": {
+      "results": {
+        "smooth_tolerance_baseline": {
+          "false_sat_count": 20.0,
+          "false_sat_rate": 100.0,
+          "run_failed": 1.0,
+          "sat_recall": 0.0,
+          "timeout_count": 0.0,
+          "timeout_rate": 100.0,
+          "unsat_guess_count": 84.0,
+          "valid_sat_count": 0.0
+        },
+        "stagesat": {
+          "false_sat_count": 0.0,
+          "false_sat_rate": 0.0,
+          "run_failed": 0.0,
+          "sat_recall": 2.380952380952381,
+          "timeout_count": 0.0,
+          "timeout_rate": 0.0,
+          "unsat_guess_count": 102.0,
+          "valid_sat_count": 2.0
+        },
+        "ulp_one_stage_baseline": {
+          "false_sat_count": 0.0,
+          "false_sat_rate": 0.0,
+          "run_failed": 0.0,
+          "sat_recall": 0.0,
+          "timeout_count": 11.0,
+          "timeout_rate": 10.576923076923077,
+          "unsat_guess_count": 93.0,
+          "valid_sat_count": 0.0
+        }
+      }
+    },
+    "staged_solver_core": {
+      "results": {
+        "smooth_tolerance_baseline": {
+          "false_sat_count": 48.0,
+          "false_sat_rate": 100.0,
+          "run_failed": 1.0,
+          "sat_recall": 0.0,
+          "timeout_count": 0.0,
+          "timeout_rate": 100.0,
+          "unsat_guess_count": 84.0,
+          "valid_sat_count": 12.0
+        },
+        "stagesat": {
+          "false_sat_count": 0.0,
+          "false_sat_rate": 0.0,
+          "run_failed": 0.0,
+          "sat_recall": 43.96551724137931,
+          "timeout_count": 0.0,
+          "timeout_rate": 0.0,
+          "unsat_guess_count": 93.0,
+          "valid_sat_count": 51.0
+        },
+        "ulp_one_stage_baseline": {
+          "false_sat_count": 0.0,
+          "false_sat_rate": 0.0,
+          "run_failed": 0.0,
+          "sat_recall": 16.379310344827587,
+          "timeout_count": 6.0,
+          "timeout_rate": 4.166666666666667,
+          "unsat_guess_count": 119.0,
+          "valid_sat_count": 19.0
+        }
+      }
+    }
+  },
+  "slice": "test"
+}

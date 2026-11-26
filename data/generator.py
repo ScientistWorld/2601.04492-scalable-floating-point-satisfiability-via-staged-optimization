@@ -197,7 +197,8 @@ def fam_poly(rng: random.Random, fid: str, d: int, m: int, eq_frac: float, sort:
             return b
 
 
-def fam_chain(rng: random.Random, fid: str, n: int, scale_exp: float, sort: str, n_guards: int) -> dict:
+def fam_chain(rng: random.Random, fid: str, n: int, scale_exp: float, sort: str, n_guards: int,
+              weights: tuple[float, float, float] = (0.15, 0.3, 0.55), p_pow2: float = 0.0) -> dict:
     while True:
         b = Builder(rng)
         xs = [rsigned(rng, scale_exp - 2, scale_exp, 0.2)]
@@ -205,8 +206,10 @@ def fam_chain(rng: random.Random, fid: str, n: int, scale_exp: float, sort: str,
         for i in range(n - 1):
             prev = xs[-1]
             for _ in range(50):
-                kind = rng.choices(["copy", "scale", "affine"], [0.15, 0.3, 0.55])[0]
+                kind = rng.choices(["copy", "scale", "affine"], list(weights))[0]
                 a = to_sort(rsigned(rng, -1, 1, 0.25), sort)
+                if p_pow2 and rng.random() < p_pow2:
+                    a = math.copysign(2.0 ** rng.choice([-1, 1]), a)  # exact scaling step
                 bb = to_sort(rsigned(rng, math.frexp(prev)[1] - 6, math.frexp(prev)[1], 0.5), sort) if prev != 0 else 0.0
                 name = f"x{i}"
                 if kind == "copy":
@@ -519,8 +522,8 @@ CORE_PLAN = (
 SCALE_PLAN = (
     [("poly", dict(d=d, m=m, eq_frac=eq, sort=s, r_exp=r, max_terms=4, p_quad=q))
      for d, m, eq, s, r, q in [
-         (8, 12, 0.3, F64, 8, 0.4), (10, 16, 0.3, F64, 10, 0.4), (12, 20, 0.25, F64, 6, 0.4),
-         (12, 18, 0.3, F32, 6, 0.3), (16, 26, 0.25, F64, 9, 0.4), (16, 24, 0.3, F64, 4, 0.3)]] * 3
+         (8, 12, 0.0, F64, 8, 0.4), (10, 16, 0.06, F64, 10, 0.4), (12, 18, 0.0, F64, 6, 0.4),
+         (12, 18, 0.06, F32, 6, 0.3), (16, 24, 0.04, F64, 9, 0.4), (10, 16, 0.12, F64, 4, 0.3)]] * 3
     + [("chain", dict(n=n, scale_exp=e, sort=s, n_guards=g))
        for n, e, s, g in [(25, -430, F64, 2), (30, 0, F64, 2), (25, -1040, F64, 1), (40, -430, F64, 3),
                           (30, 200, F64, 2), (25, 2, F32, 2), (40, -300, F64, 3)]] * 2

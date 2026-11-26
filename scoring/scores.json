@@ -1,49 +1,73 @@
 {
   "experiments": {
-    "staged_solver_core": {
+    "fp_sat_scale": {
       "results": {
         "smooth_tolerance_baseline": {
-          "duplicate_prediction_count": 0.0,
-          "false_sat_count": 1.0,
-          "false_sat_rate": 16.666666666666664,
-          "mean_runtime_s": 0.09939235495403409,
-          "median_runtime_s": 0.10722366441041231,
-          "prediction_coverage_count": 8.0,
-          "prediction_coverage_rate": 100.0,
-          "reported_sat_count": 6.0,
-          "sat_recall": 83.33333333333334,
+          "false_sat_count": 9.0,
+          "false_sat_rate": 100.0,
+          "run_failed": 1.0,
+          "sat_recall": 0.0,
           "timeout_count": 0.0,
-          "timeout_rate": 0.0,
-          "unsat_guess_count": 2.0,
-          "valid_sat_count": 5.0
+          "timeout_rate": 100.0,
+          "unsat_guess_count": 43.0,
+          "valid_sat_count": 0.0
         },
         "stagesat": {
-          "duplicate_prediction_count": 0.0,
           "false_sat_count": 0.0,
           "false_sat_rate": 0.0,
-          "mean_runtime_s": 0.06690872483886778,
-          "median_runtime_s": 0.053367331507615745,
-          "prediction_coverage_count": 8.0,
-          "prediction_coverage_rate": 100.0,
-          "reported_sat_count": 6.0,
-          "sat_recall": 100.0,
+          "run_failed": 0.0,
+          "sat_recall": 2.380952380952381,
           "timeout_count": 0.0,
           "timeout_rate": 0.0,
-          "unsat_guess_count": 2.0,
-          "valid_sat_count": 6.0
+          "unsat_guess_count": 51.0,
+          "valid_sat_count": 1.0
+        },
+        "ulp_one_stage_baseline": {
+          "false_sat_count": 0.0,
+          "false_sat_rate": 0.0,
+          "run_failed": 0.0,
+          "sat_recall": 0.0,
+          "timeout_count": 2.0,
+          "timeout_rate": 3.8461538461538463,
+          "unsat_guess_count": 50.0,
+          "valid_sat_count": 0.0
         }
       }
     },
-    "stagesat_components": {
+    "staged_solver_core": {
       "results": {
+        "smooth_tolerance_baseline": {
+          "false_sat_count": 25.0,
+          "false_sat_rate": 100.0,
+          "run_failed": 1.0,
+          "sat_recall": 0.0,
+          "timeout_count": 0.0,
+          "timeout_rate": 100.0,
+          "unsat_guess_count": 44.0,
+          "valid_sat_count": 3.0
+        },
         "stagesat": {
-          "naive_mdp_violation_detected": 1.0,
-          "projection_mdp_pass": 1.0,
-          "projection_objective_drop": 0.9999999999999998,
-          "s3_objective_reduction": 5.0,
-          "s3_snap_pass": 1.0
+          "false_sat_count": 0.0,
+          "false_sat_rate": 0.0,
+          "run_failed": 0.0,
+          "sat_recall": 36.206896551724135,
+          "timeout_count": 0.0,
+          "timeout_rate": 0.0,
+          "unsat_guess_count": 51.0,
+          "valid_sat_count": 21.0
+        },
+        "ulp_one_stage_baseline": {
+          "false_sat_count": 0.0,
+          "false_sat_rate": 0.0,
+          "run_failed": 0.0,
+          "sat_recall": 13.793103448275861,
+          "timeout_count": 2.0,
+          "timeout_rate": 2.7777777777777777,
+          "unsat_guess_count": 62.0,
+          "valid_sat_count": 8.0
         }
       }
     }
-  }
+  },
+  "slice": "train"
 }

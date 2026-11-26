@@ -56,7 +56,7 @@ CAP_FLOOR_S = 1.0
 WALL_FACTOR = 20.0            # safety net against sleeping solvers; never binds on CPU-bound runs
 MAX_OUTPUT_BYTES = 4_000_000
 BENCH_CALIB_S: float | None = None   # CPU seconds of speed_benchmark() on the calibration node
-SPEED_CLAMP = (0.5, 4.0)
+SPEED_CLAMP = (1.0, 4.0)        # budgets never shrink below the calibrated values
 NAME_RE = re.compile(r"^[A-Za-z0-9][A-Za-z0-9_.-]*$")
 
 # ------------------------------------------------------ IEEE-754 semantics --
@@ -355,7 +355,7 @@ def main() -> int:
     solvers = discover_solvers()
     if args.solver:
         solvers = [(n, p) for n, p in solvers if n in set(args.solver)]
-    bench = speed_benchmark()
+    bench = sorted(speed_benchmark() for _ in range(3))[1]
     factor = 1.0
     if BENCH_CALIB_S:
         factor = min(SPEED_CLAMP[1], max(SPEED_CLAMP[0], bench / BENCH_CALIB_S))

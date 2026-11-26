@@ -1,10 +1,10 @@
 # Direction
 
-Work within optimization-based floating-point satisfiability solving. Valid
-improvements include stronger objective design, better finite-precision local
-search, richer local/global minimizers, and more effective repair of near-valid
-floating-point assignments.
+Stay within incomplete, search-based floating-point satisfiability: better
+objectives, better use of the formula's structure, better local and global
+search, better lattice-level refinement of near-misses, and more efficient
+evaluation within the same CPU budget.
 
-Do not switch the gym to a different problem, train a classifier to predict
-verdicts from formula ids, or bypass assignment validation. Improvements should
-still produce concrete floating-point assignments for SAT outcomes.
+Out of scope: bit-blasting or calling a complete SMT solver, predicting
+verdicts from formula ids or metadata, and anything that bypasses exact
+validation of the returned assignment.

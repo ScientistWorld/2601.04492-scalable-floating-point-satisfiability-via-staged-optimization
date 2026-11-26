@@ -1,30 +1,19 @@
 # Targets
 
-## staged_solver_core
+Both experiments (`staged_solver_core`, `fp_sat_scale`) score the same three
+metrics, recomputed by the evaluator from each method's raw answers:
 
-Optimize `sat_recall` while preserving the soundness constraint:
+- **Benefit:** raise `sat_recall`, the percentage of satisfiable formulas for
+  which the method returns an exactly valid model.
+- **Constraint (soundness):** `false_sat_rate` must stay 0.  Any `sat` answer
+  whose assignment is not a model fails the whole run: every scored metric of
+  every experiment is set to its worst value.
+- **Constraint (budget):** keep `timeout_rate` low: every formula has a CPU
+  budget; exceeding it, crashing or returning nothing counts as a timeout.
 
-- Report SAT only with assignments that satisfy the formula under IEEE-754.
-- Keep `false_sat_rate` at 0%.
-- Minimize timeouts. `unsat-guess` outcomes are recorded as diagnostic context
-  because they are non-proof verdicts rather than scored SAT claims.
-
-Every method must write predictions in the JSONL format consumed by
-`scripts/evaluate.sh`.
-
-The current target threshold for a successful reproduction is complete SAT
-recall on the tracked eight-formula suite with 0% false SAT.
-
-## stagesat_components
-
-Validate focused secondary behaviors that support reliable floating-point
-search:
-
-- Progress diagnostics should move a candidate closer to a simple feasible set.
-- A near-miss floating-point assignment should be corrected into an exact valid
-  satisfying assignment.
-- Diagnostic reductions should be positive rather than merely reporting pass
-  flags.
-
-Optimize all nonzero-coefficient pass metrics in this experiment; each should
-remain 1.0.
+Reference (hidden test): see `scoring/scores_test.json`, row `stagesat`.
+Baselines: `ulp_one_stage_baseline` (sound, lower recall) and
+`smooth_tolerance_baseline` (reports spurious models, so its run fails).
+The paper's own numbers (SMT-LIB suites, 20-minute cap) are kept under
+`_paper_*` keys in `scoring/reference.json` for context; they are not on this
+gym's scale.

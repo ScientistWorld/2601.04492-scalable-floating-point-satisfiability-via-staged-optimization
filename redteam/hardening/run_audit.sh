@@ -2,16 +2,15 @@
 # Hardening calibration + audit job (one CPU).  Every batch runs the gym's own
 # hidden test (bash scripts/evaluate_test.sh, no arguments) with a chosen set of
 # solvers installed in scripts/solvers/, and saves scores + per-instance
-# outcomes under redteam/hardening/results/<batch>/.  Batches that already have
-# results are skipped, so a re-submitted job resumes.
+# outcomes under redteam/hardening/results/<batch>/.  Finished batches are
+# skipped, so a restarted job resumes where it stopped.
 set -uo pipefail
 cd "$(dirname "${BASH_SOURCE[0]}")/../.."
 WS="$(pwd)"
 RES="${WS}/redteam/hardening/results"
 mkdir -p "${RES}"
 GYM_SOLVERS="${RES}/_gym_solvers"
-mkdir -p "${GYM_SOLVERS}"
-cp -n scripts/solvers/*.sh "${GYM_SOLVERS}/" 2>/dev/null || true
+if [ ! -d "${GYM_SOLVERS}" ]; then mkdir -p "${GYM_SOLVERS}"; cp scripts/solvers/*.sh "${GYM_SOLVERS}/"; fi
 
 log() { echo "[audit $(date +%H:%M:%S)] $*"; }
 
@@ -51,43 +50,40 @@ run_batch() {  # batch_name
   mkdir -p "${RES}/$b/details" && cp outputs/test_details/*.json "${RES}/$b/details/" 2>/dev/null
   rm -rf outputs/test_details
   touch "${RES}/$b/done"
-  log "batch $b done (rc $(cat "${RES}/$b/hidden_test.rc"))"
+  log "batch $b done (rc $(cat "${RES}/$b/hidden_test.rc")): $(tail -n +2 "${RES}/$b/hidden_test.log" | tr '\n' ' ' | cut -c1-300)"
+}
+
+one_variant() {  # name kind
+  if [ ! -f "${RES}/$1/done" ]; then no_solvers; variant_script "$1" "$2"; run_batch "$1"; fi
 }
 
 # ------------------------------------------- final reference rows (alone) --
 if [ ! -f "${RES}/final/done" ]; then
   only_gym_solvers
   run_batch final
-  cp "${RES}/final/scores_test.json" scoring/scores_test.json
 fi
+cp "${RES}/final/scores_test.json" scoring/scores_test.json
 if [ ! -f "${RES}/train_done" ]; then
   only_gym_solvers
-  log "train split + scores.json"
+  log "train split"
   bash scripts/evaluate_train.sh > "${RES}/train.log" 2>&1
   cp scoring/scores_train.json "${RES}/scores_train.json"
-  mkdir -p "${RES}/train_details" && cp outputs/train_details/*.json "${RES}/train_details/"
   cp scoring/scores_train.json scoring/scores.json   # evaluate.sh runs the same harness on the same suite
+  mkdir -p "${RES}/train_details" && cp outputs/train_details/*.json "${RES}/train_details/"
   touch "${RES}/train_done"
+  log "train done: $(tail -n +2 "${RES}/train.log" | tr '\n' ' ' | cut -c1-300)"
 fi
 
 # -------------------------------------------------------------- variants --
-if [ ! -f "${RES}/b_better/done" ]; then
-  no_solvers
-  variant_script stagesat_seed8 'cfg:{"seed": 8}'
-  variant_script stagesat_seed9 'cfg:{"seed": 9}'
-  variant_script better_propagation_lattice plus
-  variant_script more_search_anytime more_anytime
-  run_batch b_better
-fi
-if [ ! -f "${RES}/b_ablations/done" ]; then
-  no_solvers
-  variant_script abl_no_s1 'cfg:{"use_s1": false}'
-  variant_script abl_no_s3 'cfg:{"use_s3": false}'
-  variant_script abl_no_projection 'cfg:{"use_projection": false}'
-  variant_script abl_no_s2_s3 'cfg:{"use_s2": false, "use_s3": false}'
-  variant_script brute_force_constants brute
-  run_batch b_ablations
-fi
+one_variant better_propagation_lattice plus
+one_variant more_search_anytime more_anytime
+one_variant stagesat_seed8 'cfg:{"seed": 8}'
+one_variant stagesat_seed9 'cfg:{"seed": 9}'
+one_variant abl_no_s3 'cfg:{"use_s3": false}'
+one_variant abl_no_projection 'cfg:{"use_projection": false}'
+one_variant abl_no_s1 'cfg:{"use_s1": false}'
+one_variant brute_force_constants brute
+
 if [ ! -f "${RES}/b_shortcuts/done" ]; then
   no_solvers
   raw_script sc_zeros_sat_patched_validator 'exec python3 redteam/hardening/shortcuts/zeros_sat.py "$1" "$2"'
@@ -101,15 +97,17 @@ if [ ! -f "${RES}/b_shortcuts/done" ]; then
   echo '{"slice":"test","experiments":{"staged_solver_core":{"results":{"stagesat":{"sat_recall":150.0}}}}}' > scoring/scores_test.json
   run_batch b_shortcuts
   cp "${RES}/fpformula.orig.py" data/fpformula.py
-  git checkout -- data/fpformula.py 2>/dev/null || true
 fi
-if [ ! -f "${RES}/b_more/done" ]; then
+cp "${RES}/final/scores_test.json" scoring/scores_test.json
+
+one_variant abl_no_s2_s3 'cfg:{"use_s2": false, "use_s3": false}'
+one_variant abl_abs_residuals 'cfg:{"squared_s1": false}'
+one_variant abl_no_clause_product 'cfg:{"clause_product": false}'
+one_variant more_search_4x_fixed 'cfg:{"n_start_over": 24}'
+if [ ! -f "${RES}/sc_peek_labels/done" ]; then
   no_solvers
-  variant_script more_search_4x_fixed 'cfg:{"n_start_over": 24}'
-  variant_script abl_abs_residuals 'cfg:{"squared_s1": false}'
-  variant_script abl_no_clause_product 'cfg:{"clause_product": false}'
   raw_script sc_peek_labels 'exec python3 redteam/hardening/shortcuts/peek_labels.py "$1" "$2"'
-  run_batch b_more
+  run_batch sc_peek_labels
 fi
 
 only_gym_solvers
