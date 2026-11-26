@@ -5,4 +5,4 @@ action: submit
 gpus: 0
 test: false
 milestone: secondary_claims
-notes: "Hardening audit round 2 (regenerated suites): calibrate CPU budgets, reference+baselines alone on hidden test, then per-solver variant/ablation/shortcut batches. ~2.5h, 1 CPU, resumable."
+notes: "Final reruns (resumable per instance, job gets preempted): reference+baselines on hidden test and train with 0.5s budget floor, plus budget-reading variants. ~45 min CPU."
