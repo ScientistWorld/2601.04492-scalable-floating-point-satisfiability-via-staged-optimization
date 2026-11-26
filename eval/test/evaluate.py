@@ -51,7 +51,7 @@ SOLVER_DIR = WORKSPACE / "scripts" / "solvers"
 EXPERIMENTS = ("staged_solver_core", "fp_sat_scale")
 
 DEFAULT_CAP_S = 60.0          # used only for formulas without a calibrated budget
-CAP_FLOOR_S = 1.0
+CAP_FLOOR_S = 0.5
 WALL_FACTOR = 20.0            # safety net against sleeping solvers; never binds on CPU-bound runs
 MAX_OUTPUT_BYTES = 4_000_000
 BENCH_CALIB_S: float | None = 0.0798   # CPU seconds of speed_benchmark() on the calibration node

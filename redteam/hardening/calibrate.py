@@ -23,7 +23,7 @@ from pathlib import Path
 
 WS = Path(__file__).resolve().parents[2]
 MULT = 1.5
-FLOOR = 1.0
+FLOOR = 0.5
 
 
 def load_harness(path: Path):
