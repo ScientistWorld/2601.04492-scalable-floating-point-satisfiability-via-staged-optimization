@@ -1,8 +1,8 @@
 # Once you set action to 'submit' or 'done', STOP immediately.
 # Do NOT sleep, poll, or wait for jobs. The system reads this file
 # only after your turn ends.
-action: pending
+action: submit
 gpus: 0
 test: false
 milestone: secondary_claims
-notes: ""
+notes: "Hardening audit round 2 (regenerated suites): calibrate CPU budgets, reference+baselines alone on hidden test, then per-solver variant/ablation/shortcut batches. ~2.5h, 1 CPU, resumable."
