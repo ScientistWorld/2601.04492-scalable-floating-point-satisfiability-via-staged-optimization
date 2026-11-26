@@ -1,5 +1,5 @@
 {
-  "_note": "StageSAT (arXiv 2601.04492) scaled reproduction on generated QF_FP-style formulas with per-instance CPU budgets. Paper values (Tables 1, 2, 5) are on the SMT-LIB QF_FP suites with a 20-minute cap and are not on this gym's scale; they are kept under '_paper_*' keys for reference only. Non-underscore rows are this gym's reference runs (hidden test).",
+  "_note": "StageSAT (arXiv 2601.04492) scaled reproduction on generated QF_FP-style formulas with per-instance CPU budgets. Paper values (Tables 1, 2, 5) are on the SMT-LIB QF_FP suites with a 20-minute cap and are not on this gym's scale; they are kept under '_paper_*' keys for reference only. Non-underscore rows are this gym's reference runs (hidden test). Non-underscore rows: hidden-test reference runs (scoring/scores_test.json, job 77d42408).",
   "experiments": {
     "staged_solver_core": {
       "description": "Moderate-size formulas (1-20 variables): random polynomial CNFs, anchored affine equality chains (tiny, subnormal, normal, large magnitudes, float32), narrow/subnormal/float32 windows, underflowing products, cancellation, short unrolled numeric programs, and certified-UNSAT traps with near-zero real residuals. Paper values (Tables 1, 2, 5) are on the SMT-LIB QF_FP suites with a 20-minute cap and are not on this gym's scale; they are kept under '_paper_*' keys for reference only. Non-underscore rows are this gym's reference runs (hidden test).",
@@ -72,21 +72,36 @@
         },
         "stagesat": {
           "type": "proposed",
-          "sat_recall": 0.0,
+          "sat_recall": 46.55,
           "false_sat_rate": 0.0,
-          "timeout_rate": 0.0
+          "timeout_rate": 0.0,
+          "valid_sat_count": 54.0,
+          "false_sat_count": 0.0,
+          "timeout_count": 0.0,
+          "unsat_guess_count": 90.0,
+          "run_failed": 0.0
         },
         "smooth_tolerance_baseline": {
           "type": "baseline",
           "sat_recall": 0.0,
           "false_sat_rate": 100.0,
-          "timeout_rate": 100.0
+          "timeout_rate": 100.0,
+          "valid_sat_count": 12.0,
+          "false_sat_count": 52.0,
+          "timeout_count": 0.0,
+          "unsat_guess_count": 80.0,
+          "run_failed": 1.0
         },
         "ulp_one_stage_baseline": {
           "type": "baseline",
-          "sat_recall": 0.0,
+          "sat_recall": 15.52,
           "false_sat_rate": 0.0,
-          "timeout_rate": 0.0
+          "timeout_rate": 2.78,
+          "valid_sat_count": 18.0,
+          "false_sat_count": 0.0,
+          "timeout_count": 4.0,
+          "unsat_guess_count": 122.0,
+          "run_failed": 0.0
         }
       }
     },
@@ -157,21 +172,36 @@
         },
         "stagesat": {
           "type": "proposed",
-          "sat_recall": 0.0,
+          "sat_recall": 25.0,
           "false_sat_rate": 0.0,
-          "timeout_rate": 0.0
+          "timeout_rate": 0.0,
+          "valid_sat_count": 21.0,
+          "false_sat_count": 0.0,
+          "timeout_count": 0.0,
+          "unsat_guess_count": 83.0,
+          "run_failed": 0.0
         },
         "smooth_tolerance_baseline": {
           "type": "baseline",
           "sat_recall": 0.0,
           "false_sat_rate": 100.0,
-          "timeout_rate": 100.0
+          "timeout_rate": 100.0,
+          "valid_sat_count": 10.0,
+          "false_sat_count": 18.0,
+          "timeout_count": 0.0,
+          "unsat_guess_count": 76.0,
+          "run_failed": 1.0
         },
         "ulp_one_stage_baseline": {
           "type": "baseline",
-          "sat_recall": 0.0,
+          "sat_recall": 10.71,
           "false_sat_rate": 0.0,
-          "timeout_rate": 0.0
+          "timeout_rate": 4.81,
+          "valid_sat_count": 9.0,
+          "false_sat_count": 0.0,
+          "timeout_count": 5.0,
+          "unsat_guess_count": 90.0,
+          "run_failed": 0.0
         }
       }
     }

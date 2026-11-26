@@ -23,7 +23,7 @@ Each formula has a CPU-time budget (`cpu_budget_s`, the sum over the solver
 process and all its children, measured by the harness).  Budgets are
 per-instance: 1.5x the CPU the reference solver needs to spend its whole
 fixed search budget on that formula on the calibration machine (at least
-1 s), scaled up (never down) on slower machines by a fixed speed benchmark.
+0.5 s), scaled up (never down) on slower machines by a fixed speed benchmark.
 A run that exceeds its budget, crashes, is killed, or writes no well-formed
 result has no verdict and counts as a timeout.  Nothing is measured in
 wall-clock time (a wall-clock safety net of 20x the budget only stops

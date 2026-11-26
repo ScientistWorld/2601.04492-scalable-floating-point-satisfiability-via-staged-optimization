@@ -4,6 +4,17 @@
 
 ## Progress Log
 
+### [2026-11-26] - secondary_claims (hardening)
+- Rebuilt the hidden test: the evaluator runs every `scripts/solvers/*.sh` on
+  248 held-out generated QF_FP formulas under per-instance CPU budgets, with a
+  self-contained exact IEEE-754 validator; any false SAT fails the run.
+- Reference StageSAT rewritten to the paper's Algorithm 1 (standard library).
+  Hidden test: recall 46.6 (core) / 25.0 (scale), 0 false SAT, 0 timeouts;
+  XSat-style baseline 15.5 / 10.7; Grater-style tolerance baseline reports
+  spurious models (failed run).  All Table 4 ablations score lower in the
+  paper's direction (no S1 largest drop, no projection smallest).
+- See HARDENING.md for variants, shortcuts and headroom.
+
 ### [2026-06-02 19:04] - secondary_claims
 - Final audit kept the milestone at `secondary_claims`.
 - Removed stale unscored joint-S3 metrics from reusable evaluators and kept
