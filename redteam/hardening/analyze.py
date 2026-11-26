@@ -19,12 +19,32 @@ EXPS = ("staged_solver_core", "fp_sat_scale")
 NO_VERDICT = {"timeout", "crash", "no_output", "malformed"}
 
 
-def load_details(res: Path) -> dict[str, list[dict]]:
+def load_details(dirs: list[Path]) -> dict[str, list[dict]]:
+    """Later directories override earlier ones for the same solver name."""
     out = {}
-    for d in sorted(res.glob("*/details/*.json")):
-        rows = json.loads(d.read_text())
-        if rows:
-            out[d.stem] = rows
+    for res in dirs:
+        for d in sorted(res.glob("*/details/*.json")):
+            if d.parent.parent.name.startswith("train"):
+                continue
+            rows = json.loads(d.read_text())
+            if rows:
+                out[d.stem] = rows
+    return out
+
+
+def rebase(rows: list[dict], timings: dict, old_floor: float, new_caps: dict) -> list[dict]:
+    """Re-apply budgets: new cap = new suite cap x the speed factor of the run."""
+    out = []
+    for r in rows:
+        r = dict(r)
+        old = round(max(old_floor, 1.5 * timings[r["id"]]), 3)
+        factor = r["cap_s"] / old
+        if abs(factor - 1.0) > 0.6:  # row already produced under the new caps
+            factor = r["cap_s"] / new_caps[r["id"]]
+        r["cap_s"] = new_caps[r["id"]] * factor
+        if r["outcome"] not in NO_VERDICT and r["cpu_s"] > r["cap_s"]:
+            r["outcome"] = "timeout"
+        out.append(r)
     return out
 
 
@@ -76,8 +96,9 @@ def raw_delta(m: dict, ref: dict) -> float:
 
 def paired(rows: list[dict], ref: list[dict], exp: str) -> tuple[int, int]:
     gain = loss = 0
-    for a, b in zip(rows, ref):
-        assert a["id"] == b["id"]
+    by_id = {r["id"]: r for r in ref}
+    for a in rows:
+        b = by_id[a["id"]]
         if a["experiment"] != exp or a["expected"] != "sat":
             continue
         va, vb = a["outcome"] == "valid_sat", b["outcome"] == "valid_sat"
@@ -88,11 +109,19 @@ def paired(rows: list[dict], ref: list[dict], exp: str) -> tuple[int, int]:
 
 def main() -> None:
     ap = argparse.ArgumentParser()
-    ap.add_argument("results")
+    ap.add_argument("results", nargs="+")
     ap.add_argument("--cap-scale", type=float, default=1.0)
+    ap.add_argument("--rebase", nargs=3, metavar=("TIMINGS", "OLD_FLOOR", "SUITE"), default=None,
+                    help="rescore rows produced under max(OLD_FLOOR, 1.5 T) budgets with SUITE's budgets")
+    ap.add_argument("--skip", nargs="*", default=[], help="solver names produced under the new budgets")
     ap.add_argument("--reference", default="stagesat")
     args = ap.parse_args()
-    det = {k: rescore(v, args.cap_scale) for k, v in load_details(Path(args.results)).items()}
+    det = {k: rescore(v, args.cap_scale) for k, v in load_details([Path(r) for r in args.results]).items()}
+    if args.rebase:
+        tim = json.loads(Path(args.rebase[0]).read_text())
+        suite = json.loads(Path(args.rebase[2]).read_text())["formulas"]
+        caps = {f["id"]: f["cpu_cap_s"] for f in suite}
+        det = {k: (v if k in args.skip else rebase(v, tim, float(args.rebase[1]), caps)) for k, v in det.items()}
     ref_rows = det[args.reference]
     ref = metrics(ref_rows)
     print(f"| solver | core recall | core timeout | scale recall | scale timeout | failed | paired core +/- | paired scale +/- | raw delta |")

@@ -1,0 +1,53 @@
+{
+  "experiments": {
+    "fp_sat_scale": {
+      "results": {
+        "brute_force_constants": {
+          "false_sat_count": 0.0,
+          "false_sat_rate": 0.0,
+          "run_failed": 0.0,
+          "sat_recall": 5.9523809523809526,
+          "timeout_count": 0.0,
+          "timeout_rate": 0.0,
+          "unsat_guess_count": 99.0,
+          "valid_sat_count": 5.0
+        },
+        "more_search_anytime": {
+          "false_sat_count": 0.0,
+          "false_sat_rate": 0.0,
+          "run_failed": 0.0,
+          "sat_recall": 26.19047619047619,
+          "timeout_count": 0.0,
+          "timeout_rate": 0.0,
+          "unsat_guess_count": 82.0,
+          "valid_sat_count": 22.0
+        }
+      }
+    },
+    "staged_solver_core": {
+      "results": {
+        "brute_force_constants": {
+          "false_sat_count": 0.0,
+          "false_sat_rate": 0.0,
+          "run_failed": 0.0,
+          "sat_recall": 7.758620689655173,
+          "timeout_count": 0.0,
+          "timeout_rate": 0.0,
+          "unsat_guess_count": 135.0,
+          "valid_sat_count": 9.0
+        },
+        "more_search_anytime": {
+          "false_sat_count": 0.0,
+          "false_sat_rate": 0.0,
+          "run_failed": 0.0,
+          "sat_recall": 47.41379310344828,
+          "timeout_count": 0.0,
+          "timeout_rate": 0.0,
+          "unsat_guess_count": 89.0,
+          "valid_sat_count": 55.0
+        }
+      }
+    }
+  },
+  "slice": "test"
+}

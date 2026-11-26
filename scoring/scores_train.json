@@ -41,9 +41,9 @@
           "false_sat_rate": 100.0,
           "run_failed": 1.0,
           "sat_recall": 0.0,
-          "timeout_count": 0.0,
+          "timeout_count": 1.0,
           "timeout_rate": 100.0,
-          "unsat_guess_count": 44.0,
+          "unsat_guess_count": 43.0,
           "valid_sat_count": 3.0
         },
         "stagesat": {
@@ -61,9 +61,9 @@
           "false_sat_rate": 0.0,
           "run_failed": 0.0,
           "sat_recall": 13.793103448275861,
-          "timeout_count": 2.0,
-          "timeout_rate": 2.7777777777777777,
-          "unsat_guess_count": 62.0,
+          "timeout_count": 3.0,
+          "timeout_rate": 4.166666666666667,
+          "unsat_guess_count": 61.0,
           "valid_sat_count": 8.0
         }
       }
