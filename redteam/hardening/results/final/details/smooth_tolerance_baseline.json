@@ -1,0 +1,2234 @@
+[
+ {
+  "id": "f0000",
+  "experiment": "staged_solver_core",
+  "family": "poly",
+  "expected": "sat",
+  "cap_s": 1.0,
+  "outcome": "unsat_guess",
+  "cpu_s": 0.416238
+ },
+ {
+  "id": "f0001",
+  "experiment": "staged_solver_core",
+  "family": "poly",
+  "expected": "sat",
+  "cap_s": 1.182,
+  "outcome": "unsat_guess",
+  "cpu_s": 0.6449610000000001
+ },
+ {
+  "id": "f0002",
+  "experiment": "staged_solver_core",
+  "family": "chain",
+  "expected": "sat",
+  "cap_s": 2.391,
+  "outcome": "false_sat",
+  "cpu_s": 0.16609600000000002
+ },
+ {
+  "id": "f0003",
+  "experiment": "staged_solver_core",
+  "family": "poly",
+  "expected": "sat",
+  "cap_s": 1.0,
+  "outcome": "unsat_guess",
+  "cpu_s": 0.39104099999999997
+ },
+ {
+  "id": "f0004",
+  "experiment": "staged_solver_core",
+  "family": "chain",
+  "expected": "sat",
+  "cap_s": 1.511,
+  "outcome": "unsat_guess",
+  "cpu_s": 0.7772889999999999
+ },
+ {
+  "id": "f0005",
+  "experiment": "staged_solver_core",
+  "family": "chain",
+  "expected": "sat",
+  "cap_s": 1.218,
+  "outcome": "false_sat",
+  "cpu_s": 0.12715000000000032
+ },
+ {
+  "id": "f0006",
+  "experiment": "fp_sat_scale",
+  "family": "program",
+  "expected": "sat",
+  "cap_s": 1.77,
+  "outcome": "unsat_guess",
+  "cpu_s": 0.9202059999999994
+ },
+ {
+  "id": "f0007",
+  "experiment": "fp_sat_scale",
+  "family": "poly",
+  "expected": "sat",
+  "cap_s": 1.841,
+  "outcome": "unsat_guess",
+  "cpu_s": 1.0862350000000003
+ },
+ {
+  "id": "f0008",
+  "experiment": "fp_sat_scale",
+  "family": "program",
+  "expected": "sat",
+  "cap_s": 1.538,
+  "outcome": "unsat_guess",
+  "cpu_s": 0.7690409999999996
+ },
+ {
+  "id": "f0009",
+  "experiment": "fp_sat_scale",
+  "family": "program",
+  "expected": "sat",
+  "cap_s": 1.441,
+  "outcome": "unsat_guess",
+  "cpu_s": 0.731948
+ },
+ {
+  "id": "f0010",
+  "experiment": "staged_solver_core",
+  "family": "chain",
+  "expected": "sat",
+  "cap_s": 3.708,
+  "outcome": "false_sat",
+  "cpu_s": 0.19688399999999984
+ },
+ {
+  "id": "f0011",
+  "experiment": "staged_solver_core",
+  "family": "chain",
+  "expected": "sat",
+  "cap_s": 1.0,
+  "outcome": "false_sat",
+  "cpu_s": 0.1336510000000004
+ },
+ {
+  "id": "f0012",
+  "experiment": "fp_sat_scale",
+  "family": "unsat",
+  "expected": "unsat",
+  "cap_s": 1.0,
+  "outcome": "unsat_guess",
+  "cpu_s": 0.50455
+ },
+ {
+  "id": "f0013",
+  "experiment": "fp_sat_scale",
+  "family": "unsat",
+  "expected": "unsat",
+  "cap_s": 1.0,
+  "outcome": "unsat_guess",
+  "cpu_s": 0.4266570000000005
+ },
+ {
+  "id": "f0014",
+  "experiment": "staged_solver_core",
+  "family": "unsat",
+  "expected": "unsat",
+  "cap_s": 1.0,
+  "outcome": "unsat_guess",
+  "cpu_s": 0.28297999999999934
+ },
+ {
+  "id": "f0015",
+  "experiment": "staged_solver_core",
+  "family": "poly",
+  "expected": "sat",
+  "cap_s": 1.0,
+  "outcome": "valid_sat",
+  "cpu_s": 0.13194700000000026
+ },
+ {
+  "id": "f0016",
+  "experiment": "staged_solver_core",
+  "family": "poly",
+  "expected": "sat",
+  "cap_s": 1.0,
+  "outcome": "valid_sat",
+  "cpu_s": 0.13146700000000067
+ },
+ {
+  "id": "f0017",
+  "experiment": "fp_sat_scale",
+  "family": "program",
+  "expected": "sat",
+  "cap_s": 2.963,
+  "outcome": "unsat_guess",
+  "cpu_s": 1.4968329999999996
+ },
+ {
+  "id": "f0018",
+  "experiment": "fp_sat_scale",
+  "family": "poly",
+  "expected": "sat",
+  "cap_s": 1.847,
+  "outcome": "unsat_guess",
+  "cpu_s": 1.0643459999999987
+ },
+ {
+  "id": "f0019",
+  "experiment": "staged_solver_core",
+  "family": "unsat",
+  "expected": "unsat",
+  "cap_s": 1.0,
+  "outcome": "false_sat",
+  "cpu_s": 0.13946100000000072
+ },
+ {
+  "id": "f0020",
+  "experiment": "fp_sat_scale",
+  "family": "chain",
+  "expected": "sat",
+  "cap_s": 6.494,
+  "outcome": "unsat_guess",
+  "cpu_s": 4.208567
+ },
+ {
+  "id": "f0021",
+  "experiment": "fp_sat_scale",
+  "family": "poly",
+  "expected": "sat",
+  "cap_s": 1.849,
+  "outcome": "unsat_guess",
+  "cpu_s": 1.090579
+ },
+ {
+  "id": "f0022",
+  "experiment": "fp_sat_scale",
+  "family": "chain",
+  "expected": "sat",
+  "cap_s": 13.348,
+  "outcome": "false_sat",
+  "cpu_s": 0.41794399999999854
+ },
+ {
+  "id": "f0023",
+  "experiment": "fp_sat_scale",
+  "family": "program",
+  "expected": "sat",
+  "cap_s": 2.025,
+  "outcome": "unsat_guess",
+  "cpu_s": 1.1176749999999984
+ },
+ {
+  "id": "f0024",
+  "experiment": "staged_solver_core",
+  "family": "chain",
+  "expected": "sat",
+  "cap_s": 1.328,
+  "outcome": "unsat_guess",
+  "cpu_s": 0.659162000000002
+ },
+ {
+  "id": "f0025",
+  "experiment": "fp_sat_scale",
+  "family": "program",
+  "expected": "sat",
+  "cap_s": 1.436,
+  "outcome": "unsat_guess",
+  "cpu_s": 0.739725
+ },
+ {
+  "id": "f0026",
+  "experiment": "fp_sat_scale",
+  "family": "unsat",
+  "expected": "unsat",
+  "cap_s": 1.0,
+  "outcome": "unsat_guess",
+  "cpu_s": 0.3618510000000015
+ },
+ {
+  "id": "f0027",
+  "experiment": "staged_solver_core",
+  "family": "poly",
+  "expected": "sat",
+  "cap_s": 1.0,
+  "outcome": "valid_sat",
+  "cpu_s": 0.1291109999999982
+ },
+ {
+  "id": "f0028",
+  "experiment": "staged_solver_core",
+  "family": "program",
+  "expected": "sat",
+  "cap_s": 1.0,
+  "outcome": "unsat_guess",
+  "cpu_s": 0.47175200000000217
+ },
+ {
+  "id": "f0029",
+  "experiment": "staged_solver_core",
+  "family": "poly",
+  "expected": "sat",
+  "cap_s": 1.0,
+  "outcome": "unsat_guess",
+  "cpu_s": 0.5188789999999983
+ },
+ {
+  "id": "f0030",
+  "experiment": "fp_sat_scale",
+  "family": "poly",
+  "expected": "sat",
+  "cap_s": 3.646,
+  "outcome": "unsat_guess",
+  "cpu_s": 2.290140000000001
+ },
+ {
+  "id": "f0031",
+  "experiment": "fp_sat_scale",
+  "family": "poly",
+  "expected": "sat",
+  "cap_s": 1.092,
+  "outcome": "valid_sat",
+  "cpu_s": 0.13225399999999965
+ },
+ {
+  "id": "f0032",
+  "experiment": "staged_solver_core",
+  "family": "chain",
+  "expected": "sat",
+  "cap_s": 1.279,
+  "outcome": "unsat_guess",
+  "cpu_s": 0.6437640000000009
+ },
+ {
+  "id": "f0033",
+  "experiment": "fp_sat_scale",
+  "family": "program",
+  "expected": "sat",
+  "cap_s": 2.927,
+  "outcome": "unsat_guess",
+  "cpu_s": 1.5678679999999972
+ },
+ {
+  "id": "f0034",
+  "experiment": "fp_sat_scale",
+  "family": "poly",
+  "expected": "sat",
+  "cap_s": 3.64,
+  "outcome": "unsat_guess",
+  "cpu_s": 2.175176000000004
+ },
+ {
+  "id": "f0035",
+  "experiment": "staged_solver_core",
+  "family": "window",
+  "expected": "sat",
+  "cap_s": 1.0,
+  "outcome": "unsat_guess",
+  "cpu_s": 0.19080299999999895
+ },
+ {
+  "id": "f0036",
+  "experiment": "staged_solver_core",
+  "family": "program",
+  "expected": "sat",
+  "cap_s": 1.0,
+  "outcome": "unsat_guess",
+  "cpu_s": 0.46519400000000033
+ },
+ {
+  "id": "f0037",
+  "experiment": "fp_sat_scale",
+  "family": "chain",
+  "expected": "sat",
+  "cap_s": 13.411,
+  "outcome": "false_sat",
+  "cpu_s": 0.41243699999999706
+ },
+ {
+  "id": "f0038",
+  "experiment": "fp_sat_scale",
+  "family": "chain",
+  "expected": "sat",
+  "cap_s": 6.808,
+  "outcome": "unsat_guess",
+  "cpu_s": 4.211576000000001
+ },
+ {
+  "id": "f0039",
+  "experiment": "staged_solver_core",
+  "family": "chain",
+  "expected": "sat",
+  "cap_s": 1.558,
+  "outcome": "unsat_guess",
+  "cpu_s": 0.8250519999999995
+ },
+ {
+  "id": "f0040",
+  "experiment": "staged_solver_core",
+  "family": "unsat",
+  "expected": "unsat",
+  "cap_s": 1.0,
+  "outcome": "false_sat",
+  "cpu_s": 0.12470300000000378
+ },
+ {
+  "id": "f0041",
+  "experiment": "fp_sat_scale",
+  "family": "program",
+  "expected": "sat",
+  "cap_s": 2.442,
+  "outcome": "unsat_guess",
+  "cpu_s": 1.2778219999999934
+ },
+ {
+  "id": "f0042",
+  "experiment": "staged_solver_core",
+  "family": "poly",
+  "expected": "sat",
+  "cap_s": 1.0,
+  "outcome": "false_sat",
+  "cpu_s": 0.3282300000000049
+ },
+ {
+  "id": "f0043",
+  "experiment": "staged_solver_core",
+  "family": "program",
+  "expected": "sat",
+  "cap_s": 1.0,
+  "outcome": "unsat_guess",
+  "cpu_s": 0.3558529999999962
+ },
+ {
+  "id": "f0044",
+  "experiment": "fp_sat_scale",
+  "family": "chain",
+  "expected": "sat",
+  "cap_s": 13.468,
+  "outcome": "false_sat",
+  "cpu_s": 0.41155200000000036
+ },
+ {
+  "id": "f0045",
+  "experiment": "staged_solver_core",
+  "family": "poly",
+  "expected": "sat",
+  "cap_s": 1.0,
+  "outcome": "false_sat",
+  "cpu_s": 0.228545000000004
+ },
+ {
+  "id": "f0046",
+  "experiment": "staged_solver_core",
+  "family": "window",
+  "expected": "sat",
+  "cap_s": 1.0,
+  "outcome": "false_sat",
+  "cpu_s": 0.12999700000000303
+ },
+ {
+  "id": "f0047",
+  "experiment": "staged_solver_core",
+  "family": "program",
+  "expected": "sat",
+  "cap_s": 1.0,
+  "outcome": "unsat_guess",
+  "cpu_s": 0.33284099999999484
+ },
+ {
+  "id": "f0048",
+  "experiment": "fp_sat_scale",
+  "family": "chain",
+  "expected": "sat",
+  "cap_s": 13.379,
+  "outcome": "false_sat",
+  "cpu_s": 0.40761799999999937
+ },
+ {
+  "id": "f0049",
+  "experiment": "staged_solver_core",
+  "family": "poly",
+  "expected": "sat",
+  "cap_s": 1.0,
+  "outcome": "valid_sat",
+  "cpu_s": 0.12814800000000304
+ },
+ {
+  "id": "f0050",
+  "experiment": "fp_sat_scale",
+  "family": "unsat",
+  "expected": "unsat",
+  "cap_s": 1.114,
+  "outcome": "unsat_guess",
+  "cpu_s": 0.6020129999999924
+ },
+ {
+  "id": "f0051",
+  "experiment": "staged_solver_core",
+  "family": "window",
+  "expected": "sat",
+  "cap_s": 1.0,
+  "outcome": "false_sat",
+  "cpu_s": 0.1308040000000048
+ },
+ {
+  "id": "f0052",
+  "experiment": "staged_solver_core",
+  "family": "window",
+  "expected": "sat",
+  "cap_s": 1.0,
+  "outcome": "false_sat",
+  "cpu_s": 0.1291050000000027
+ },
+ {
+  "id": "f0053",
+  "experiment": "staged_solver_core",
+  "family": "poly",
+  "expected": "sat",
+  "cap_s": 1.0,
+  "outcome": "false_sat",
+  "cpu_s": 0.14339700000000022
+ },
+ {
+  "id": "f0054",
+  "experiment": "staged_solver_core",
+  "family": "poly",
+  "expected": "sat",
+  "cap_s": 1.0,
+  "outcome": "false_sat",
+  "cpu_s": 0.1745300000000043
+ },
+ {
+  "id": "f0055",
+  "experiment": "staged_solver_core",
+  "family": "chain",
+  "expected": "sat",
+  "cap_s": 1.0,
+  "outcome": "false_sat",
+  "cpu_s": 0.1372519999999895
+ },
+ {
+  "id": "f0056",
+  "experiment": "fp_sat_scale",
+  "family": "poly",
+  "expected": "sat",
+  "cap_s": 1.695,
+  "outcome": "unsat_guess",
+  "cpu_s": 0.9823940000000064
+ },
+ {
+  "id": "f0057",
+  "experiment": "fp_sat_scale",
+  "family": "poly",
+  "expected": "sat",
+  "cap_s": 1.717,
+  "outcome": "unsat_guess",
+  "cpu_s": 1.0172650000000019
+ },
+ {
+  "id": "f0058",
+  "experiment": "staged_solver_core",
+  "family": "unsat",
+  "expected": "unsat",
+  "cap_s": 1.0,
+  "outcome": "unsat_guess",
+  "cpu_s": 0.5112450000000024
+ },
+ {
+  "id": "f0059",
+  "experiment": "staged_solver_core",
+  "family": "window",
+  "expected": "sat",
+  "cap_s": 1.0,
+  "outcome": "false_sat",
+  "cpu_s": 0.1318109999999919
+ },
+ {
+  "id": "f0060",
+  "experiment": "fp_sat_scale",
+  "family": "poly",
+  "expected": "sat",
+  "cap_s": 4.53,
+  "outcome": "unsat_guess",
+  "cpu_s": 2.488748000000001
+ },
+ {
+  "id": "f0061",
+  "experiment": "fp_sat_scale",
+  "family": "unsat",
+  "expected": "unsat",
+  "cap_s": 1.0,
+  "outcome": "false_sat",
+  "cpu_s": 0.1320180000000022
+ },
+ {
+  "id": "f0062",
+  "experiment": "fp_sat_scale",
+  "family": "unsat",
+  "expected": "unsat",
+  "cap_s": 1.0,
+  "outcome": "unsat_guess",
+  "cpu_s": 0.5036339999999981
+ },
+ {
+  "id": "f0063",
+  "experiment": "staged_solver_core",
+  "family": "window",
+  "expected": "sat",
+  "cap_s": 1.0,
+  "outcome": "false_sat",
+  "cpu_s": 0.12809200000000232
+ },
+ {
+  "id": "f0064",
+  "experiment": "staged_solver_core",
+  "family": "chain",
+  "expected": "sat",
+  "cap_s": 1.0,
+  "outcome": "false_sat",
+  "cpu_s": 0.13802900000000307
+ },
+ {
+  "id": "f0065",
+  "experiment": "staged_solver_core",
+  "family": "unsat",
+  "expected": "unsat",
+  "cap_s": 1.0,
+  "outcome": "false_sat",
+  "cpu_s": 0.17652899999999505
+ },
+ {
+  "id": "f0066",
+  "experiment": "fp_sat_scale",
+  "family": "chain",
+  "expected": "sat",
+  "cap_s": 8.649,
+  "outcome": "unsat_guess",
+  "cpu_s": 4.9696520000000035
+ },
+ {
+  "id": "f0067",
+  "experiment": "staged_solver_core",
+  "family": "chain",
+  "expected": "sat",
+  "cap_s": 2.354,
+  "outcome": "false_sat",
+  "cpu_s": 0.1660089999999954
+ },
+ {
+  "id": "f0068",
+  "experiment": "fp_sat_scale",
+  "family": "poly",
+  "expected": "sat",
+  "cap_s": 1.102,
+  "outcome": "valid_sat",
+  "cpu_s": 0.15748599999999868
+ },
+ {
+  "id": "f0069",
+  "experiment": "staged_solver_core",
+  "family": "poly",
+  "expected": "sat",
+  "cap_s": 1.0,
+  "outcome": "unsat_guess",
+  "cpu_s": 0.25264400000000364
+ },
+ {
+  "id": "f0070",
+  "experiment": "fp_sat_scale",
+  "family": "unsat",
+  "expected": "unsat",
+  "cap_s": 1.0,
+  "outcome": "unsat_guess",
+  "cpu_s": 0.3277079999999941
+ },
+ {
+  "id": "f0071",
+  "experiment": "staged_solver_core",
+  "family": "program",
+  "expected": "sat",
+  "cap_s": 1.0,
+  "outcome": "unsat_guess",
+  "cpu_s": 0.24872700000000236
+ },
+ {
+  "id": "f0072",
+  "experiment": "staged_solver_core",
+  "family": "window",
+  "expected": "sat",
+  "cap_s": 1.0,
+  "outcome": "valid_sat",
+  "cpu_s": 0.12735800000000097
+ },
+ {
+  "id": "f0073",
+  "experiment": "fp_sat_scale",
+  "family": "program",
+  "expected": "sat",
+  "cap_s": 1.908,
+  "outcome": "unsat_guess",
+  "cpu_s": 0.9795979999999957
+ },
+ {
+  "id": "f0074",
+  "experiment": "staged_solver_core",
+  "family": "poly",
+  "expected": "sat",
+  "cap_s": 1.0,
+  "outcome": "valid_sat",
+  "cpu_s": 0.13569900000000956
+ },
+ {
+  "id": "f0075",
+  "experiment": "staged_solver_core",
+  "family": "unsat",
+  "expected": "unsat",
+  "cap_s": 1.0,
+  "outcome": "false_sat",
+  "cpu_s": 0.13087599999999355
+ },
+ {
+  "id": "f0076",
+  "experiment": "staged_solver_core",
+  "family": "poly",
+  "expected": "sat",
+  "cap_s": 1.0,
+  "outcome": "unsat_guess",
+  "cpu_s": 0.40490400000000193
+ },
+ {
+  "id": "f0077",
+  "experiment": "fp_sat_scale",
+  "family": "program",
+  "expected": "sat",
+  "cap_s": 1.0,
+  "outcome": "unsat_guess",
+  "cpu_s": 0.5113100000000017
+ },
+ {
+  "id": "f0078",
+  "experiment": "staged_solver_core",
+  "family": "poly",
+  "expected": "sat",
+  "cap_s": 1.0,
+  "outcome": "false_sat",
+  "cpu_s": 0.24903099999999512
+ },
+ {
+  "id": "f0079",
+  "experiment": "fp_sat_scale",
+  "family": "chain",
+  "expected": "sat",
+  "cap_s": 8.334,
+  "outcome": "unsat_guess",
+  "cpu_s": 4.963006
+ },
+ {
+  "id": "f0080",
+  "experiment": "fp_sat_scale",
+  "family": "chain",
+  "expected": "sat",
+  "cap_s": 3.947,
+  "outcome": "false_sat",
+  "cpu_s": 0.12889300000000503
+ },
+ {
+  "id": "f0081",
+  "experiment": "fp_sat_scale",
+  "family": "poly",
+  "expected": "sat",
+  "cap_s": 1.0,
+  "outcome": "valid_sat",
+  "cpu_s": 0.1325469999999953
+ },
+ {
+  "id": "f0082",
+  "experiment": "staged_solver_core",
+  "family": "unsat",
+  "expected": "unsat",
+  "cap_s": 1.0,
+  "outcome": "false_sat",
+  "cpu_s": 0.12775800000000714
+ },
+ {
+  "id": "f0083",
+  "experiment": "staged_solver_core",
+  "family": "chain",
+  "expected": "sat",
+  "cap_s": 2.399,
+  "outcome": "false_sat",
+  "cpu_s": 0.1726069999999993
+ },
+ {
+  "id": "f0084",
+  "experiment": "staged_solver_core",
+  "family": "chain",
+  "expected": "sat",
+  "cap_s": 1.55,
+  "outcome": "unsat_guess",
+  "cpu_s": 0.8010109999999955
+ },
+ {
+  "id": "f0085",
+  "experiment": "staged_solver_core",
+  "family": "window",
+  "expected": "sat",
+  "cap_s": 1.0,
+  "outcome": "false_sat",
+  "cpu_s": 0.13119100000000117
+ },
+ {
+  "id": "f0086",
+  "experiment": "staged_solver_core",
+  "family": "program",
+  "expected": "sat",
+  "cap_s": 1.0,
+  "outcome": "unsat_guess",
+  "cpu_s": 0.25552199999999914
+ },
+ {
+  "id": "f0087",
+  "experiment": "fp_sat_scale",
+  "family": "program",
+  "expected": "sat",
+  "cap_s": 1.355,
+  "outcome": "unsat_guess",
+  "cpu_s": 0.7021220000000028
+ },
+ {
+  "id": "f0088",
+  "experiment": "staged_solver_core",
+  "family": "window",
+  "expected": "sat",
+  "cap_s": 1.0,
+  "outcome": "unsat_guess",
+  "cpu_s": 0.20375400000000354
+ },
+ {
+  "id": "f0089",
+  "experiment": "fp_sat_scale",
+  "family": "poly",
+  "expected": "sat",
+  "cap_s": 1.775,
+  "outcome": "unsat_guess",
+  "cpu_s": 1.1251089999999948
+ },
+ {
+  "id": "f0090",
+  "experiment": "staged_solver_core",
+  "family": "unsat",
+  "expected": "unsat",
+  "cap_s": 1.0,
+  "outcome": "unsat_guess",
+  "cpu_s": 0.3241289999999992
+ },
+ {
+  "id": "f0091",
+  "experiment": "staged_solver_core",
+  "family": "window",
+  "expected": "sat",
+  "cap_s": 1.0,
+  "outcome": "false_sat",
+  "cpu_s": 0.1289069999999981
+ },
+ {
+  "id": "f0092",
+  "experiment": "fp_sat_scale",
+  "family": "poly",
+  "expected": "sat",
+  "cap_s": 1.847,
+  "outcome": "unsat_guess",
+  "cpu_s": 1.0547030000000035
+ },
+ {
+  "id": "f0093",
+  "experiment": "fp_sat_scale",
+  "family": "program",
+  "expected": "sat",
+  "cap_s": 1.0,
+  "outcome": "unsat_guess",
+  "cpu_s": 0.4545450000000031
+ },
+ {
+  "id": "f0094",
+  "experiment": "fp_sat_scale",
+  "family": "poly",
+  "expected": "sat",
+  "cap_s": 2.462,
+  "outcome": "unsat_guess",
+  "cpu_s": 2.293707999999995
+ },
+ {
+  "id": "f0095",
+  "experiment": "fp_sat_scale",
+  "family": "unsat",
+  "expected": "unsat",
+  "cap_s": 1.122,
+  "outcome": "unsat_guess",
+  "cpu_s": 0.565725999999998
+ },
+ {
+  "id": "f0096",
+  "experiment": "fp_sat_scale",
+  "family": "program",
+  "expected": "sat",
+  "cap_s": 1.0,
+  "outcome": "unsat_guess",
+  "cpu_s": 0.42448399999999253
+ },
+ {
+  "id": "f0097",
+  "experiment": "staged_solver_core",
+  "family": "poly",
+  "expected": "sat",
+  "cap_s": 1.0,
+  "outcome": "unsat_guess",
+  "cpu_s": 0.41272300000001394
+ },
+ {
+  "id": "f0098",
+  "experiment": "staged_solver_core",
+  "family": "poly",
+  "expected": "sat",
+  "cap_s": 1.0,
+  "outcome": "valid_sat",
+  "cpu_s": 0.22562600000000543
+ },
+ {
+  "id": "f0099",
+  "experiment": "fp_sat_scale",
+  "family": "chain",
+  "expected": "sat",
+  "cap_s": 13.326,
+  "outcome": "false_sat",
+  "cpu_s": 0.44841799999998955
+ },
+ {
+  "id": "f0100",
+  "experiment": "fp_sat_scale",
+  "family": "poly",
+  "expected": "sat",
+  "cap_s": 3.611,
+  "outcome": "unsat_guess",
+  "cpu_s": 2.2803220000000124
+ },
+ {
+  "id": "f0101",
+  "experiment": "staged_solver_core",
+  "family": "unsat",
+  "expected": "unsat",
+  "cap_s": 1.0,
+  "outcome": "false_sat",
+  "cpu_s": 0.3880789999999763
+ },
+ {
+  "id": "f0102",
+  "experiment": "staged_solver_core",
+  "family": "poly",
+  "expected": "sat",
+  "cap_s": 1.499,
+  "outcome": "unsat_guess",
+  "cpu_s": 0.8027610000000038
+ },
+ {
+  "id": "f0103",
+  "experiment": "fp_sat_scale",
+  "family": "unsat",
+  "expected": "unsat",
+  "cap_s": 1.174,
+  "outcome": "unsat_guess",
+  "cpu_s": 0.620781000000008
+ },
+ {
+  "id": "f0104",
+  "experiment": "staged_solver_core",
+  "family": "unsat",
+  "expected": "unsat",
+  "cap_s": 1.0,
+  "outcome": "false_sat",
+  "cpu_s": 0.13036300000000267
+ },
+ {
+  "id": "f0105",
+  "experiment": "staged_solver_core",
+  "family": "chain",
+  "expected": "sat",
+  "cap_s": 3.68,
+  "outcome": "false_sat",
+  "cpu_s": 0.1927169999999876
+ },
+ {
+  "id": "f0106",
+  "experiment": "staged_solver_core",
+  "family": "program",
+  "expected": "sat",
+  "cap_s": 1.0,
+  "outcome": "unsat_guess",
+  "cpu_s": 0.3335830000000186
+ },
+ {
+  "id": "f0107",
+  "experiment": "fp_sat_scale",
+  "family": "poly",
+  "expected": "sat",
+  "cap_s": 1.724,
+  "outcome": "unsat_guess",
+  "cpu_s": 1.0687039999999826
+ },
+ {
+  "id": "f0108",
+  "experiment": "staged_solver_core",
+  "family": "window",
+  "expected": "sat",
+  "cap_s": 1.0,
+  "outcome": "valid_sat",
+  "cpu_s": 0.12529500000000837
+ },
+ {
+  "id": "f0109",
+  "experiment": "staged_solver_core",
+  "family": "poly",
+  "expected": "sat",
+  "cap_s": 1.0,
+  "outcome": "valid_sat",
+  "cpu_s": 0.12594100000001163
+ },
+ {
+  "id": "f0110",
+  "experiment": "staged_solver_core",
+  "family": "poly",
+  "expected": "sat",
+  "cap_s": 1.224,
+  "outcome": "unsat_guess",
+  "cpu_s": 0.6682229999999834
+ },
+ {
+  "id": "f0111",
+  "experiment": "staged_solver_core",
+  "family": "unsat",
+  "expected": "unsat",
+  "cap_s": 1.0,
+  "outcome": "unsat_guess",
+  "cpu_s": 0.316906000000003
+ },
+ {
+  "id": "f0112",
+  "experiment": "staged_solver_core",
+  "family": "poly",
+  "expected": "sat",
+  "cap_s": 1.0,
+  "outcome": "unsat_guess",
+  "cpu_s": 0.4081560000000053
+ },
+ {
+  "id": "f0113",
+  "experiment": "staged_solver_core",
+  "family": "window",
+  "expected": "sat",
+  "cap_s": 1.0,
+  "outcome": "false_sat",
+  "cpu_s": 0.1276589999999942
+ },
+ {
+  "id": "f0114",
+  "experiment": "fp_sat_scale",
+  "family": "poly",
+  "expected": "sat",
+  "cap_s": 3.549,
+  "outcome": "unsat_guess",
+  "cpu_s": 2.170593000000011
+ },
+ {
+  "id": "f0115",
+  "experiment": "fp_sat_scale",
+  "family": "unsat",
+  "expected": "unsat",
+  "cap_s": 1.0,
+  "outcome": "unsat_guess",
+  "cpu_s": 0.42902499999998156
+ },
+ {
+  "id": "f0116",
+  "experiment": "staged_solver_core",
+  "family": "unsat",
+  "expected": "unsat",
+  "cap_s": 1.0,
+  "outcome": "unsat_guess",
+  "cpu_s": 0.23997700000001032
+ },
+ {
+  "id": "f0117",
+  "experiment": "staged_solver_core",
+  "family": "chain",
+  "expected": "sat",
+  "cap_s": 3.787,
+  "outcome": "false_sat",
+  "cpu_s": 0.19636400000000265
+ },
+ {
+  "id": "f0118",
+  "experiment": "staged_solver_core",
+  "family": "unsat",
+  "expected": "unsat",
+  "cap_s": 1.0,
+  "outcome": "unsat_guess",
+  "cpu_s": 0.2539689999999979
+ },
+ {
+  "id": "f0119",
+  "experiment": "staged_solver_core",
+  "family": "poly",
+  "expected": "sat",
+  "cap_s": 1.24,
+  "outcome": "unsat_guess",
+  "cpu_s": 0.6844839999999976
+ },
+ {
+  "id": "f0120",
+  "experiment": "staged_solver_core",
+  "family": "window",
+  "expected": "sat",
+  "cap_s": 1.0,
+  "outcome": "valid_sat",
+  "cpu_s": 0.14817499999999484
+ },
+ {
+  "id": "f0121",
+  "experiment": "staged_solver_core",
+  "family": "unsat",
+  "expected": "unsat",
+  "cap_s": 1.0,
+  "outcome": "unsat_guess",
+  "cpu_s": 0.25875000000000625
+ },
+ {
+  "id": "f0122",
+  "experiment": "staged_solver_core",
+  "family": "program",
+  "expected": "sat",
+  "cap_s": 1.0,
+  "outcome": "unsat_guess",
+  "cpu_s": 0.3346910000000065
+ },
+ {
+  "id": "f0123",
+  "experiment": "staged_solver_core",
+  "family": "program",
+  "expected": "sat",
+  "cap_s": 1.0,
+  "outcome": "unsat_guess",
+  "cpu_s": 0.3189469999999943
+ },
+ {
+  "id": "f0124",
+  "experiment": "fp_sat_scale",
+  "family": "poly",
+  "expected": "sat",
+  "cap_s": 1.531,
+  "outcome": "unsat_guess",
+  "cpu_s": 1.050926000000004
+ },
+ {
+  "id": "f0125",
+  "experiment": "fp_sat_scale",
+  "family": "chain",
+  "expected": "sat",
+  "cap_s": 3.996,
+  "outcome": "false_sat",
+  "cpu_s": 0.12663100000000327
+ },
+ {
+  "id": "f0126",
+  "experiment": "staged_solver_core",
+  "family": "poly",
+  "expected": "sat",
+  "cap_s": 1.0,
+  "outcome": "unsat_guess",
+  "cpu_s": 0.3484059999999829
+ },
+ {
+  "id": "f0127",
+  "experiment": "staged_solver_core",
+  "family": "program",
+  "expected": "sat",
+  "cap_s": 1.0,
+  "outcome": "unsat_guess",
+  "cpu_s": 0.46261600000001124
+ },
+ {
+  "id": "f0128",
+  "experiment": "staged_solver_core",
+  "family": "chain",
+  "expected": "sat",
+  "cap_s": 1.2,
+  "outcome": "false_sat",
+  "cpu_s": 0.12588399999999922
+ },
+ {
+  "id": "f0129",
+  "experiment": "staged_solver_core",
+  "family": "chain",
+  "expected": "sat",
+  "cap_s": 1.274,
+  "outcome": "unsat_guess",
+  "cpu_s": 0.6539479999999998
+ },
+ {
+  "id": "f0130",
+  "experiment": "staged_solver_core",
+  "family": "poly",
+  "expected": "sat",
+  "cap_s": 1.0,
+  "outcome": "unsat_guess",
+  "cpu_s": 0.5341360000000037
+ },
+ {
+  "id": "f0131",
+  "experiment": "fp_sat_scale",
+  "family": "poly",
+  "expected": "sat",
+  "cap_s": 1.779,
+  "outcome": "unsat_guess",
+  "cpu_s": 0.982523999999998
+ },
+ {
+  "id": "f0132",
+  "experiment": "fp_sat_scale",
+  "family": "program",
+  "expected": "sat",
+  "cap_s": 3.077,
+  "outcome": "unsat_guess",
+  "cpu_s": 1.7352989999999977
+ },
+ {
+  "id": "f0133",
+  "experiment": "fp_sat_scale",
+  "family": "unsat",
+  "expected": "unsat",
+  "cap_s": 1.0,
+  "outcome": "unsat_guess",
+  "cpu_s": 0.2559190000000058
+ },
+ {
+  "id": "f0134",
+  "experiment": "staged_solver_core",
+  "family": "program",
+  "expected": "sat",
+  "cap_s": 1.0,
+  "outcome": "unsat_guess",
+  "cpu_s": 0.2534639999999939
+ },
+ {
+  "id": "f0135",
+  "experiment": "staged_solver_core",
+  "family": "poly",
+  "expected": "sat",
+  "cap_s": 1.0,
+  "outcome": "false_sat",
+  "cpu_s": 0.2606219999999979
+ },
+ {
+  "id": "f0136",
+  "experiment": "staged_solver_core",
+  "family": "poly",
+  "expected": "sat",
+  "cap_s": 1.0,
+  "outcome": "false_sat",
+  "cpu_s": 0.132772000000017
+ },
+ {
+  "id": "f0137",
+  "experiment": "staged_solver_core",
+  "family": "poly",
+  "expected": "sat",
+  "cap_s": 1.0,
+  "outcome": "unsat_guess",
+  "cpu_s": 0.4404599999999874
+ },
+ {
+  "id": "f0138",
+  "experiment": "staged_solver_core",
+  "family": "unsat",
+  "expected": "unsat",
+  "cap_s": 1.0,
+  "outcome": "false_sat",
+  "cpu_s": 0.12781899999998814
+ },
+ {
+  "id": "f0139",
+  "experiment": "staged_solver_core",
+  "family": "poly",
+  "expected": "sat",
+  "cap_s": 1.0,
+  "outcome": "false_sat",
+  "cpu_s": 0.27687700000001314
+ },
+ {
+  "id": "f0140",
+  "experiment": "staged_solver_core",
+  "family": "program",
+  "expected": "sat",
+  "cap_s": 1.0,
+  "outcome": "unsat_guess",
+  "cpu_s": 0.34103600000000256
+ },
+ {
+  "id": "f0141",
+  "experiment": "staged_solver_core",
+  "family": "unsat",
+  "expected": "unsat",
+  "cap_s": 1.0,
+  "outcome": "unsat_guess",
+  "cpu_s": 0.5203039999999959
+ },
+ {
+  "id": "f0142",
+  "experiment": "fp_sat_scale",
+  "family": "chain",
+  "expected": "sat",
+  "cap_s": 8.249,
+  "outcome": "unsat_guess",
+  "cpu_s": 5.0368700000000075
+ },
+ {
+  "id": "f0143",
+  "experiment": "fp_sat_scale",
+  "family": "chain",
+  "expected": "sat",
+  "cap_s": 8.219,
+  "outcome": "unsat_guess",
+  "cpu_s": 4.892083999999997
+ },
+ {
+  "id": "f0144",
+  "experiment": "fp_sat_scale",
+  "family": "poly",
+  "expected": "sat",
+  "cap_s": 1.523,
+  "outcome": "unsat_guess",
+  "cpu_s": 1.0836849999999885
+ },
+ {
+  "id": "f0145",
+  "experiment": "staged_solver_core",
+  "family": "program",
+  "expected": "sat",
+  "cap_s": 1.0,
+  "outcome": "unsat_guess",
+  "cpu_s": 0.3353960000000171
+ },
+ {
+  "id": "f0146",
+  "experiment": "staged_solver_core",
+  "family": "poly",
+  "expected": "sat",
+  "cap_s": 1.0,
+  "outcome": "false_sat",
+  "cpu_s": 0.13072799999999063
+ },
+ {
+  "id": "f0147",
+  "experiment": "fp_sat_scale",
+  "family": "chain",
+  "expected": "sat",
+  "cap_s": 6.552,
+  "outcome": "unsat_guess",
+  "cpu_s": 4.116568000000001
+ },
+ {
+  "id": "f0148",
+  "experiment": "staged_solver_core",
+  "family": "poly",
+  "expected": "sat",
+  "cap_s": 1.0,
+  "outcome": "unsat_guess",
+  "cpu_s": 0.4535900000000055
+ },
+ {
+  "id": "f0149",
+  "experiment": "staged_solver_core",
+  "family": "chain",
+  "expected": "sat",
+  "cap_s": 1.284,
+  "outcome": "unsat_guess",
+  "cpu_s": 0.6380989999999827
+ },
+ {
+  "id": "f0150",
+  "experiment": "staged_solver_core",
+  "family": "program",
+  "expected": "sat",
+  "cap_s": 1.0,
+  "outcome": "unsat_guess",
+  "cpu_s": 0.4602000000000146
+ },
+ {
+  "id": "f0151",
+  "experiment": "fp_sat_scale",
+  "family": "unsat",
+  "expected": "unsat",
+  "cap_s": 1.32,
+  "outcome": "unsat_guess",
+  "cpu_s": 0.7053350000000052
+ },
+ {
+  "id": "f0152",
+  "experiment": "fp_sat_scale",
+  "family": "chain",
+  "expected": "sat",
+  "cap_s": 3.964,
+  "outcome": "false_sat",
+  "cpu_s": 0.12789299999998605
+ },
+ {
+  "id": "f0153",
+  "experiment": "fp_sat_scale",
+  "family": "poly",
+  "expected": "sat",
+  "cap_s": 3.84,
+  "outcome": "unsat_guess",
+  "cpu_s": 2.434415999999999
+ },
+ {
+  "id": "f0154",
+  "experiment": "staged_solver_core",
+  "family": "poly",
+  "expected": "sat",
+  "cap_s": 1.138,
+  "outcome": "unsat_guess",
+  "cpu_s": 0.6561570000000074
+ },
+ {
+  "id": "f0155",
+  "experiment": "fp_sat_scale",
+  "family": "unsat",
+  "expected": "unsat",
+  "cap_s": 1.0,
+  "outcome": "unsat_guess",
+  "cpu_s": 0.35924700000001053
+ },
+ {
+  "id": "f0156",
+  "experiment": "staged_solver_core",
+  "family": "poly",
+  "expected": "sat",
+  "cap_s": 1.0,
+  "outcome": "unsat_guess",
+  "cpu_s": 0.4027419999999893
+ },
+ {
+  "id": "f0157",
+  "experiment": "staged_solver_core",
+  "family": "chain",
+  "expected": "sat",
+  "cap_s": 2.388,
+  "outcome": "false_sat",
+  "cpu_s": 0.16677099999999712
+ },
+ {
+  "id": "f0158",
+  "experiment": "staged_solver_core",
+  "family": "unsat",
+  "expected": "unsat",
+  "cap_s": 1.0,
+  "outcome": "false_sat",
+  "cpu_s": 0.12608099999999922
+ },
+ {
+  "id": "f0159",
+  "experiment": "staged_solver_core",
+  "family": "program",
+  "expected": "sat",
+  "cap_s": 1.0,
+  "outcome": "unsat_guess",
+  "cpu_s": 0.3192229999999938
+ },
+ {
+  "id": "f0160",
+  "experiment": "fp_sat_scale",
+  "family": "chain",
+  "expected": "sat",
+  "cap_s": 13.517,
+  "outcome": "false_sat",
+  "cpu_s": 0.41347199999999873
+ },
+ {
+  "id": "f0161",
+  "experiment": "fp_sat_scale",
+  "family": "unsat",
+  "expected": "unsat",
+  "cap_s": 1.383,
+  "outcome": "unsat_guess",
+  "cpu_s": 0.7492230000000148
+ },
+ {
+  "id": "f0162",
+  "experiment": "fp_sat_scale",
+  "family": "chain",
+  "expected": "sat",
+  "cap_s": 5.863,
+  "outcome": "false_sat",
+  "cpu_s": 0.245238999999998
+ },
+ {
+  "id": "f0163",
+  "experiment": "staged_solver_core",
+  "family": "poly",
+  "expected": "sat",
+  "cap_s": 1.0,
+  "outcome": "unsat_guess",
+  "cpu_s": 0.3544679999999971
+ },
+ {
+  "id": "f0164",
+  "experiment": "staged_solver_core",
+  "family": "poly",
+  "expected": "sat",
+  "cap_s": 1.0,
+  "outcome": "unsat_guess",
+  "cpu_s": 0.3957060000000041
+ },
+ {
+  "id": "f0165",
+  "experiment": "fp_sat_scale",
+  "family": "chain",
+  "expected": "sat",
+  "cap_s": 13.346,
+  "outcome": "false_sat",
+  "cpu_s": 0.4063499999999891
+ },
+ {
+  "id": "f0166",
+  "experiment": "staged_solver_core",
+  "family": "program",
+  "expected": "sat",
+  "cap_s": 1.0,
+  "outcome": "unsat_guess",
+  "cpu_s": 0.33120600000000877
+ },
+ {
+  "id": "f0167",
+  "experiment": "staged_solver_core",
+  "family": "chain",
+  "expected": "sat",
+  "cap_s": 1.0,
+  "outcome": "unsat_guess",
+  "cpu_s": 0.48423199999999156
+ },
+ {
+  "id": "f0168",
+  "experiment": "staged_solver_core",
+  "family": "poly",
+  "expected": "sat",
+  "cap_s": 1.0,
+  "outcome": "false_sat",
+  "cpu_s": 0.1304489999999987
+ },
+ {
+  "id": "f0169",
+  "experiment": "staged_solver_core",
+  "family": "window",
+  "expected": "sat",
+  "cap_s": 1.0,
+  "outcome": "false_sat",
+  "cpu_s": 0.12777900000000386
+ },
+ {
+  "id": "f0170",
+  "experiment": "staged_solver_core",
+  "family": "program",
+  "expected": "sat",
+  "cap_s": 1.0,
+  "outcome": "unsat_guess",
+  "cpu_s": 0.3339939999999899
+ },
+ {
+  "id": "f0171",
+  "experiment": "staged_solver_core",
+  "family": "chain",
+  "expected": "sat",
+  "cap_s": 3.787,
+  "outcome": "false_sat",
+  "cpu_s": 0.19745800000001168
+ },
+ {
+  "id": "f0172",
+  "experiment": "staged_solver_core",
+  "family": "window",
+  "expected": "sat",
+  "cap_s": 1.0,
+  "outcome": "false_sat",
+  "cpu_s": 0.12781099999999412
+ },
+ {
+  "id": "f0173",
+  "experiment": "fp_sat_scale",
+  "family": "poly",
+  "expected": "sat",
+  "cap_s": 1.546,
+  "outcome": "valid_sat",
+  "cpu_s": 0.14892900000000964
+ },
+ {
+  "id": "f0174",
+  "experiment": "staged_solver_core",
+  "family": "window",
+  "expected": "sat",
+  "cap_s": 1.0,
+  "outcome": "false_sat",
+  "cpu_s": 0.12837600000000293
+ },
+ {
+  "id": "f0175",
+  "experiment": "staged_solver_core",
+  "family": "poly",
+  "expected": "sat",
+  "cap_s": 1.0,
+  "outcome": "unsat_guess",
+  "cpu_s": 0.43420299999999656
+ },
+ {
+  "id": "f0176",
+  "experiment": "fp_sat_scale",
+  "family": "chain",
+  "expected": "sat",
+  "cap_s": 8.216,
+  "outcome": "unsat_guess",
+  "cpu_s": 5.332737000000009
+ },
+ {
+  "id": "f0177",
+  "experiment": "staged_solver_core",
+  "family": "poly",
+  "expected": "sat",
+  "cap_s": 1.002,
+  "outcome": "unsat_guess",
+  "cpu_s": 0.5216729999999927
+ },
+ {
+  "id": "f0178",
+  "experiment": "fp_sat_scale",
+  "family": "program",
+  "expected": "sat",
+  "cap_s": 1.878,
+  "outcome": "unsat_guess",
+  "cpu_s": 0.9800519999999864
+ },
+ {
+  "id": "f0179",
+  "experiment": "staged_solver_core",
+  "family": "poly",
+  "expected": "sat",
+  "cap_s": 1.0,
+  "outcome": "unsat_guess",
+  "cpu_s": 0.35034100000001445
+ },
+ {
+  "id": "f0180",
+  "experiment": "staged_solver_core",
+  "family": "chain",
+  "expected": "sat",
+  "cap_s": 1.0,
+  "outcome": "unsat_guess",
+  "cpu_s": 0.47802199999999573
+ },
+ {
+  "id": "f0181",
+  "experiment": "fp_sat_scale",
+  "family": "chain",
+  "expected": "sat",
+  "cap_s": 6.632,
+  "outcome": "unsat_guess",
+  "cpu_s": 4.275734
+ },
+ {
+  "id": "f0182",
+  "experiment": "staged_solver_core",
+  "family": "unsat",
+  "expected": "unsat",
+  "cap_s": 1.0,
+  "outcome": "false_sat",
+  "cpu_s": 0.407069000000007
+ },
+ {
+  "id": "f0183",
+  "experiment": "staged_solver_core",
+  "family": "poly",
+  "expected": "sat",
+  "cap_s": 1.0,
+  "outcome": "unsat_guess",
+  "cpu_s": 0.49876599999998916
+ },
+ {
+  "id": "f0184",
+  "experiment": "staged_solver_core",
+  "family": "unsat",
+  "expected": "unsat",
+  "cap_s": 1.0,
+  "outcome": "unsat_guess",
+  "cpu_s": 0.24268699999998944
+ },
+ {
+  "id": "f0185",
+  "experiment": "staged_solver_core",
+  "family": "unsat",
+  "expected": "unsat",
+  "cap_s": 1.0,
+  "outcome": "unsat_guess",
+  "cpu_s": 0.26416100000002984
+ },
+ {
+  "id": "f0186",
+  "experiment": "staged_solver_core",
+  "family": "chain",
+  "expected": "sat",
+  "cap_s": 1.19,
+  "outcome": "false_sat",
+  "cpu_s": 0.12555399999999395
+ },
+ {
+  "id": "f0187",
+  "experiment": "fp_sat_scale",
+  "family": "poly",
+  "expected": "sat",
+  "cap_s": 2.767,
+  "outcome": "unsat_guess",
+  "cpu_s": 1.529484999999994
+ },
+ {
+  "id": "f0188",
+  "experiment": "staged_solver_core",
+  "family": "poly",
+  "expected": "sat",
+  "cap_s": 1.264,
+  "outcome": "unsat_guess",
+  "cpu_s": 0.6892410000000098
+ },
+ {
+  "id": "f0189",
+  "experiment": "staged_solver_core",
+  "family": "window",
+  "expected": "sat",
+  "cap_s": 1.0,
+  "outcome": "valid_sat",
+  "cpu_s": 0.12740299999998683
+ },
+ {
+  "id": "f0190",
+  "experiment": "staged_solver_core",
+  "family": "chain",
+  "expected": "sat",
+  "cap_s": 1.519,
+  "outcome": "unsat_guess",
+  "cpu_s": 0.8011180000000024
+ },
+ {
+  "id": "f0191",
+  "experiment": "staged_solver_core",
+  "family": "chain",
+  "expected": "sat",
+  "cap_s": 1.0,
+  "outcome": "false_sat",
+  "cpu_s": 0.13490600000000086
+ },
+ {
+  "id": "f0192",
+  "experiment": "staged_solver_core",
+  "family": "unsat",
+  "expected": "unsat",
+  "cap_s": 1.0,
+  "outcome": "false_sat",
+  "cpu_s": 0.13468800000001124
+ },
+ {
+  "id": "f0193",
+  "experiment": "staged_solver_core",
+  "family": "program",
+  "expected": "sat",
+  "cap_s": 1.0,
+  "outcome": "unsat_guess",
+  "cpu_s": 0.3366269999999929
+ },
+ {
+  "id": "f0194",
+  "experiment": "fp_sat_scale",
+  "family": "unsat",
+  "expected": "unsat",
+  "cap_s": 1.282,
+  "outcome": "unsat_guess",
+  "cpu_s": 0.7126229999999794
+ },
+ {
+  "id": "f0195",
+  "experiment": "staged_solver_core",
+  "family": "unsat",
+  "expected": "unsat",
+  "cap_s": 1.0,
+  "outcome": "unsat_guess",
+  "cpu_s": 0.25317000000001144
+ },
+ {
+  "id": "f0196",
+  "experiment": "staged_solver_core",
+  "family": "window",
+  "expected": "sat",
+  "cap_s": 1.0,
+  "outcome": "false_sat",
+  "cpu_s": 0.13371200000000272
+ },
+ {
+  "id": "f0197",
+  "experiment": "fp_sat_scale",
+  "family": "poly",
+  "expected": "sat",
+  "cap_s": 3.493,
+  "outcome": "unsat_guess",
+  "cpu_s": 2.1754669999999976
+ },
+ {
+  "id": "f0198",
+  "experiment": "fp_sat_scale",
+  "family": "unsat",
+  "expected": "unsat",
+  "cap_s": 1.0,
+  "outcome": "false_sat",
+  "cpu_s": 0.14165299999999093
+ },
+ {
+  "id": "f0199",
+  "experiment": "fp_sat_scale",
+  "family": "unsat",
+  "expected": "unsat",
+  "cap_s": 1.035,
+  "outcome": "unsat_guess",
+  "cpu_s": 0.5328430000000139
+ },
+ {
+  "id": "f0200",
+  "experiment": "staged_solver_core",
+  "family": "unsat",
+  "expected": "unsat",
+  "cap_s": 1.0,
+  "outcome": "unsat_guess",
+  "cpu_s": 0.35805500000000734
+ },
+ {
+  "id": "f0201",
+  "experiment": "staged_solver_core",
+  "family": "program",
+  "expected": "sat",
+  "cap_s": 1.0,
+  "outcome": "unsat_guess",
+  "cpu_s": 0.25094399999997563
+ },
+ {
+  "id": "f0202",
+  "experiment": "staged_solver_core",
+  "family": "poly",
+  "expected": "sat",
+  "cap_s": 1.0,
+  "outcome": "valid_sat",
+  "cpu_s": 0.12740400000001273
+ },
+ {
+  "id": "f0203",
+  "experiment": "staged_solver_core",
+  "family": "unsat",
+  "expected": "unsat",
+  "cap_s": 1.0,
+  "outcome": "unsat_guess",
+  "cpu_s": 0.25031400000000303
+ },
+ {
+  "id": "f0204",
+  "experiment": "fp_sat_scale",
+  "family": "chain",
+  "expected": "sat",
+  "cap_s": 8.176,
+  "outcome": "unsat_guess",
+  "cpu_s": 4.911654999999996
+ },
+ {
+  "id": "f0205",
+  "experiment": "staged_solver_core",
+  "family": "poly",
+  "expected": "sat",
+  "cap_s": 1.0,
+  "outcome": "unsat_guess",
+  "cpu_s": 0.49338299999999435
+ },
+ {
+  "id": "f0206",
+  "experiment": "staged_solver_core",
+  "family": "unsat",
+  "expected": "unsat",
+  "cap_s": 1.0,
+  "outcome": "unsat_guess",
+  "cpu_s": 0.2782640000000072
+ },
+ {
+  "id": "f0207",
+  "experiment": "fp_sat_scale",
+  "family": "poly",
+  "expected": "sat",
+  "cap_s": 3.242,
+  "outcome": "unsat_guess",
+  "cpu_s": 1.9486830000000168
+ },
+ {
+  "id": "f0208",
+  "experiment": "fp_sat_scale",
+  "family": "unsat",
+  "expected": "unsat",
+  "cap_s": 1.224,
+  "outcome": "unsat_guess",
+  "cpu_s": 0.7006079999999884
+ },
+ {
+  "id": "f0209",
+  "experiment": "fp_sat_scale",
+  "family": "unsat",
+  "expected": "unsat",
+  "cap_s": 1.667,
+  "outcome": "unsat_guess",
+  "cpu_s": 0.9212749999999801
+ },
+ {
+  "id": "f0210",
+  "experiment": "staged_solver_core",
+  "family": "poly",
+  "expected": "sat",
+  "cap_s": 1.0,
+  "outcome": "unsat_guess",
+  "cpu_s": 0.4966590000000224
+ },
+ {
+  "id": "f0211",
+  "experiment": "fp_sat_scale",
+  "family": "poly",
+  "expected": "sat",
+  "cap_s": 1.325,
+  "outcome": "valid_sat",
+  "cpu_s": 0.3404549999999915
+ },
+ {
+  "id": "f0212",
+  "experiment": "fp_sat_scale",
+  "family": "poly",
+  "expected": "sat",
+  "cap_s": 3.61,
+  "outcome": "unsat_guess",
+  "cpu_s": 2.169472000000013
+ },
+ {
+  "id": "f0213",
+  "experiment": "fp_sat_scale",
+  "family": "program",
+  "expected": "sat",
+  "cap_s": 3.196,
+  "outcome": "unsat_guess",
+  "cpu_s": 1.7040999999999826
+ },
+ {
+  "id": "f0214",
+  "experiment": "fp_sat_scale",
+  "family": "poly",
+  "expected": "sat",
+  "cap_s": 1.0,
+  "outcome": "valid_sat",
+  "cpu_s": 0.21070199999999772
+ },
+ {
+  "id": "f0215",
+  "experiment": "fp_sat_scale",
+  "family": "poly",
+  "expected": "sat",
+  "cap_s": 1.0,
+  "outcome": "valid_sat",
+  "cpu_s": 0.13214200000001597
+ },
+ {
+  "id": "f0216",
+  "experiment": "staged_solver_core",
+  "family": "poly",
+  "expected": "sat",
+  "cap_s": 1.0,
+  "outcome": "unsat_guess",
+  "cpu_s": 0.3950829999999712
+ },
+ {
+  "id": "f0217",
+  "experiment": "fp_sat_scale",
+  "family": "chain",
+  "expected": "sat",
+  "cap_s": 5.921,
+  "outcome": "false_sat",
+  "cpu_s": 0.2370480000000441
+ },
+ {
+  "id": "f0218",
+  "experiment": "fp_sat_scale",
+  "family": "chain",
+  "expected": "sat",
+  "cap_s": 8.131,
+  "outcome": "unsat_guess",
+  "cpu_s": 4.959412999999955
+ },
+ {
+  "id": "f0219",
+  "experiment": "fp_sat_scale",
+  "family": "poly",
+  "expected": "sat",
+  "cap_s": 3.507,
+  "outcome": "unsat_guess",
+  "cpu_s": 2.122411000000028
+ },
+ {
+  "id": "f0220",
+  "experiment": "fp_sat_scale",
+  "family": "poly",
+  "expected": "sat",
+  "cap_s": 1.63,
+  "outcome": "unsat_guess",
+  "cpu_s": 1.0783979999999929
+ },
+ {
+  "id": "f0221",
+  "experiment": "staged_solver_core",
+  "family": "window",
+  "expected": "sat",
+  "cap_s": 1.0,
+  "outcome": "false_sat",
+  "cpu_s": 0.1275980000000061
+ },
+ {
+  "id": "f0222",
+  "experiment": "fp_sat_scale",
+  "family": "program",
+  "expected": "sat",
+  "cap_s": 1.0,
+  "outcome": "unsat_guess",
+  "cpu_s": 0.41291899999998805
+ },
+ {
+  "id": "f0223",
+  "experiment": "fp_sat_scale",
+  "family": "program",
+  "expected": "sat",
+  "cap_s": 3.061,
+  "outcome": "unsat_guess",
+  "cpu_s": 1.7796820000000082
+ },
+ {
+  "id": "f0224",
+  "experiment": "fp_sat_scale",
+  "family": "poly",
+  "expected": "sat",
+  "cap_s": 1.0,
+  "outcome": "valid_sat",
+  "cpu_s": 0.15201999999999316
+ },
+ {
+  "id": "f0225",
+  "experiment": "staged_solver_core",
+  "family": "poly",
+  "expected": "sat",
+  "cap_s": 1.0,
+  "outcome": "unsat_guess",
+  "cpu_s": 0.3707160000000158
+ },
+ {
+  "id": "f0226",
+  "experiment": "fp_sat_scale",
+  "family": "chain",
+  "expected": "sat",
+  "cap_s": 5.675,
+  "outcome": "false_sat",
+  "cpu_s": 0.2395699999999863
+ },
+ {
+  "id": "f0227",
+  "experiment": "staged_solver_core",
+  "family": "unsat",
+  "expected": "unsat",
+  "cap_s": 1.0,
+  "outcome": "unsat_guess",
+  "cpu_s": 0.31709800000001565
+ },
+ {
+  "id": "f0228",
+  "experiment": "fp_sat_scale",
+  "family": "chain",
+  "expected": "sat",
+  "cap_s": 5.683,
+  "outcome": "false_sat",
+  "cpu_s": 0.2359729999999729
+ },
+ {
+  "id": "f0229",
+  "experiment": "staged_solver_core",
+  "family": "program",
+  "expected": "sat",
+  "cap_s": 1.0,
+  "outcome": "unsat_guess",
+  "cpu_s": 0.3386990000000196
+ },
+ {
+  "id": "f0230",
+  "experiment": "fp_sat_scale",
+  "family": "chain",
+  "expected": "sat",
+  "cap_s": 3.928,
+  "outcome": "false_sat",
+  "cpu_s": 0.12540500000000065
+ },
+ {
+  "id": "f0231",
+  "experiment": "staged_solver_core",
+  "family": "window",
+  "expected": "sat",
+  "cap_s": 1.0,
+  "outcome": "false_sat",
+  "cpu_s": 0.12666600000000017
+ },
+ {
+  "id": "f0232",
+  "experiment": "fp_sat_scale",
+  "family": "program",
+  "expected": "sat",
+  "cap_s": 3.037,
+  "outcome": "unsat_guess",
+  "cpu_s": 1.7310579999999902
+ },
+ {
+  "id": "f0233",
+  "experiment": "fp_sat_scale",
+  "family": "poly",
+  "expected": "sat",
+  "cap_s": 3.164,
+  "outcome": "unsat_guess",
+  "cpu_s": 2.2746190000000297
+ },
+ {
+  "id": "f0234",
+  "experiment": "fp_sat_scale",
+  "family": "unsat",
+  "expected": "unsat",
+  "cap_s": 1.0,
+  "outcome": "unsat_guess",
+  "cpu_s": 0.3241509999999721
+ },
+ {
+  "id": "f0235",
+  "experiment": "staged_solver_core",
+  "family": "poly",
+  "expected": "sat",
+  "cap_s": 1.0,
+  "outcome": "false_sat",
+  "cpu_s": 0.14071899999999005
+ },
+ {
+  "id": "f0236",
+  "experiment": "fp_sat_scale",
+  "family": "poly",
+  "expected": "sat",
+  "cap_s": 2.235,
+  "outcome": "unsat_guess",
+  "cpu_s": 1.3220740000000148
+ },
+ {
+  "id": "f0237",
+  "experiment": "fp_sat_scale",
+  "family": "chain",
+  "expected": "sat",
+  "cap_s": 8.202,
+  "outcome": "unsat_guess",
+  "cpu_s": 5.048963999999984
+ },
+ {
+  "id": "f0238",
+  "experiment": "staged_solver_core",
+  "family": "chain",
+  "expected": "sat",
+  "cap_s": 1.0,
+  "outcome": "unsat_guess",
+  "cpu_s": 0.47409999999999286
+ },
+ {
+  "id": "f0239",
+  "experiment": "fp_sat_scale",
+  "family": "chain",
+  "expected": "sat",
+  "cap_s": 13.444,
+  "outcome": "false_sat",
+  "cpu_s": 0.4373950000000093
+ },
+ {
+  "id": "f0240",
+  "experiment": "staged_solver_core",
+  "family": "poly",
+  "expected": "sat",
+  "cap_s": 1.0,
+  "outcome": "unsat_guess",
+  "cpu_s": 0.2791650000000345
+ },
+ {
+  "id": "f0241",
+  "experiment": "fp_sat_scale",
+  "family": "program",
+  "expected": "sat",
+  "cap_s": 1.961,
+  "outcome": "unsat_guess",
+  "cpu_s": 1.0153609999999844
+ },
+ {
+  "id": "f0242",
+  "experiment": "fp_sat_scale",
+  "family": "poly",
+  "expected": "sat",
+  "cap_s": 1.01,
+  "outcome": "valid_sat",
+  "cpu_s": 0.5146410000000117
+ },
+ {
+  "id": "f0243",
+  "experiment": "staged_solver_core",
+  "family": "unsat",
+  "expected": "unsat",
+  "cap_s": 1.0,
+  "outcome": "unsat_guess",
+  "cpu_s": 0.40751299999996604
+ },
+ {
+  "id": "f0244",
+  "experiment": "staged_solver_core",
+  "family": "chain",
+  "expected": "sat",
+  "cap_s": 1.0,
+  "outcome": "unsat_guess",
+  "cpu_s": 0.4750290000000348
+ },
+ {
+  "id": "f0245",
+  "experiment": "staged_solver_core",
+  "family": "unsat",
+  "expected": "unsat",
+  "cap_s": 1.0,
+  "outcome": "unsat_guess",
+  "cpu_s": 0.2415839999999605
+ },
+ {
+  "id": "f0246",
+  "experiment": "staged_solver_core",
+  "family": "chain",
+  "expected": "sat",
+  "cap_s": 1.236,
+  "outcome": "false_sat",
+  "cpu_s": 0.12802400000001057
+ },
+ {
+  "id": "f0247",
+  "experiment": "fp_sat_scale",
+  "family": "poly",
+  "expected": "sat",
+  "cap_s": 1.463,
+  "outcome": "valid_sat",
+  "cpu_s": 0.5650550000000294
+ }
+]

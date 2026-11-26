@@ -1,0 +1,2 @@
+[test] 248 formulas, solvers: ['better_propagation_lattice'], speed benchmark 0.081s (cap factor 1.01)
+[test] better_propagation_lattice: {'staged_solver_core': (83.6, 0.0, 0.0), 'fp_sat_scale': (81.0, 0.0, 0.0)} (115s)

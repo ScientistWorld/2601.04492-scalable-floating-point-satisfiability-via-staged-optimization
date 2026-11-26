@@ -1,0 +1,4 @@
+[test] 248 formulas, solvers: ['smooth_tolerance_baseline', 'stagesat', 'ulp_one_stage_baseline'], speed benchmark 0.080s (cap factor 1.00)
+[test] smooth_tolerance_baseline: {'staged_solver_core': (0.0, 100.0, 100.0), 'fp_sat_scale': (0.0, 100.0, 100.0)} (191s)
+[test] stagesat: {'staged_solver_core': (46.6, 0.0, 0.0), 'fp_sat_scale': (25.0, 0.0, 0.0)} (322s)
+[test] ulp_one_stage_baseline: {'staged_solver_core': (15.5, 0.0, 2.8), 'fp_sat_scale': (10.7, 0.0, 5.8)} (392s)

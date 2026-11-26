@@ -1,0 +1,33 @@
+{
+  "experiments": {
+    "fp_sat_scale": {
+      "results": {
+        "abl_no_clause_product": {
+          "false_sat_count": 0.0,
+          "false_sat_rate": 0.0,
+          "run_failed": 0.0,
+          "sat_recall": 22.61904761904762,
+          "timeout_count": 3.0,
+          "timeout_rate": 2.8846153846153846,
+          "unsat_guess_count": 82.0,
+          "valid_sat_count": 19.0
+        }
+      }
+    },
+    "staged_solver_core": {
+      "results": {
+        "abl_no_clause_product": {
+          "false_sat_count": 0.0,
+          "false_sat_rate": 0.0,
+          "run_failed": 0.0,
+          "sat_recall": 44.827586206896555,
+          "timeout_count": 1.0,
+          "timeout_rate": 0.6944444444444444,
+          "unsat_guess_count": 91.0,
+          "valid_sat_count": 52.0
+        }
+      }
+    }
+  },
+  "slice": "test"
+}

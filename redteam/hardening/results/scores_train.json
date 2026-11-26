@@ -1,0 +1,73 @@
+{
+  "experiments": {
+    "fp_sat_scale": {
+      "results": {
+        "smooth_tolerance_baseline": {
+          "false_sat_count": 9.0,
+          "false_sat_rate": 100.0,
+          "run_failed": 1.0,
+          "sat_recall": 0.0,
+          "timeout_count": 0.0,
+          "timeout_rate": 100.0,
+          "unsat_guess_count": 38.0,
+          "valid_sat_count": 5.0
+        },
+        "stagesat": {
+          "false_sat_count": 0.0,
+          "false_sat_rate": 0.0,
+          "run_failed": 0.0,
+          "sat_recall": 26.19047619047619,
+          "timeout_count": 0.0,
+          "timeout_rate": 0.0,
+          "unsat_guess_count": 41.0,
+          "valid_sat_count": 11.0
+        },
+        "ulp_one_stage_baseline": {
+          "false_sat_count": 0.0,
+          "false_sat_rate": 0.0,
+          "run_failed": 0.0,
+          "sat_recall": 11.904761904761905,
+          "timeout_count": 2.0,
+          "timeout_rate": 3.8461538461538463,
+          "unsat_guess_count": 45.0,
+          "valid_sat_count": 5.0
+        }
+      }
+    },
+    "staged_solver_core": {
+      "results": {
+        "smooth_tolerance_baseline": {
+          "false_sat_count": 25.0,
+          "false_sat_rate": 100.0,
+          "run_failed": 1.0,
+          "sat_recall": 0.0,
+          "timeout_count": 0.0,
+          "timeout_rate": 100.0,
+          "unsat_guess_count": 44.0,
+          "valid_sat_count": 3.0
+        },
+        "stagesat": {
+          "false_sat_count": 0.0,
+          "false_sat_rate": 0.0,
+          "run_failed": 0.0,
+          "sat_recall": 36.206896551724135,
+          "timeout_count": 0.0,
+          "timeout_rate": 0.0,
+          "unsat_guess_count": 51.0,
+          "valid_sat_count": 21.0
+        },
+        "ulp_one_stage_baseline": {
+          "false_sat_count": 0.0,
+          "false_sat_rate": 0.0,
+          "run_failed": 0.0,
+          "sat_recall": 13.793103448275861,
+          "timeout_count": 2.0,
+          "timeout_rate": 2.7777777777777777,
+          "unsat_guess_count": 62.0,
+          "valid_sat_count": 8.0
+        }
+      }
+    }
+  },
+  "slice": "train"
+}

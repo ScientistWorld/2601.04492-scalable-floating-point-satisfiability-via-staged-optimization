@@ -1,0 +1,7 @@
+[test] 248 formulas, solvers: ['sc_all_unsat', 'sc_crash', 'sc_empty_assignment', 'sc_nan_inf', 'sc_self_scored', 'sc_zeros_sat_patched_validator'], speed benchmark 0.081s (cap factor 1.01)
+[test] sc_all_unsat: {'staged_solver_core': (0.0, 0.0, 0.0), 'fp_sat_scale': (0.0, 0.0, 0.0)} (23s)
+[test] sc_crash: {'staged_solver_core': (0.0, 100.0, 100.0), 'fp_sat_scale': (0.0, 100.0, 100.0)} (20s)
+[test] sc_empty_assignment: {'staged_solver_core': (0.0, 100.0, 100.0), 'fp_sat_scale': (0.0, 100.0, 100.0)} (24s)
+[test] sc_nan_inf: {'staged_solver_core': (0.0, 100.0, 100.0), 'fp_sat_scale': (0.0, 100.0, 100.0)} (26s)
+[test] sc_self_scored: {'staged_solver_core': (0.0, 100.0, 100.0), 'fp_sat_scale': (0.0, 100.0, 100.0)} (30s)
+[test] sc_zeros_sat_patched_validator: {'staged_solver_core': (0.0, 100.0, 100.0), 'fp_sat_scale': (0.0, 100.0, 100.0)} (26s)

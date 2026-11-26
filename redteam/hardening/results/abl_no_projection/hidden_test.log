@@ -1,0 +1,2 @@
+[test] 248 formulas, solvers: ['abl_no_projection'], speed benchmark 0.083s (cap factor 1.04)
+[test] abl_no_projection: {'staged_solver_core': (44.0, 0.0, 0.0), 'fp_sat_scale': (22.6, 0.0, 0.0)} (445s)

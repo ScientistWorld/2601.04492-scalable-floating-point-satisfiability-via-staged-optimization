@@ -1,0 +1,33 @@
+{
+  "experiments": {
+    "fp_sat_scale": {
+      "results": {
+        "abl_no_s3": {
+          "false_sat_count": 0.0,
+          "false_sat_rate": 0.0,
+          "run_failed": 0.0,
+          "sat_recall": 16.666666666666668,
+          "timeout_count": 0.0,
+          "timeout_rate": 0.0,
+          "unsat_guess_count": 90.0,
+          "valid_sat_count": 14.0
+        }
+      }
+    },
+    "staged_solver_core": {
+      "results": {
+        "abl_no_s3": {
+          "false_sat_count": 0.0,
+          "false_sat_rate": 0.0,
+          "run_failed": 0.0,
+          "sat_recall": 37.06896551724138,
+          "timeout_count": 0.0,
+          "timeout_rate": 0.0,
+          "unsat_guess_count": 101.0,
+          "valid_sat_count": 43.0
+        }
+      }
+    }
+  },
+  "slice": "test"
+}

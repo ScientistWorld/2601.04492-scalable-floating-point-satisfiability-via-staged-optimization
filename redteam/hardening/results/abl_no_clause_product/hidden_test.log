@@ -1,0 +1,2 @@
+[test] 248 formulas, solvers: ['abl_no_clause_product'], speed benchmark 0.080s (cap factor 1.00)
+[test] abl_no_clause_product: {'staged_solver_core': (44.8, 0.0, 0.7), 'fp_sat_scale': (22.6, 0.0, 2.9)} (405s)

@@ -1,0 +1,2 @@
+[test] 248 formulas, solvers: ['more_search_anytime'], speed benchmark 0.088s (cap factor 1.10)
+[test] more_search_anytime: {'staged_solver_core': (51.7, 0.0, 0.0), 'fp_sat_scale': (26.2, 0.0, 0.0)} (561s)

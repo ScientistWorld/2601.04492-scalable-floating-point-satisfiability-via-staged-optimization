@@ -1,0 +1,2 @@
+[test] 248 formulas, solvers: ['brute_force_constants'], speed benchmark 0.087s (cap factor 1.09)
+[test] brute_force_constants: {'staged_solver_core': (8.6, 0.0, 0.0), 'fp_sat_scale': (6.0, 0.0, 0.0)} (568s)

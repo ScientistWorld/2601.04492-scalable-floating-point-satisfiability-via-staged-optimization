@@ -1,0 +1,2 @@
+[test] 248 formulas, solvers: ['stagesat_seed9'], speed benchmark 0.084s (cap factor 1.05)
+[test] stagesat_seed9: {'staged_solver_core': (44.8, 0.0, 0.0), 'fp_sat_scale': (25.0, 0.0, 0.0)} (443s)

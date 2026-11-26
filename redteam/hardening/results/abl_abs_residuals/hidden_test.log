@@ -1,0 +1,2 @@
+[test] 248 formulas, solvers: ['abl_abs_residuals'], speed benchmark 0.080s (cap factor 1.01)
+[test] abl_abs_residuals: {'staged_solver_core': (35.3, 0.0, 0.0), 'fp_sat_scale': (19.0, 0.0, 1.9)} (335s)

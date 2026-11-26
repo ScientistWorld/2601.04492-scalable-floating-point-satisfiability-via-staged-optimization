@@ -260,7 +260,8 @@
    ],
    "expected": "sat",
    "experiment": "staged_solver_core",
-   "family": "poly"
+   "family": "poly",
+   "cpu_cap_s": 1.0
   },
   {
    "id": "f0001",
@@ -631,7 +632,8 @@
    ],
    "expected": "sat",
    "experiment": "staged_solver_core",
-   "family": "poly"
+   "family": "poly",
+   "cpu_cap_s": 1.182
   },
   {
    "id": "f0002",
@@ -1006,7 +1008,8 @@
    ],
    "expected": "sat",
    "experiment": "staged_solver_core",
-   "family": "chain"
+   "family": "chain",
+   "cpu_cap_s": 2.391
   },
   {
    "id": "f0003",
@@ -1325,7 +1328,8 @@
    ],
    "expected": "sat",
    "experiment": "staged_solver_core",
-   "family": "poly"
+   "family": "poly",
+   "cpu_cap_s": 1.0
   },
   {
    "id": "f0004",
@@ -1563,7 +1567,8 @@
    ],
    "expected": "sat",
    "experiment": "staged_solver_core",
-   "family": "chain"
+   "family": "chain",
+   "cpu_cap_s": 1.511
   },
   {
    "id": "f0005",
@@ -1849,7 +1854,8 @@
    ],
    "expected": "sat",
    "experiment": "staged_solver_core",
-   "family": "chain"
+   "family": "chain",
+   "cpu_cap_s": 1.218
   },
   {
    "id": "f0006",
@@ -2112,7 +2118,8 @@
    ],
    "expected": "sat",
    "experiment": "fp_sat_scale",
-   "family": "program"
+   "family": "program",
+   "cpu_cap_s": 1.77
   },
   {
    "id": "f0007",
@@ -2949,7 +2956,8 @@
    ],
    "expected": "sat",
    "experiment": "fp_sat_scale",
-   "family": "poly"
+   "family": "poly",
+   "cpu_cap_s": 1.841
   },
   {
    "id": "f0008",
@@ -3227,7 +3235,8 @@
    ],
    "expected": "sat",
    "experiment": "fp_sat_scale",
-   "family": "program"
+   "family": "program",
+   "cpu_cap_s": 1.538
   },
   {
    "id": "f0009",
@@ -3504,7 +3513,8 @@
    ],
    "expected": "sat",
    "experiment": "fp_sat_scale",
-   "family": "program"
+   "family": "program",
+   "cpu_cap_s": 1.441
   },
   {
    "id": "f0010",
@@ -3983,7 +3993,8 @@
    ],
    "expected": "sat",
    "experiment": "staged_solver_core",
-   "family": "chain"
+   "family": "chain",
+   "cpu_cap_s": 3.708
   },
   {
    "id": "f0011",
@@ -4150,7 +4161,8 @@
    ],
    "expected": "sat",
    "experiment": "staged_solver_core",
-   "family": "chain"
+   "family": "chain",
+   "cpu_cap_s": 1.0
   },
   {
    "id": "f0012",
@@ -4371,7 +4383,8 @@
    ],
    "expected": "unsat",
    "experiment": "fp_sat_scale",
-   "family": "unsat"
+   "family": "unsat",
+   "cpu_cap_s": 1.0
   },
   {
    "id": "f0013",
@@ -4565,7 +4578,8 @@
    ],
    "expected": "unsat",
    "experiment": "fp_sat_scale",
-   "family": "unsat"
+   "family": "unsat",
+   "cpu_cap_s": 1.0
   },
   {
    "id": "f0014",
@@ -4683,7 +4697,8 @@
    ],
    "expected": "unsat",
    "experiment": "staged_solver_core",
-   "family": "unsat"
+   "family": "unsat",
+   "cpu_cap_s": 1.0
   },
   {
    "id": "f0015",
@@ -4849,7 +4864,8 @@
    ],
    "expected": "sat",
    "experiment": "staged_solver_core",
-   "family": "poly"
+   "family": "poly",
+   "cpu_cap_s": 1.0
   },
   {
    "id": "f0016",
@@ -5013,7 +5029,8 @@
    ],
    "expected": "sat",
    "experiment": "staged_solver_core",
-   "family": "poly"
+   "family": "poly",
+   "cpu_cap_s": 1.0
   },
   {
    "id": "f0017",
@@ -5419,7 +5436,8 @@
    ],
    "expected": "sat",
    "experiment": "fp_sat_scale",
-   "family": "program"
+   "family": "program",
+   "cpu_cap_s": 2.963
   },
   {
    "id": "f0018",
@@ -6128,7 +6146,8 @@
    ],
    "expected": "sat",
    "experiment": "fp_sat_scale",
-   "family": "poly"
+   "family": "poly",
+   "cpu_cap_s": 1.847
   },
   {
    "id": "f0019",
@@ -6268,7 +6287,8 @@
    ],
    "expected": "unsat",
    "experiment": "staged_solver_core",
-   "family": "unsat"
+   "family": "unsat",
+   "cpu_cap_s": 1.0
   },
   {
    "id": "f0020",
@@ -6880,7 +6900,8 @@
    ],
    "expected": "sat",
    "experiment": "fp_sat_scale",
-   "family": "chain"
+   "family": "chain",
+   "cpu_cap_s": 6.494
   },
   {
    "id": "f0021",
@@ -7654,7 +7675,8 @@
    ],
    "expected": "sat",
    "experiment": "fp_sat_scale",
-   "family": "poly"
+   "family": "poly",
+   "cpu_cap_s": 1.849
   },
   {
    "id": "f0022",
@@ -8603,7 +8625,8 @@
    ],
    "expected": "sat",
    "experiment": "fp_sat_scale",
-   "family": "chain"
+   "family": "chain",
+   "cpu_cap_s": 13.348
   },
   {
    "id": "f0023",
@@ -9003,7 +9026,8 @@
    ],
    "expected": "sat",
    "experiment": "fp_sat_scale",
-   "family": "program"
+   "family": "program",
+   "cpu_cap_s": 2.025
   },
   {
    "id": "f0024",
@@ -9254,7 +9278,8 @@
    ],
    "expected": "sat",
    "experiment": "staged_solver_core",
-   "family": "chain"
+   "family": "chain",
+   "cpu_cap_s": 1.328
   },
   {
    "id": "f0025",
@@ -9531,7 +9556,8 @@
    ],
    "expected": "sat",
    "experiment": "fp_sat_scale",
-   "family": "program"
+   "family": "program",
+   "cpu_cap_s": 1.436
   },
   {
    "id": "f0026",
@@ -9818,7 +9844,8 @@
    ],
    "expected": "unsat",
    "experiment": "fp_sat_scale",
-   "family": "unsat"
+   "family": "unsat",
+   "cpu_cap_s": 1.0
   },
   {
    "id": "f0027",
@@ -9986,7 +10013,8 @@
    ],
    "expected": "sat",
    "experiment": "staged_solver_core",
-   "family": "poly"
+   "family": "poly",
+   "cpu_cap_s": 1.0
   },
   {
    "id": "f0028",
@@ -10188,7 +10216,8 @@
    ],
    "expected": "sat",
    "experiment": "staged_solver_core",
-   "family": "program"
+   "family": "program",
+   "cpu_cap_s": 1.0
   },
   {
    "id": "f0029",
@@ -10690,7 +10719,8 @@
    ],
    "expected": "sat",
    "experiment": "staged_solver_core",
-   "family": "poly"
+   "family": "poly",
+   "cpu_cap_s": 1.0
   },
   {
    "id": "f0030",
@@ -11823,7 +11853,8 @@
    ],
    "expected": "sat",
    "experiment": "fp_sat_scale",
-   "family": "poly"
+   "family": "poly",
+   "cpu_cap_s": 3.646
   },
   {
    "id": "f0031",
@@ -12552,7 +12583,8 @@
    ],
    "expected": "sat",
    "experiment": "fp_sat_scale",
-   "family": "poly"
+   "family": "poly",
+   "cpu_cap_s": 1.092
   },
   {
    "id": "f0032",
@@ -12803,7 +12835,8 @@
    ],
    "expected": "sat",
    "experiment": "staged_solver_core",
-   "family": "chain"
+   "family": "chain",
+   "cpu_cap_s": 1.279
   },
   {
    "id": "f0033",
@@ -13209,7 +13242,8 @@
    ],
    "expected": "sat",
    "experiment": "fp_sat_scale",
-   "family": "program"
+   "family": "program",
+   "cpu_cap_s": 2.927
   },
   {
    "id": "f0034",
@@ -14001,7 +14035,8 @@
    ],
    "expected": "sat",
    "experiment": "fp_sat_scale",
-   "family": "poly"
+   "family": "poly",
+   "cpu_cap_s": 3.64
   },
   {
    "id": "f0035",
@@ -14069,7 +14104,8 @@
    ],
    "expected": "sat",
    "experiment": "staged_solver_core",
-   "family": "window"
+   "family": "window",
+   "cpu_cap_s": 1.0
   },
   {
    "id": "f0036",
@@ -14271,7 +14307,8 @@
    ],
    "expected": "sat",
    "experiment": "staged_solver_core",
-   "family": "program"
+   "family": "program",
+   "cpu_cap_s": 1.0
   },
   {
    "id": "f0037",
@@ -15232,7 +15269,8 @@
    ],
    "expected": "sat",
    "experiment": "fp_sat_scale",
-   "family": "chain"
+   "family": "chain",
+   "cpu_cap_s": 13.411
   },
   {
    "id": "f0038",
@@ -15862,7 +15900,8 @@
    ],
    "expected": "sat",
    "experiment": "fp_sat_scale",
-   "family": "chain"
+   "family": "chain",
+   "cpu_cap_s": 6.808
   },
   {
    "id": "f0039",
@@ -16130,7 +16169,8 @@
    ],
    "expected": "sat",
    "experiment": "staged_solver_core",
-   "family": "chain"
+   "family": "chain",
+   "cpu_cap_s": 1.558
   },
   {
    "id": "f0040",
@@ -16171,7 +16211,8 @@
    ],
    "expected": "unsat",
    "experiment": "staged_solver_core",
-   "family": "unsat"
+   "family": "unsat",
+   "cpu_cap_s": 1.0
   },
   {
    "id": "f0041",
@@ -16573,7 +16614,8 @@
    ],
    "expected": "sat",
    "experiment": "fp_sat_scale",
-   "family": "program"
+   "family": "program",
+   "cpu_cap_s": 2.442
   },
   {
    "id": "f0042",
@@ -16816,7 +16858,8 @@
    ],
    "expected": "sat",
    "experiment": "staged_solver_core",
-   "family": "poly"
+   "family": "poly",
+   "cpu_cap_s": 1.0
   },
   {
    "id": "f0043",
@@ -16981,7 +17024,8 @@
    ],
    "expected": "sat",
    "experiment": "staged_solver_core",
-   "family": "program"
+   "family": "program",
+   "cpu_cap_s": 1.0
   },
   {
    "id": "f0044",
@@ -17942,7 +17986,8 @@
    ],
    "expected": "sat",
    "experiment": "fp_sat_scale",
-   "family": "chain"
+   "family": "chain",
+   "cpu_cap_s": 13.468
   },
   {
    "id": "f0045",
@@ -18233,7 +18278,8 @@
    ],
    "expected": "sat",
    "experiment": "staged_solver_core",
-   "family": "poly"
+   "family": "poly",
+   "cpu_cap_s": 1.0
   },
   {
    "id": "f0046",
@@ -18292,7 +18338,8 @@
    ],
    "expected": "sat",
    "experiment": "staged_solver_core",
-   "family": "window"
+   "family": "window",
+   "cpu_cap_s": 1.0
   },
   {
    "id": "f0047",
@@ -18434,7 +18481,8 @@
    ],
    "expected": "sat",
    "experiment": "staged_solver_core",
-   "family": "program"
+   "family": "program",
+   "cpu_cap_s": 1.0
   },
   {
    "id": "f0048",
@@ -19389,7 +19437,8 @@
    ],
    "expected": "sat",
    "experiment": "fp_sat_scale",
-   "family": "chain"
+   "family": "chain",
+   "cpu_cap_s": 13.379
   },
   {
    "id": "f0049",
@@ -19591,7 +19640,8 @@
    ],
    "expected": "sat",
    "experiment": "staged_solver_core",
-   "family": "poly"
+   "family": "poly",
+   "cpu_cap_s": 1.0
   },
   {
    "id": "f0050",
@@ -19980,7 +20030,8 @@
    ],
    "expected": "unsat",
    "experiment": "fp_sat_scale",
-   "family": "unsat"
+   "family": "unsat",
+   "cpu_cap_s": 1.114
   },
   {
    "id": "f0051",
@@ -20039,7 +20090,8 @@
    ],
    "expected": "sat",
    "experiment": "staged_solver_core",
-   "family": "window"
+   "family": "window",
+   "cpu_cap_s": 1.0
   },
   {
    "id": "f0052",
@@ -20098,7 +20150,8 @@
    ],
    "expected": "sat",
    "experiment": "staged_solver_core",
-   "family": "window"
+   "family": "window",
+   "cpu_cap_s": 1.0
   },
   {
    "id": "f0053",
@@ -20377,7 +20430,8 @@
    ],
    "expected": "sat",
    "experiment": "staged_solver_core",
-   "family": "poly"
+   "family": "poly",
+   "cpu_cap_s": 1.0
   },
   {
    "id": "f0054",
@@ -20555,7 +20609,8 @@
    ],
    "expected": "sat",
    "experiment": "staged_solver_core",
-   "family": "poly"
+   "family": "poly",
+   "cpu_cap_s": 1.0
   },
   {
    "id": "f0055",
@@ -20710,7 +20765,8 @@
    ],
    "expected": "sat",
    "experiment": "staged_solver_core",
-   "family": "chain"
+   "family": "chain",
+   "cpu_cap_s": 1.0
   },
   {
    "id": "f0056",
@@ -21351,7 +21407,8 @@
    ],
    "expected": "sat",
    "experiment": "fp_sat_scale",
-   "family": "poly"
+   "family": "poly",
+   "cpu_cap_s": 1.695
   },
   {
    "id": "f0057",
@@ -22060,7 +22117,8 @@
    ],
    "expected": "sat",
    "experiment": "fp_sat_scale",
-   "family": "poly"
+   "family": "poly",
+   "cpu_cap_s": 1.717
   },
   {
    "id": "f0058",
@@ -22284,7 +22342,8 @@
    ],
    "expected": "unsat",
    "experiment": "staged_solver_core",
-   "family": "unsat"
+   "family": "unsat",
+   "cpu_cap_s": 1.0
   },
   {
    "id": "f0059",
@@ -22364,7 +22423,8 @@
    ],
    "expected": "sat",
    "experiment": "staged_solver_core",
-   "family": "window"
+   "family": "window",
+   "cpu_cap_s": 1.0
   },
   {
    "id": "f0060",
@@ -23244,7 +23304,8 @@
    ],
    "expected": "sat",
    "experiment": "fp_sat_scale",
-   "family": "poly"
+   "family": "poly",
+   "cpu_cap_s": 4.53
   },
   {
    "id": "f0061",
@@ -23361,7 +23422,8 @@
    ],
    "expected": "unsat",
    "experiment": "fp_sat_scale",
-   "family": "unsat"
+   "family": "unsat",
+   "cpu_cap_s": 1.0
   },
   {
    "id": "f0062",
@@ -23693,7 +23755,8 @@
    ],
    "expected": "unsat",
    "experiment": "fp_sat_scale",
-   "family": "unsat"
+   "family": "unsat",
+   "cpu_cap_s": 1.0
   },
   {
    "id": "f0063",
@@ -23752,7 +23815,8 @@
    ],
    "expected": "sat",
    "experiment": "staged_solver_core",
-   "family": "window"
+   "family": "window",
+   "cpu_cap_s": 1.0
   },
   {
    "id": "f0064",
@@ -23907,7 +23971,8 @@
    ],
    "expected": "sat",
    "experiment": "staged_solver_core",
-   "family": "chain"
+   "family": "chain",
+   "cpu_cap_s": 1.0
   },
   {
    "id": "f0065",
@@ -24074,7 +24139,8 @@
    ],
    "expected": "unsat",
    "experiment": "staged_solver_core",
-   "family": "unsat"
+   "family": "unsat",
+   "cpu_cap_s": 1.0
   },
   {
    "id": "f0066",
@@ -24794,7 +24860,8 @@
    ],
    "expected": "sat",
    "experiment": "fp_sat_scale",
-   "family": "chain"
+   "family": "chain",
+   "cpu_cap_s": 8.649
   },
   {
    "id": "f0067",
@@ -25169,7 +25236,8 @@
    ],
    "expected": "sat",
    "experiment": "staged_solver_core",
-   "family": "chain"
+   "family": "chain",
+   "cpu_cap_s": 2.354
   },
   {
    "id": "f0068",
@@ -26206,7 +26274,8 @@
    ],
    "expected": "sat",
    "experiment": "fp_sat_scale",
-   "family": "poly"
+   "family": "poly",
+   "cpu_cap_s": 1.102
   },
   {
    "id": "f0069",
@@ -26405,7 +26474,8 @@
    ],
    "expected": "sat",
    "experiment": "staged_solver_core",
-   "family": "poly"
+   "family": "poly",
+   "cpu_cap_s": 1.0
   },
   {
    "id": "f0070",
@@ -26629,7 +26699,8 @@
    ],
    "expected": "unsat",
    "experiment": "fp_sat_scale",
-   "family": "unsat"
+   "family": "unsat",
+   "cpu_cap_s": 1.0
   },
   {
    "id": "f0071",
@@ -26759,7 +26830,8 @@
    ],
    "expected": "sat",
    "experiment": "staged_solver_core",
-   "family": "program"
+   "family": "program",
+   "cpu_cap_s": 1.0
   },
   {
    "id": "f0072",
@@ -26832,7 +26904,8 @@
    ],
    "expected": "sat",
    "experiment": "staged_solver_core",
-   "family": "window"
+   "family": "window",
+   "cpu_cap_s": 1.0
   },
   {
    "id": "f0073",
@@ -27097,7 +27170,8 @@
    ],
    "expected": "sat",
    "experiment": "fp_sat_scale",
-   "family": "program"
+   "family": "program",
+   "cpu_cap_s": 1.908
   },
   {
    "id": "f0074",
@@ -27280,7 +27354,8 @@
    ],
    "expected": "sat",
    "experiment": "staged_solver_core",
-   "family": "poly"
+   "family": "poly",
+   "cpu_cap_s": 1.0
   },
   {
    "id": "f0075",
@@ -27321,7 +27396,8 @@
    ],
    "expected": "unsat",
    "experiment": "staged_solver_core",
-   "family": "unsat"
+   "family": "unsat",
+   "cpu_cap_s": 1.0
   },
   {
    "id": "f0076",
@@ -27634,7 +27710,8 @@
    ],
    "expected": "sat",
    "experiment": "staged_solver_core",
-   "family": "poly"
+   "family": "poly",
+   "cpu_cap_s": 1.0
   },
   {
    "id": "f0077",
@@ -27865,7 +27942,8 @@
    ],
    "expected": "sat",
    "experiment": "fp_sat_scale",
-   "family": "program"
+   "family": "program",
+   "cpu_cap_s": 1.0
   },
   {
    "id": "f0078",
@@ -28114,7 +28192,8 @@
    ],
    "expected": "sat",
    "experiment": "staged_solver_core",
-   "family": "poly"
+   "family": "poly",
+   "cpu_cap_s": 1.0
   },
   {
    "id": "f0079",
@@ -28846,7 +28925,8 @@
    ],
    "expected": "sat",
    "experiment": "fp_sat_scale",
-   "family": "chain"
+   "family": "chain",
+   "cpu_cap_s": 8.334
   },
   {
    "id": "f0080",
@@ -29424,7 +29504,8 @@
    ],
    "expected": "sat",
    "experiment": "fp_sat_scale",
-   "family": "chain"
+   "family": "chain",
+   "cpu_cap_s": 3.947
   },
   {
    "id": "f0081",
@@ -29982,7 +30063,8 @@
    ],
    "expected": "sat",
    "experiment": "fp_sat_scale",
-   "family": "poly"
+   "family": "poly",
+   "cpu_cap_s": 1.0
   },
   {
    "id": "f0082",
@@ -30023,7 +30105,8 @@
    ],
    "expected": "unsat",
    "experiment": "staged_solver_core",
-   "family": "unsat"
+   "family": "unsat",
+   "cpu_cap_s": 1.0
   },
   {
    "id": "f0083",
@@ -30392,7 +30475,8 @@
    ],
    "expected": "sat",
    "experiment": "staged_solver_core",
-   "family": "chain"
+   "family": "chain",
+   "cpu_cap_s": 2.399
   },
   {
    "id": "f0084",
@@ -30642,7 +30726,8 @@
    ],
    "expected": "sat",
    "experiment": "staged_solver_core",
-   "family": "chain"
+   "family": "chain",
+   "cpu_cap_s": 1.55
   },
   {
    "id": "f0085",
@@ -30710,7 +30795,8 @@
    ],
    "expected": "sat",
    "experiment": "staged_solver_core",
-   "family": "window"
+   "family": "window",
+   "cpu_cap_s": 1.0
   },
   {
    "id": "f0086",
@@ -30840,7 +30926,8 @@
    ],
    "expected": "sat",
    "experiment": "staged_solver_core",
-   "family": "program"
+   "family": "program",
+   "cpu_cap_s": 1.0
   },
   {
    "id": "f0087",
@@ -31116,7 +31203,8 @@
    ],
    "expected": "sat",
    "experiment": "fp_sat_scale",
-   "family": "program"
+   "family": "program",
+   "cpu_cap_s": 1.355
   },
   {
    "id": "f0088",
@@ -31189,7 +31277,8 @@
    ],
    "expected": "sat",
    "experiment": "staged_solver_core",
-   "family": "window"
+   "family": "window",
+   "cpu_cap_s": 1.0
   },
   {
    "id": "f0089",
@@ -32061,7 +32150,8 @@
    ],
    "expected": "sat",
    "experiment": "fp_sat_scale",
-   "family": "poly"
+   "family": "poly",
+   "cpu_cap_s": 1.775
   },
   {
    "id": "f0090",
@@ -32253,7 +32343,8 @@
    ],
    "expected": "unsat",
    "experiment": "staged_solver_core",
-   "family": "unsat"
+   "family": "unsat",
+   "cpu_cap_s": 1.0
   },
   {
    "id": "f0091",
@@ -32312,7 +32403,8 @@
    ],
    "expected": "sat",
    "experiment": "staged_solver_core",
-   "family": "window"
+   "family": "window",
+   "cpu_cap_s": 1.0
   },
   {
    "id": "f0092",
@@ -33043,7 +33135,8 @@
    ],
    "expected": "sat",
    "experiment": "fp_sat_scale",
-   "family": "poly"
+   "family": "poly",
+   "cpu_cap_s": 1.847
   },
   {
    "id": "f0093",
@@ -33273,7 +33366,8 @@
    ],
    "expected": "sat",
    "experiment": "fp_sat_scale",
-   "family": "program"
+   "family": "program",
+   "cpu_cap_s": 1.0
   },
   {
    "id": "f0094",
@@ -34282,7 +34376,8 @@
    ],
    "expected": "sat",
    "experiment": "fp_sat_scale",
-   "family": "poly"
+   "family": "poly",
+   "cpu_cap_s": 2.462
   },
   {
    "id": "f0095",
@@ -34731,7 +34826,8 @@
    ],
    "expected": "unsat",
    "experiment": "fp_sat_scale",
-   "family": "unsat"
+   "family": "unsat",
+   "cpu_cap_s": 1.122
   },
   {
    "id": "f0096",
@@ -34960,7 +35056,8 @@
    ],
    "expected": "sat",
    "experiment": "fp_sat_scale",
-   "family": "program"
+   "family": "program",
+   "cpu_cap_s": 1.0
   },
   {
    "id": "f0097",
@@ -35231,7 +35328,8 @@
    ],
    "expected": "sat",
    "experiment": "staged_solver_core",
-   "family": "poly"
+   "family": "poly",
+   "cpu_cap_s": 1.0
   },
   {
    "id": "f0098",
@@ -35396,7 +35494,8 @@
    ],
    "expected": "sat",
    "experiment": "staged_solver_core",
-   "family": "poly"
+   "family": "poly",
+   "cpu_cap_s": 1.0
   },
   {
    "id": "f0099",
@@ -36351,7 +36450,8 @@
    ],
    "expected": "sat",
    "experiment": "fp_sat_scale",
-   "family": "chain"
+   "family": "chain",
+   "cpu_cap_s": 13.326
   },
   {
    "id": "f0100",
@@ -37424,7 +37524,8 @@
    ],
    "expected": "sat",
    "experiment": "fp_sat_scale",
-   "family": "poly"
+   "family": "poly",
+   "cpu_cap_s": 3.611
   },
   {
    "id": "f0101",
@@ -37618,7 +37719,8 @@
    ],
    "expected": "unsat",
    "experiment": "staged_solver_core",
-   "family": "unsat"
+   "family": "unsat",
+   "cpu_cap_s": 1.0
   },
   {
    "id": "f0102",
@@ -38026,7 +38128,8 @@
    ],
    "expected": "sat",
    "experiment": "staged_solver_core",
-   "family": "poly"
+   "family": "poly",
+   "cpu_cap_s": 1.499
   },
   {
    "id": "f0103",
@@ -38431,7 +38534,8 @@
    ],
    "expected": "unsat",
    "experiment": "fp_sat_scale",
-   "family": "unsat"
+   "family": "unsat",
+   "cpu_cap_s": 1.174
   },
   {
    "id": "f0104",
@@ -38558,7 +38662,8 @@
    ],
    "expected": "unsat",
    "experiment": "staged_solver_core",
-   "family": "unsat"
+   "family": "unsat",
+   "cpu_cap_s": 1.0
   },
   {
    "id": "f0105",
@@ -39007,7 +39112,8 @@
    ],
    "expected": "sat",
    "experiment": "staged_solver_core",
-   "family": "chain"
+   "family": "chain",
+   "cpu_cap_s": 3.68
   },
   {
    "id": "f0106",
@@ -39149,7 +39255,8 @@
    ],
    "expected": "sat",
    "experiment": "staged_solver_core",
-   "family": "program"
+   "family": "program",
+   "cpu_cap_s": 1.0
   },
   {
    "id": "f0107",
@@ -39898,7 +40005,8 @@
    ],
    "expected": "sat",
    "experiment": "fp_sat_scale",
-   "family": "poly"
+   "family": "poly",
+   "cpu_cap_s": 1.724
   },
   {
    "id": "f0108",
@@ -39971,7 +40079,8 @@
    ],
    "expected": "sat",
    "experiment": "staged_solver_core",
-   "family": "window"
+   "family": "window",
+   "cpu_cap_s": 1.0
   },
   {
    "id": "f0109",
@@ -40115,7 +40224,8 @@
    ],
    "expected": "sat",
    "experiment": "staged_solver_core",
-   "family": "poly"
+   "family": "poly",
+   "cpu_cap_s": 1.0
   },
   {
    "id": "f0110",
@@ -40545,7 +40655,8 @@
    ],
    "expected": "sat",
    "experiment": "staged_solver_core",
-   "family": "poly"
+   "family": "poly",
+   "cpu_cap_s": 1.224
   },
   {
    "id": "f0111",
@@ -40701,7 +40812,8 @@
    ],
    "expected": "unsat",
    "experiment": "staged_solver_core",
-   "family": "unsat"
+   "family": "unsat",
+   "cpu_cap_s": 1.0
   },
   {
    "id": "f0112",
@@ -41055,7 +41167,8 @@
    ],
    "expected": "sat",
    "experiment": "staged_solver_core",
-   "family": "poly"
+   "family": "poly",
+   "cpu_cap_s": 1.0
   },
   {
    "id": "f0113",
@@ -41135,7 +41248,8 @@
    ],
    "expected": "sat",
    "experiment": "staged_solver_core",
-   "family": "window"
+   "family": "window",
+   "cpu_cap_s": 1.0
   },
   {
    "id": "f0114",
@@ -42146,7 +42260,8 @@
    ],
    "expected": "sat",
    "experiment": "fp_sat_scale",
-   "family": "poly"
+   "family": "poly",
+   "cpu_cap_s": 3.549
   },
   {
    "id": "f0115",
@@ -42422,7 +42537,8 @@
    ],
    "expected": "unsat",
    "experiment": "fp_sat_scale",
-   "family": "unsat"
+   "family": "unsat",
+   "cpu_cap_s": 1.0
   },
   {
    "id": "f0116",
@@ -42543,7 +42659,8 @@
    ],
    "expected": "unsat",
    "experiment": "staged_solver_core",
-   "family": "unsat"
+   "family": "unsat",
+   "cpu_cap_s": 1.0
   },
   {
    "id": "f0117",
@@ -43016,7 +43133,8 @@
    ],
    "expected": "sat",
    "experiment": "staged_solver_core",
-   "family": "chain"
+   "family": "chain",
+   "cpu_cap_s": 3.787
   },
   {
    "id": "f0118",
@@ -43164,7 +43282,8 @@
    ],
    "expected": "unsat",
    "experiment": "staged_solver_core",
-   "family": "unsat"
+   "family": "unsat",
+   "cpu_cap_s": 1.0
   },
   {
    "id": "f0119",
@@ -43523,7 +43642,8 @@
    ],
    "expected": "sat",
    "experiment": "staged_solver_core",
-   "family": "poly"
+   "family": "poly",
+   "cpu_cap_s": 1.24
   },
   {
    "id": "f0120",
@@ -43596,7 +43716,8 @@
    ],
    "expected": "sat",
    "experiment": "staged_solver_core",
-   "family": "window"
+   "family": "window",
+   "cpu_cap_s": 1.0
   },
   {
    "id": "f0121",
@@ -43704,7 +43825,8 @@
    ],
    "expected": "unsat",
    "experiment": "staged_solver_core",
-   "family": "unsat"
+   "family": "unsat",
+   "cpu_cap_s": 1.0
   },
   {
    "id": "f0122",
@@ -43836,7 +43958,8 @@
    ],
    "expected": "sat",
    "experiment": "staged_solver_core",
-   "family": "program"
+   "family": "program",
+   "cpu_cap_s": 1.0
   },
   {
    "id": "f0123",
@@ -43977,7 +44100,8 @@
    ],
    "expected": "sat",
    "experiment": "staged_solver_core",
-   "family": "program"
+   "family": "program",
+   "cpu_cap_s": 1.0
   },
   {
    "id": "f0124",
@@ -44709,7 +44833,8 @@
    ],
    "expected": "sat",
    "experiment": "fp_sat_scale",
-   "family": "poly"
+   "family": "poly",
+   "cpu_cap_s": 1.531
   },
   {
    "id": "f0125",
@@ -45305,7 +45430,8 @@
    ],
    "expected": "sat",
    "experiment": "fp_sat_scale",
-   "family": "chain"
+   "family": "chain",
+   "cpu_cap_s": 3.996
   },
   {
    "id": "f0126",
@@ -45476,7 +45602,8 @@
    ],
    "expected": "sat",
    "experiment": "staged_solver_core",
-   "family": "poly"
+   "family": "poly",
+   "cpu_cap_s": 1.0
   },
   {
    "id": "f0127",
@@ -45678,7 +45805,8 @@
    ],
    "expected": "sat",
    "experiment": "staged_solver_core",
-   "family": "program"
+   "family": "program",
+   "cpu_cap_s": 1.0
   },
   {
    "id": "f0128",
@@ -45982,7 +46110,8 @@
    ],
    "expected": "sat",
    "experiment": "staged_solver_core",
-   "family": "chain"
+   "family": "chain",
+   "cpu_cap_s": 1.2
   },
   {
    "id": "f0129",
@@ -46239,7 +46368,8 @@
    ],
    "expected": "sat",
    "experiment": "staged_solver_core",
-   "family": "chain"
+   "family": "chain",
+   "cpu_cap_s": 1.274
   },
   {
    "id": "f0130",
@@ -46669,7 +46799,8 @@
    ],
    "expected": "sat",
    "experiment": "staged_solver_core",
-   "family": "poly"
+   "family": "poly",
+   "cpu_cap_s": 1.0
   },
   {
    "id": "f0131",
@@ -47312,7 +47443,8 @@
    ],
    "expected": "sat",
    "experiment": "fp_sat_scale",
-   "family": "poly"
+   "family": "poly",
+   "cpu_cap_s": 1.779
   },
   {
    "id": "f0132",
@@ -47702,7 +47834,8 @@
    ],
    "expected": "sat",
    "experiment": "fp_sat_scale",
-   "family": "program"
+   "family": "program",
+   "cpu_cap_s": 3.077
   },
   {
    "id": "f0133",
@@ -47816,7 +47949,8 @@
    ],
    "expected": "unsat",
    "experiment": "fp_sat_scale",
-   "family": "unsat"
+   "family": "unsat",
+   "cpu_cap_s": 1.0
   },
   {
    "id": "f0134",
@@ -47946,7 +48080,8 @@
    ],
    "expected": "sat",
    "experiment": "staged_solver_core",
-   "family": "program"
+   "family": "program",
+   "cpu_cap_s": 1.0
   },
   {
    "id": "f0135",
@@ -48243,7 +48378,8 @@
    ],
    "expected": "sat",
    "experiment": "staged_solver_core",
-   "family": "poly"
+   "family": "poly",
+   "cpu_cap_s": 1.0
   },
   {
    "id": "f0136",
@@ -48544,7 +48680,8 @@
    ],
    "expected": "sat",
    "experiment": "staged_solver_core",
-   "family": "poly"
+   "family": "poly",
+   "cpu_cap_s": 1.0
   },
   {
    "id": "f0137",
@@ -48929,7 +49066,8 @@
    ],
    "expected": "sat",
    "experiment": "staged_solver_core",
-   "family": "poly"
+   "family": "poly",
+   "cpu_cap_s": 1.0
   },
   {
    "id": "f0138",
@@ -49054,7 +49192,8 @@
    ],
    "expected": "unsat",
    "experiment": "staged_solver_core",
-   "family": "unsat"
+   "family": "unsat",
+   "cpu_cap_s": 1.0
   },
   {
    "id": "f0139",
@@ -49370,7 +49509,8 @@
    ],
    "expected": "sat",
    "experiment": "staged_solver_core",
-   "family": "poly"
+   "family": "poly",
+   "cpu_cap_s": 1.0
   },
   {
    "id": "f0140",
@@ -49502,7 +49642,8 @@
    ],
    "expected": "sat",
    "experiment": "staged_solver_core",
-   "family": "program"
+   "family": "program",
+   "cpu_cap_s": 1.0
   },
   {
    "id": "f0141",
@@ -49733,7 +49874,8 @@
    ],
    "expected": "unsat",
    "experiment": "staged_solver_core",
-   "family": "unsat"
+   "family": "unsat",
+   "cpu_cap_s": 1.0
   },
   {
    "id": "f0142",
@@ -50447,7 +50589,8 @@
    ],
    "expected": "sat",
    "experiment": "fp_sat_scale",
-   "family": "chain"
+   "family": "chain",
+   "cpu_cap_s": 8.249
   },
   {
    "id": "f0143",
@@ -51137,7 +51280,8 @@
    ],
    "expected": "sat",
    "experiment": "fp_sat_scale",
-   "family": "chain"
+   "family": "chain",
+   "cpu_cap_s": 8.219
   },
   {
    "id": "f0144",
@@ -51947,7 +52091,8 @@
    ],
    "expected": "sat",
    "experiment": "fp_sat_scale",
-   "family": "poly"
+   "family": "poly",
+   "cpu_cap_s": 1.523
   },
   {
    "id": "f0145",
@@ -52079,7 +52224,8 @@
    ],
    "expected": "sat",
    "experiment": "staged_solver_core",
-   "family": "program"
+   "family": "program",
+   "cpu_cap_s": 1.0
   },
   {
    "id": "f0146",
@@ -52370,7 +52516,8 @@
    ],
    "expected": "sat",
    "experiment": "staged_solver_core",
-   "family": "poly"
+   "family": "poly",
+   "cpu_cap_s": 1.0
   },
   {
    "id": "f0147",
@@ -52940,7 +53087,8 @@
    ],
    "expected": "sat",
    "experiment": "fp_sat_scale",
-   "family": "chain"
+   "family": "chain",
+   "cpu_cap_s": 6.552
   },
   {
    "id": "f0148",
@@ -53225,7 +53373,8 @@
    ],
    "expected": "sat",
    "experiment": "staged_solver_core",
-   "family": "poly"
+   "family": "poly",
+   "cpu_cap_s": 1.0
   },
   {
    "id": "f0149",
@@ -53470,7 +53619,8 @@
    ],
    "expected": "sat",
    "experiment": "staged_solver_core",
-   "family": "chain"
+   "family": "chain",
+   "cpu_cap_s": 1.284
   },
   {
    "id": "f0150",
@@ -53672,7 +53822,8 @@
    ],
    "expected": "sat",
    "experiment": "staged_solver_core",
-   "family": "program"
+   "family": "program",
+   "cpu_cap_s": 1.0
   },
   {
    "id": "f0151",
@@ -54084,7 +54235,8 @@
    ],
    "expected": "unsat",
    "experiment": "fp_sat_scale",
-   "family": "unsat"
+   "family": "unsat",
+   "cpu_cap_s": 1.32
   },
   {
    "id": "f0152",
@@ -54680,7 +54832,8 @@
    ],
    "expected": "sat",
    "experiment": "fp_sat_scale",
-   "family": "chain"
+   "family": "chain",
+   "cpu_cap_s": 3.964
   },
   {
    "id": "f0153",
@@ -55974,7 +56127,8 @@
    ],
    "expected": "sat",
    "experiment": "fp_sat_scale",
-   "family": "poly"
+   "family": "poly",
+   "cpu_cap_s": 3.84
   },
   {
    "id": "f0154",
@@ -56317,7 +56471,8 @@
    ],
    "expected": "sat",
    "experiment": "staged_solver_core",
-   "family": "poly"
+   "family": "poly",
+   "cpu_cap_s": 1.138
   },
   {
    "id": "f0155",
@@ -56494,7 +56649,8 @@
    ],
    "expected": "unsat",
    "experiment": "fp_sat_scale",
-   "family": "unsat"
+   "family": "unsat",
+   "cpu_cap_s": 1.0
   },
   {
    "id": "f0156",
@@ -56717,7 +56873,8 @@
    ],
    "expected": "sat",
    "experiment": "staged_solver_core",
-   "family": "poly"
+   "family": "poly",
+   "cpu_cap_s": 1.0
   },
   {
    "id": "f0157",
@@ -57086,7 +57243,8 @@
    ],
    "expected": "sat",
    "experiment": "staged_solver_core",
-   "family": "chain"
+   "family": "chain",
+   "cpu_cap_s": 2.388
   },
   {
    "id": "f0158",
@@ -57127,7 +57285,8 @@
    ],
    "expected": "unsat",
    "experiment": "staged_solver_core",
-   "family": "unsat"
+   "family": "unsat",
+   "cpu_cap_s": 1.0
   },
   {
    "id": "f0159",
@@ -57268,7 +57427,8 @@
    ],
    "expected": "sat",
    "experiment": "staged_solver_core",
-   "family": "program"
+   "family": "program",
+   "cpu_cap_s": 1.0
   },
   {
    "id": "f0160",
@@ -58211,7 +58371,8 @@
    ],
    "expected": "sat",
    "experiment": "fp_sat_scale",
-   "family": "chain"
+   "family": "chain",
+   "cpu_cap_s": 13.517
   },
   {
    "id": "f0161",
@@ -58470,7 +58631,8 @@
    ],
    "expected": "unsat",
    "experiment": "fp_sat_scale",
-   "family": "unsat"
+   "family": "unsat",
+   "cpu_cap_s": 1.383
   },
   {
    "id": "f0162",
@@ -59073,7 +59235,8 @@
    ],
    "expected": "sat",
    "experiment": "fp_sat_scale",
-   "family": "chain"
+   "family": "chain",
+   "cpu_cap_s": 5.863
   },
   {
    "id": "f0163",
@@ -59293,7 +59456,8 @@
    ],
    "expected": "sat",
    "experiment": "staged_solver_core",
-   "family": "poly"
+   "family": "poly",
+   "cpu_cap_s": 1.0
   },
   {
    "id": "f0164",
@@ -59575,7 +59739,8 @@
    ],
    "expected": "sat",
    "experiment": "staged_solver_core",
-   "family": "poly"
+   "family": "poly",
+   "cpu_cap_s": 1.0
   },
   {
    "id": "f0165",
@@ -60506,7 +60671,8 @@
    ],
    "expected": "sat",
    "experiment": "fp_sat_scale",
-   "family": "chain"
+   "family": "chain",
+   "cpu_cap_s": 13.346
   },
   {
    "id": "f0166",
@@ -60670,7 +60836,8 @@
    ],
    "expected": "sat",
    "experiment": "staged_solver_core",
-   "family": "program"
+   "family": "program",
+   "cpu_cap_s": 1.0
   },
   {
    "id": "f0167",
@@ -60861,7 +61028,8 @@
    ],
    "expected": "sat",
    "experiment": "staged_solver_core",
-   "family": "chain"
+   "family": "chain",
+   "cpu_cap_s": 1.0
   },
   {
    "id": "f0168",
@@ -61090,7 +61258,8 @@
    ],
    "expected": "sat",
    "experiment": "staged_solver_core",
-   "family": "poly"
+   "family": "poly",
+   "cpu_cap_s": 1.0
   },
   {
    "id": "f0169",
@@ -61149,7 +61318,8 @@
    ],
    "expected": "sat",
    "experiment": "staged_solver_core",
-   "family": "window"
+   "family": "window",
+   "cpu_cap_s": 1.0
   },
   {
    "id": "f0170",
@@ -61313,7 +61483,8 @@
    ],
    "expected": "sat",
    "experiment": "staged_solver_core",
-   "family": "program"
+   "family": "program",
+   "cpu_cap_s": 1.0
   },
   {
    "id": "f0171",
@@ -61786,7 +61957,8 @@
    ],
    "expected": "sat",
    "experiment": "staged_solver_core",
-   "family": "chain"
+   "family": "chain",
+   "cpu_cap_s": 3.787
   },
   {
    "id": "f0172",
@@ -61854,7 +62026,8 @@
    ],
    "expected": "sat",
    "experiment": "staged_solver_core",
-   "family": "window"
+   "family": "window",
+   "cpu_cap_s": 1.0
   },
   {
    "id": "f0173",
@@ -62712,7 +62885,8 @@
    ],
    "expected": "sat",
    "experiment": "fp_sat_scale",
-   "family": "poly"
+   "family": "poly",
+   "cpu_cap_s": 1.546
   },
   {
    "id": "f0174",
@@ -62771,7 +62945,8 @@
    ],
    "expected": "sat",
    "experiment": "staged_solver_core",
-   "family": "window"
+   "family": "window",
+   "cpu_cap_s": 1.0
   },
   {
    "id": "f0175",
@@ -63058,7 +63233,8 @@
    ],
    "expected": "sat",
    "experiment": "staged_solver_core",
-   "family": "poly"
+   "family": "poly",
+   "cpu_cap_s": 1.0
   },
   {
    "id": "f0176",
@@ -63754,7 +63930,8 @@
    ],
    "expected": "sat",
    "experiment": "fp_sat_scale",
-   "family": "chain"
+   "family": "chain",
+   "cpu_cap_s": 8.216
   },
   {
    "id": "f0177",
@@ -64193,7 +64370,8 @@
    ],
    "expected": "sat",
    "experiment": "staged_solver_core",
-   "family": "poly"
+   "family": "poly",
+   "cpu_cap_s": 1.002
   },
   {
    "id": "f0178",
@@ -64458,7 +64636,8 @@
    ],
    "expected": "sat",
    "experiment": "fp_sat_scale",
-   "family": "program"
+   "family": "program",
+   "cpu_cap_s": 1.878
   },
   {
    "id": "f0179",
@@ -64652,7 +64831,8 @@
    ],
    "expected": "sat",
    "experiment": "staged_solver_core",
-   "family": "poly"
+   "family": "poly",
+   "cpu_cap_s": 1.0
   },
   {
    "id": "f0180",
@@ -64855,7 +65035,8 @@
    ],
    "expected": "sat",
    "experiment": "staged_solver_core",
-   "family": "chain"
+   "family": "chain",
+   "cpu_cap_s": 1.0
   },
   {
    "id": "f0181",
@@ -65449,7 +65630,8 @@
    ],
    "expected": "sat",
    "experiment": "fp_sat_scale",
-   "family": "chain"
+   "family": "chain",
+   "cpu_cap_s": 6.632
   },
   {
    "id": "f0182",
@@ -65674,7 +65856,8 @@
    ],
    "expected": "unsat",
    "experiment": "staged_solver_core",
-   "family": "unsat"
+   "family": "unsat",
+   "cpu_cap_s": 1.0
   },
   {
    "id": "f0183",
@@ -66016,7 +66199,8 @@
    ],
    "expected": "sat",
    "experiment": "staged_solver_core",
-   "family": "poly"
+   "family": "poly",
+   "cpu_cap_s": 1.0
   },
   {
    "id": "f0184",
@@ -66180,7 +66364,8 @@
    ],
    "expected": "unsat",
    "experiment": "staged_solver_core",
-   "family": "unsat"
+   "family": "unsat",
+   "cpu_cap_s": 1.0
   },
   {
    "id": "f0185",
@@ -66289,7 +66474,8 @@
    ],
    "expected": "unsat",
    "experiment": "staged_solver_core",
-   "family": "unsat"
+   "family": "unsat",
+   "cpu_cap_s": 1.0
   },
   {
    "id": "f0186",
@@ -66575,7 +66761,8 @@
    ],
    "expected": "sat",
    "experiment": "staged_solver_core",
-   "family": "chain"
+   "family": "chain",
+   "cpu_cap_s": 1.19
   },
   {
    "id": "f0187",
@@ -67551,7 +67738,8 @@
    ],
    "expected": "sat",
    "experiment": "fp_sat_scale",
-   "family": "poly"
+   "family": "poly",
+   "cpu_cap_s": 2.767
   },
   {
    "id": "f0188",
@@ -67893,7 +68081,8 @@
    ],
    "expected": "sat",
    "experiment": "staged_solver_core",
-   "family": "poly"
+   "family": "poly",
+   "cpu_cap_s": 1.264
   },
   {
    "id": "f0189",
@@ -67961,7 +68150,8 @@
    ],
    "expected": "sat",
    "experiment": "staged_solver_core",
-   "family": "window"
+   "family": "window",
+   "cpu_cap_s": 1.0
   },
   {
    "id": "f0190",
@@ -68211,7 +68401,8 @@
    ],
    "expected": "sat",
    "experiment": "staged_solver_core",
-   "family": "chain"
+   "family": "chain",
+   "cpu_cap_s": 1.519
   },
   {
    "id": "f0191",
@@ -68354,7 +68545,8 @@
    ],
    "expected": "sat",
    "experiment": "staged_solver_core",
-   "family": "chain"
+   "family": "chain",
+   "cpu_cap_s": 1.0
   },
   {
    "id": "f0192",
@@ -68479,7 +68671,8 @@
    ],
    "expected": "unsat",
    "experiment": "staged_solver_core",
-   "family": "unsat"
+   "family": "unsat",
+   "cpu_cap_s": 1.0
   },
   {
    "id": "f0193",
@@ -68643,7 +68836,8 @@
    ],
    "expected": "sat",
    "experiment": "staged_solver_core",
-   "family": "program"
+   "family": "program",
+   "cpu_cap_s": 1.0
   },
   {
    "id": "f0194",
@@ -68927,7 +69121,8 @@
    ],
    "expected": "unsat",
    "experiment": "fp_sat_scale",
-   "family": "unsat"
+   "family": "unsat",
+   "cpu_cap_s": 1.282
   },
   {
    "id": "f0195",
@@ -69023,7 +69218,8 @@
    ],
    "expected": "unsat",
    "experiment": "staged_solver_core",
-   "family": "unsat"
+   "family": "unsat",
+   "cpu_cap_s": 1.0
   },
   {
    "id": "f0196",
@@ -69103,7 +69299,8 @@
    ],
    "expected": "sat",
    "experiment": "staged_solver_core",
-   "family": "window"
+   "family": "window",
+   "cpu_cap_s": 1.0
   },
   {
    "id": "f0197",
@@ -70052,7 +70249,8 @@
    ],
    "expected": "sat",
    "experiment": "fp_sat_scale",
-   "family": "poly"
+   "family": "poly",
+   "cpu_cap_s": 3.493
   },
   {
    "id": "f0198",
@@ -70255,7 +70453,8 @@
    ],
    "expected": "unsat",
    "experiment": "fp_sat_scale",
-   "family": "unsat"
+   "family": "unsat",
+   "cpu_cap_s": 1.0
   },
   {
    "id": "f0199",
@@ -70612,7 +70811,8 @@
    ],
    "expected": "unsat",
    "experiment": "fp_sat_scale",
-   "family": "unsat"
+   "family": "unsat",
+   "cpu_cap_s": 1.035
   },
   {
    "id": "f0200",
@@ -70740,7 +70940,8 @@
    ],
    "expected": "unsat",
    "experiment": "staged_solver_core",
-   "family": "unsat"
+   "family": "unsat",
+   "cpu_cap_s": 1.0
   },
   {
    "id": "f0201",
@@ -70870,7 +71071,8 @@
    ],
    "expected": "sat",
    "experiment": "staged_solver_core",
-   "family": "program"
+   "family": "program",
+   "cpu_cap_s": 1.0
   },
   {
    "id": "f0202",
@@ -71010,7 +71212,8 @@
    ],
    "expected": "sat",
    "experiment": "staged_solver_core",
-   "family": "poly"
+   "family": "poly",
+   "cpu_cap_s": 1.0
   },
   {
    "id": "f0203",
@@ -71157,7 +71360,8 @@
    ],
    "expected": "unsat",
    "experiment": "staged_solver_core",
-   "family": "unsat"
+   "family": "unsat",
+   "cpu_cap_s": 1.0
   },
   {
    "id": "f0204",
@@ -71871,7 +72075,8 @@
    ],
    "expected": "sat",
    "experiment": "fp_sat_scale",
-   "family": "chain"
+   "family": "chain",
+   "cpu_cap_s": 8.176
   },
   {
    "id": "f0205",
@@ -72265,7 +72470,8 @@
    ],
    "expected": "sat",
    "experiment": "staged_solver_core",
-   "family": "poly"
+   "family": "poly",
+   "cpu_cap_s": 1.0
   },
   {
    "id": "f0206",
@@ -72421,7 +72627,8 @@
    ],
    "expected": "unsat",
    "experiment": "staged_solver_core",
-   "family": "unsat"
+   "family": "unsat",
+   "cpu_cap_s": 1.0
   },
   {
    "id": "f0207",
@@ -73150,7 +73357,8 @@
    ],
    "expected": "sat",
    "experiment": "fp_sat_scale",
-   "family": "poly"
+   "family": "poly",
+   "cpu_cap_s": 3.242
   },
   {
    "id": "f0208",
@@ -73472,7 +73680,8 @@
    ],
    "expected": "unsat",
    "experiment": "fp_sat_scale",
-   "family": "unsat"
+   "family": "unsat",
+   "cpu_cap_s": 1.224
   },
   {
    "id": "f0209",
@@ -73929,7 +74138,8 @@
    ],
    "expected": "unsat",
    "experiment": "fp_sat_scale",
-   "family": "unsat"
+   "family": "unsat",
+   "cpu_cap_s": 1.667
   },
   {
    "id": "f0210",
@@ -74361,7 +74571,8 @@
    ],
    "expected": "sat",
    "experiment": "staged_solver_core",
-   "family": "poly"
+   "family": "poly",
+   "cpu_cap_s": 1.0
   },
   {
    "id": "f0211",
@@ -75173,7 +75384,8 @@
    ],
    "expected": "sat",
    "experiment": "fp_sat_scale",
-   "family": "poly"
+   "family": "poly",
+   "cpu_cap_s": 1.325
   },
   {
    "id": "f0212",
@@ -76069,7 +76281,8 @@
    ],
    "expected": "sat",
    "experiment": "fp_sat_scale",
-   "family": "poly"
+   "family": "poly",
+   "cpu_cap_s": 3.61
   },
   {
    "id": "f0213",
@@ -76459,7 +76672,8 @@
    ],
    "expected": "sat",
    "experiment": "fp_sat_scale",
-   "family": "program"
+   "family": "program",
+   "cpu_cap_s": 3.196
   },
   {
    "id": "f0214",
@@ -76917,7 +77131,8 @@
    ],
    "expected": "sat",
    "experiment": "fp_sat_scale",
-   "family": "poly"
+   "family": "poly",
+   "cpu_cap_s": 1.0
   },
   {
    "id": "f0215",
@@ -77487,7 +77702,8 @@
    ],
    "expected": "sat",
    "experiment": "fp_sat_scale",
-   "family": "poly"
+   "family": "poly",
+   "cpu_cap_s": 1.0
   },
   {
    "id": "f0216",
@@ -77793,7 +78009,8 @@
    ],
    "expected": "sat",
    "experiment": "staged_solver_core",
-   "family": "poly"
+   "family": "poly",
+   "cpu_cap_s": 1.0
   },
   {
    "id": "f0217",
@@ -78402,7 +78619,8 @@
    ],
    "expected": "sat",
    "experiment": "fp_sat_scale",
-   "family": "chain"
+   "family": "chain",
+   "cpu_cap_s": 5.921
   },
   {
    "id": "f0218",
@@ -79140,7 +79358,8 @@
    ],
    "expected": "sat",
    "experiment": "fp_sat_scale",
-   "family": "chain"
+   "family": "chain",
+   "cpu_cap_s": 8.131
   },
   {
    "id": "f0219",
@@ -80145,7 +80364,8 @@
    ],
    "expected": "sat",
    "experiment": "fp_sat_scale",
-   "family": "poly"
+   "family": "poly",
+   "cpu_cap_s": 3.507
   },
   {
    "id": "f0220",
@@ -80899,7 +81119,8 @@
    ],
    "expected": "sat",
    "experiment": "fp_sat_scale",
-   "family": "poly"
+   "family": "poly",
+   "cpu_cap_s": 1.63
   },
   {
    "id": "f0221",
@@ -80979,7 +81200,8 @@
    ],
    "expected": "sat",
    "experiment": "staged_solver_core",
-   "family": "window"
+   "family": "window",
+   "cpu_cap_s": 1.0
   },
   {
    "id": "f0222",
@@ -81208,7 +81430,8 @@
    ],
    "expected": "sat",
    "experiment": "fp_sat_scale",
-   "family": "program"
+   "family": "program",
+   "cpu_cap_s": 1.0
   },
   {
    "id": "f0223",
@@ -81598,7 +81821,8 @@
    ],
    "expected": "sat",
    "experiment": "fp_sat_scale",
-   "family": "program"
+   "family": "program",
+   "cpu_cap_s": 3.061
   },
   {
    "id": "f0224",
@@ -82186,7 +82410,8 @@
    ],
    "expected": "sat",
    "experiment": "fp_sat_scale",
-   "family": "poly"
+   "family": "poly",
+   "cpu_cap_s": 1.0
   },
   {
    "id": "f0225",
@@ -82434,7 +82659,8 @@
    ],
    "expected": "sat",
    "experiment": "staged_solver_core",
-   "family": "poly"
+   "family": "poly",
+   "cpu_cap_s": 1.0
   },
   {
    "id": "f0226",
@@ -83025,7 +83251,8 @@
    ],
    "expected": "sat",
    "experiment": "fp_sat_scale",
-   "family": "chain"
+   "family": "chain",
+   "cpu_cap_s": 5.675
   },
   {
    "id": "f0227",
@@ -83184,7 +83411,8 @@
    ],
    "expected": "unsat",
    "experiment": "staged_solver_core",
-   "family": "unsat"
+   "family": "unsat",
+   "cpu_cap_s": 1.0
   },
   {
    "id": "f0228",
@@ -83799,7 +84027,8 @@
    ],
    "expected": "sat",
    "experiment": "fp_sat_scale",
-   "family": "chain"
+   "family": "chain",
+   "cpu_cap_s": 5.683
   },
   {
    "id": "f0229",
@@ -83931,7 +84160,8 @@
    ],
    "expected": "sat",
    "experiment": "staged_solver_core",
-   "family": "program"
+   "family": "program",
+   "cpu_cap_s": 1.0
   },
   {
    "id": "f0230",
@@ -84473,7 +84703,8 @@
    ],
    "expected": "sat",
    "experiment": "fp_sat_scale",
-   "family": "chain"
+   "family": "chain",
+   "cpu_cap_s": 3.928
   },
   {
    "id": "f0231",
@@ -84532,7 +84763,8 @@
    ],
    "expected": "sat",
    "experiment": "staged_solver_core",
-   "family": "window"
+   "family": "window",
+   "cpu_cap_s": 1.0
   },
   {
    "id": "f0232",
@@ -84922,7 +85154,8 @@
    ],
    "expected": "sat",
    "experiment": "fp_sat_scale",
-   "family": "program"
+   "family": "program",
+   "cpu_cap_s": 3.037
   },
   {
    "id": "f0233",
@@ -85884,7 +86117,8 @@
    ],
    "expected": "sat",
    "experiment": "fp_sat_scale",
-   "family": "poly"
+   "family": "poly",
+   "cpu_cap_s": 3.164
   },
   {
    "id": "f0234",
@@ -86086,7 +86320,8 @@
    ],
    "expected": "unsat",
    "experiment": "fp_sat_scale",
-   "family": "unsat"
+   "family": "unsat",
+   "cpu_cap_s": 1.0
   },
   {
    "id": "f0235",
@@ -86259,7 +86494,8 @@
    ],
    "expected": "sat",
    "experiment": "staged_solver_core",
-   "family": "poly"
+   "family": "poly",
+   "cpu_cap_s": 1.0
   },
   {
    "id": "f0236",
@@ -87027,7 +87263,8 @@
    ],
    "expected": "sat",
    "experiment": "fp_sat_scale",
-   "family": "poly"
+   "family": "poly",
+   "cpu_cap_s": 2.235
   },
   {
    "id": "f0237",
@@ -87747,7 +87984,8 @@
    ],
    "expected": "sat",
    "experiment": "fp_sat_scale",
-   "family": "chain"
+   "family": "chain",
+   "cpu_cap_s": 8.202
   },
   {
    "id": "f0238",
@@ -87944,7 +88182,8 @@
    ],
    "expected": "sat",
    "experiment": "staged_solver_core",
-   "family": "chain"
+   "family": "chain",
+   "cpu_cap_s": 1.0
   },
   {
    "id": "f0239",
@@ -88905,7 +89144,8 @@
    ],
    "expected": "sat",
    "experiment": "fp_sat_scale",
-   "family": "chain"
+   "family": "chain",
+   "cpu_cap_s": 13.444
   },
   {
    "id": "f0240",
@@ -89139,7 +89379,8 @@
    ],
    "expected": "sat",
    "experiment": "staged_solver_core",
-   "family": "poly"
+   "family": "poly",
+   "cpu_cap_s": 1.0
   },
   {
    "id": "f0241",
@@ -89406,7 +89647,8 @@
    ],
    "expected": "sat",
    "experiment": "fp_sat_scale",
-   "family": "program"
+   "family": "program",
+   "cpu_cap_s": 1.961
   },
   {
    "id": "f0242",
@@ -89971,7 +90213,8 @@
    ],
    "expected": "sat",
    "experiment": "fp_sat_scale",
-   "family": "poly"
+   "family": "poly",
+   "cpu_cap_s": 1.01
   },
   {
    "id": "f0243",
@@ -90160,7 +90403,8 @@
    ],
    "expected": "unsat",
    "experiment": "staged_solver_core",
-   "family": "unsat"
+   "family": "unsat",
+   "cpu_cap_s": 1.0
   },
   {
    "id": "f0244",
@@ -90363,7 +90607,8 @@
    ],
    "expected": "sat",
    "experiment": "staged_solver_core",
-   "family": "chain"
+   "family": "chain",
+   "cpu_cap_s": 1.0
   },
   {
    "id": "f0245",
@@ -90469,7 +90714,8 @@
    ],
    "expected": "unsat",
    "experiment": "staged_solver_core",
-   "family": "unsat"
+   "family": "unsat",
+   "cpu_cap_s": 1.0
   },
   {
    "id": "f0246",
@@ -90749,7 +90995,8 @@
    ],
    "expected": "sat",
    "experiment": "staged_solver_core",
-   "family": "chain"
+   "family": "chain",
+   "cpu_cap_s": 1.236
   },
   {
    "id": "f0247",
@@ -91667,7 +91914,8 @@
    ],
    "expected": "sat",
    "experiment": "fp_sat_scale",
-   "family": "poly"
+   "family": "poly",
+   "cpu_cap_s": 1.463
   }
  ]
 }
